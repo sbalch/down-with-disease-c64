@@ -1,0 +1,539 @@
+; A timer-driven, single-SID player for a stock C64.
+; Entry: RUN executes SYS 2061. The host assembles this file with ACME.
+; Each 10 ms tick advances the three SID voices, then services the stage.
+!cpu 6510
+*=$0801
+!word basic_end,10
+!byte $9e
+!text "2061"
+!byte 0
+basic_end !word 0
+; Keep the caller's zero-page pointer, text color, and border/background on
+; the stack. $01 = $35 maps RAM below BASIC and KERNAL while exposing I/O.
+; The bitmap at $e000 would otherwise read back as KERNAL ROM.
+entry
+    lda $fb
+    pha
+    lda $fc
+    pha
+    lda $d020
+    pha
+    lda $d021
+    pha
+    lda $0286
+    pha
+    sei
+    lda $01
+    sta saved_port
+    lda #$35
+    sta $01
+    jsr graphics_init
+    lda $dc00
+    pha
+    lda $dc0f
+    pha
+    lda #0
+    sta $dc0f
+    ldx #24
+clear_sid
+    sta $d400,x
+    dex
+    bpl clear_sid
+    sta phase
+    ldx #2
+; X indexes a voice (0..2). Each owns its score pointer, remaining ticks and
+; end flag. A zero remaining count requests the first event immediately.
+init_voice
+    lda stream_lo,x
+    sta ptrlo,x
+    lda stream_hi,x
+    sta ptrhi,x
+    lda #0
+    sta patch,x
+    sta left,x
+    sta done,x
+    dex
+    bpl init_voice
+    ; Use the KERNAL's PAL flag. Timer B and pitch use the same regional clock.
+    ldx #>frequency_pal
+    lda $02a6
+    beq ntsc_timer
+    ldx #>frequency_pal
+    lda #<$267b
+    ldy #>$267b
+    bne start_timer
+ntsc_timer
+    lda #<$27f2
+    ldy #>$27f2
+; CIA 1 Timer B counts down PHI2 clocks and reloads at zero. PAL and NTSC
+; use different latch values for the same 100 ticks per second. The $02a6
+; flag is supplied by the KERNAL at startup (zero on NTSC).
+start_timer
+    stx freq_page
+    sta $dc06
+    sty $dc07
+    lda #$11
+    sta $dc0f
+    lda $dc0d
+; Select keyboard matrix row 7 once. Column bit 4 reads low for SPACE.
+; The following SID setup routes voice 1 through the low-pass filter.
+    lda #$7f
+    sta $dc00
+    lda #$04
+    sta $d415
+    lda #$57
+    sta $d416
+    lda #$31
+    sta $d417
+    lda #$1f
+    sta $d418
+; The first note starts immediately. Stage code reads the updated drum state
+; from this tick. Check all three end flags before waiting for the next tick.
+next_tick
+    ldx #0
+each_voice
+    jsr play_voice
+    inx
+    cpx #3
+    bne each_voice
+    inc phase
+    jsr stage_tick
+    lda done
+    and done+1
+    and done+2
+    bne finished
+    lda $dc01
+    and #$10
+    beq finished
+; Watch the counter itself. Polling the interrupt flag can lose Timer B
+; underflows on an original 6526 when an ICR read overlaps the underflow.
+waitlow
+    lda $dc07
+    cmp #$10
+    bcs waitlow
+waitreload
+    lda $dc07
+    cmp #$10
+    bcc waitreload
+    jmp next_tick
+; Mute SID before restoring the display, processor port and saved registers.
+finished
+    lda #0
+    sta $d418
+    sta $d404
+    sta $d40b
+    sta $d412
+    sta $dc0f
+    pla
+    sta $dc0f
+    pla
+    sta $dc00
+    jsr graphics_exit
+    lda saved_port
+    sta $01
+    cli
+    pla
+    sta $0286
+    pla
+    sta $d021
+    pla
+    sta $d020
+    pla
+    sta $fc
+    pla
+    sta $fb
+    rts
+
+; Called with X = voice; preserves X. Stream format: duration, patch, pitch.
+; Rest events omit pitch. A zero duration ends the voice. All durations count
+; 10 ms ticks. $fb/$fc is a temporary indirect pointer to the current stream.
+play_voice
+    lda done,x
+    beq voice_alive
+    rts
+voice_alive
+    lda left,x
+    bne synth
+    lda ptrlo,x
+    sta $fb
+    lda ptrhi,x
+    sta $fc
+    ldy #0
+    lda ($fb),y
+    bne event
+    lda #1
+    sta done,x
+    rts
+event
+    sta left,x
+    iny
+    lda ($fb),y
+    sta patch,x
+    iny
+    cmp #0
+    beq advance
+    lda ($fb),y
+    sta note,x
+    iny
+; Y now holds the encoded length (two bytes for a rest, three for a note).
+; Propagate the carry when an event crosses a 256-byte page boundary.
+advance
+    tya
+    clc
+    adc ptrlo,x
+    sta ptrlo,x
+    bcc loaded
+    inc ptrhi,x
+; A new event resets its modulation age. offsets maps voices to SID register
+; bases $d400, $d407 and $d40e; patch selects the envelope configuration.
+loaded
+    lda #0
+    sta age,x
+    ldy offsets,x
+    lda patch,x
+    beq silence
+    tay
+    lda attack,y
+    pha
+    lda sustain,y
+    ldy offsets,x
+    sta $d406,y
+    pla
+    sta $d405,y
+    jmp synth
+silence
+    lda control,x
+    and #$fe
+    sta $d404,y
+synth
+    lda patch,x
+    bne sounding
+    dec left,x
+    rts
+; Begin with the patch defaults. Instrument routines below modify pitch,
+; tuning-page index, pulse width or waveform before converging at apply.
+sounding
+    sta instrument
+    tay
+    lda wave,y
+    sta ctrl
+    lda note,x
+    sta pitch
+    lda #0
+    sta tune
+    lda pulse_width,y
+    sta width_hi
+    lda #$00
+    sta width_lo
+    lda instrument
+    cmp #3
+    bcc bass_sound
+    cmp #6
+    bcc lead_sound
+    cmp #10
+    bcs test_inversion
+    jmp chord_sound
+test_inversion
+    cmp #17
+    beq inversion_branch
+    bcc drum_branch
+    jmp keyboard_sound
+inversion_branch
+    jmp chord_sound
+drum_branch
+    jmp percussion
+; Start with a sawtooth transient. Later ticks use the patch waveform and
+; modulate pulse width from the note age and the free-running phase.
+bass_sound
+    lda age,x
+    bne bass_body
+    lda #$21
+    sta ctrl
+bass_body
+    lda age,x
+    asl
+    asl
+    clc
+    adc phase
+    and #63
+    tay
+    lda pulse_motion,y
+    asl
+    sta width_lo
+    jmp apply
+; The vocal patch starts slightly flat. Sustained leads add vibrato after
+; 17 ticks so short notes keep a clear attack.
+lead_sound
+    lda phase
+    lsr
+    and #63
+    tay
+    lda pulse_motion,y
+    asl
+    sta width_lo
+    lda instrument
+    cmp #5
+    beq bend_sound
+    lda age,x
+    cmp #2
+    bcs lead_vibrato
+    lda instrument
+    cmp #3
+    bne lead_vibrato
+    lda #13
+    sta tune
+    jmp apply
+lead_vibrato
+    lda age,x
+    cmp #17
+    bcc lead_end
+    and #15
+    tay
+    lda vibrato,y
+    sta tune
+lead_end
+    jmp apply
+; Select a new quarter-semitone tuning page every two ticks for the rise.
+; The held portion switches among pages around the top of the bend.
+bend_sound
+    lda age,x
+    lsr
+    cmp #9
+    bcc set_bend
+    lda age,x
+    and #15
+    tay
+    lda vibrato,y
+    beq held_bend
+    clc
+    adc #2
+    bne set_bend
+held_bend
+    lda #8
+set_bend
+    sta tune
+    jmp apply
+; One oscillator implies a chord by cycling root/lower/upper/lower. Each
+; step lasts two ticks. The interval tables are indexed by chord patch.
+chord_sound
+    lda age,x
+    lsr
+    and #3
+    beq chord_end
+    ldy instrument
+    cmp #2
+    beq chord_fifth
+    lda lower_interval,y
+    bne chord_offset
+chord_fifth
+    lda upper_interval,y
+chord_offset
+    clc
+    adc pitch
+    sta pitch
+chord_end
+    jmp apply
+; Clav starts with a saw transient and changes to pulse. Organ uses a
+; phase-indexed pitch modulation across successive notes.
+keyboard_sound
+    lda age,x
+    lsr
+    and #63
+    tay
+    lda pulse_motion,y
+    asl
+    sta width_lo
+    lda instrument
+    cmp #19
+    beq organ_swell
+    lda age,x
+    bne keys_done
+    lda #$21
+    sta ctrl
+keys_done
+    jmp apply
+organ_swell
+    lda phase
+    and #15
+    tay
+    lda vibrato,y
+    sta tune
+    jmp apply
+
+; Kick and tom descend through pitch tables. Snare alternates a pitched
+; shell with noise. Hats and crash keep the noise waveform from their patch.
+percussion
+    lda instrument
+    cmp #10
+    beq kick_sound
+    cmp #14
+    beq tom_sound
+    cmp #11
+    beq snare_sound
+    cmp #16
+    beq snare_sound
+    jmp apply
+kick_sound
+    ldy age,x
+    cpy #9
+    bcc kick_index
+    ldy #9
+kick_index
+    lda kick_note,y
+    sta pitch
+    jmp apply
+tom_sound
+    ldy age,x
+    cpy #6
+    bcc tom_index
+    ldy #6
+tom_index
+    lda tom_delta,y
+    clc
+    adc pitch
+    sta pitch
+    jmp apply
+snare_sound
+    lda age,x
+    beq snare_shell
+    cmp #3
+    beq snare_body
+    lda #$81
+    sta ctrl
+    lda #90
+    sta pitch
+    bne apply
+snare_shell
+    lda #$11
+    sta ctrl
+    lda #65
+    sta pitch
+    bne apply
+snare_body
+    lda #$11
+    sta ctrl
+    lda #53
+    sta pitch
+; Patch the high address bytes of the next two LDA instructions in RAM.
+; Each page holds 128 low frequency bytes then 128 high bytes, so a page
+; selects the tuning offset and Y selects the MIDI note within the page.
+apply
+    lda freq_page
+    clc
+    adc tune
+    sta freq_lo+2
+    sta freq_hi+2
+    ldy pitch
+freq_lo
+    lda $ff00,y
+    sta f_low
+freq_hi
+    lda $ff80,y
+    sta f_high
+    lda $02a6
+    bne pitch_ready
+; NTSC clocks the SID faster. Subtract a tabled fraction of the 16-bit PAL
+; word using the high and low bytes separately to approximate PAL/NTSC scaling.
+    ldy f_high
+    lda f_low
+    sec
+    sbc sc_lo,y
+    sta temp_low
+    lda f_high
+    sbc sc_hi,y
+    sta f_high
+    ldy f_low
+    lda temp_low
+    sec
+    sbc sc_fine,y
+    sta f_low
+    bcs pitch_ready
+    dec f_high
+; Write frequency and pulse width first. Write the waveform/gate last so a
+; new attack starts with its intended pitch. A note's final tick clears gate.
+pitch_ready
+    ldy offsets,x
+    lda f_high
+    sta $d401,y
+    lda f_low
+    sta $d400,y
+    lda width_lo
+    sta $d402,y
+    lda width_hi
+    sta $d403,y
+    ; One full tick with gate low before every new attack.
+    lda ctrl
+    sta control,x
+    dec left,x
+    bne gate_ready
+    and #$fe
+gate_ready
+    sta $d404,y
+    lda age,x
+    cmp #254
+    bcs voice_return
+    inc age,x
+voice_return
+    rts
+
+; Patch IDs are the positions in these parallel arrays. Keep their order in sync
+; with PATCHES in tools/pack_score.py. Attack/decay and sustain/release each
+; pack two four-bit envelope settings into one SID register.
+;  0 rest      1 bass     2 pop       3 vocal    4 guitar     5 bend
+;  6 major     7 fifth    8 dom-shell 9 minor   10 kick      11 snare
+; 12 hat      13 open-hat 14 tom     15 crash   16 ghost     17 inversion
+; 18 clav     19 organ
+wave !byte 0,$41,$41,$41,$41,$21,$41,$41,$41,$41,$11,$81,$81,$81,$11,$81,$81,$41,$41,$41
+attack !byte 0,$08,$06,$26,$08,$18,$36,$36,$36,$36,$06,$06,$03,$07,$08,$09,$05,$36,$05,$47
+sustain !byte 0,$a4,$84,$a5,$a5,$a7,$54,$53,$54,$53,$02,$02,$00,$02,$23,$05,$01,$54,$54,$b6
+pulse_width !byte 0,7,4,5,3,5,4,5,3,5,8,8,8,8,8,8,8,5,2,8
+lower_interval !byte 0,0,0,0,0,0,4,7,6,3,0,0,0,0,0,0,0,3
+upper_interval !byte 0,0,0,0,0,0,7,12,11,7,0,0,0,0,0,0,0,8
+kick_note !byte 58,46,38,34,32,31,30,30,29,29
+tom_delta !byte 12,7,4,2,1,0,0
+; The SID allocates seven registers per voice. Each state array below has
+; three entries indexed the same way. Scratch bytes after phase are shared.
+offsets !byte 0,7,14
+stream_lo !byte <stream1,<stream2,<stream3
+stream_hi !byte >stream1,>stream2,>stream3
+ptrlo !fill 3
+ptrhi !fill 3
+done !fill 3
+patch !fill 3
+note !fill 3
+left !fill 3
+age !fill 3
+control !fill 3
+phase !byte 0
+instrument !byte 0
+ctrl !byte 0
+pitch !byte 0
+tune !byte 0
+width_hi !byte 0
+width_lo !byte 0
+freq_page !byte 0
+saved_port !byte 0
+f_high !byte 0
+f_low !byte 0
+temp_low !byte 0
+; Everything up to $c000 shares ordinary RAM. The assembly-time bound below
+; protects the VIC bank if the score, pitch tables or animation grow.
+!source "stage-engine.a"
+!source "tables.a"
+stream1 !bin "../build/voice0.bin"
+stream2 !bin "../build/voice1.bin"
+stream3 !bin "../build/voice2.bin"
+!source "visual-data.a"
+!if * > $c000 { !error "Music and animation overlap display bank" }
+; VIC bank 3 begins here. The first screen is live; the next two blocks are
+; reference palettes for stage washes. Sprites start at $cc00, bitmap at $e000.
+*=$c000
+!bin "../assets/screen.bin"
+*=$c400
+original_screen !bin "../assets/screen.bin"
+*=$c800
+original_color !bin "../assets/colram.bin"
+*=$cc00
+!bin "../assets/stars.bin"
+*=$e000
+!bin "../assets/bitmap.bin"

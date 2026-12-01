@@ -1,0 +1,9 @@
+* text=auto
+*.a text eol=lf
+*.txt text eol=lf
+*.bin binary
+*.D64 binary
+*.png binary
+src/*.a linguist-language=Assembly
+src/tables.a linguist-generated
+src/visual-data.a linguist-generated

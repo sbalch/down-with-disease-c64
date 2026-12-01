@@ -1,0 +1,3577 @@
+; SID voice 2 | Melody, guitar and keys
+; Duration in 10 ms ticks, patch name, pitch (C4 = MIDI 60). Rests omit pitch.
+
+; Opening | cue at tick 0, first following event at 0
+255  rest
+255  rest
+198  rest
+ 24  dom-shell F#3
+ 10  rest
+ 11  dom-shell F#3
+  1  rest
+ 24  fifth     D3
+ 20  rest
+ 24  dom-shell F#3
+ 10  rest
+ 11  dom-shell F#3
+  1  rest
+ 24  fifth     D3
+  9  rest
+ 10  fifth     D3
+  1  rest
+ 24  dom-shell F#3
+  9  rest
+ 10  dom-shell F#3
+  1  rest
+ 21  fifth     F3
+  1  rest
+ 12  fifth     F3
+ 10  rest
+ 21  fifth     G3
+  1  rest
+ 12  fifth     G3
+ 10  rest
+ 24  fifth     D3
+ 21  rest
+ 24  dom-shell F#3
+  9  rest
+ 11  dom-shell F#3
+  1  rest
+ 24  fifth     D3
+ 10  rest
+ 10  fifth     D3
+  1  rest
+ 24  dom-shell F#3
+ 10  rest
+ 10  dom-shell F#3
+  1  rest
+ 24  fifth     D3
+  9  rest
+ 10  fifth     D3
+  1  rest
+ 24  dom-shell F#3
+  9  rest
+ 10  dom-shell F#3
+  1  rest
+ 22  fifth     F3
+  1  rest
+ 12  fifth     F3
+ 10  rest
+ 20  fifth     G3
+  1  rest
+102  fifth     G3
+255  rest
+ 56  rest
+ 24  dom-shell F#3
+ 10  rest
+ 11  dom-shell F#3
+  1  rest
+ 24  fifth     D3
+  9  rest
+ 11  fifth     D3
+  1  rest
+ 24  dom-shell F#3
+  9  rest
+ 10  dom-shell F#3
+  1  rest
+ 24  fifth     D3
+  9  rest
+ 10  fifth     D3
+  1  rest
+ 24  dom-shell F#3
+ 10  rest
+ 11  dom-shell F#3
+  1  rest
+ 21  fifth     F3
+  1  rest
+ 12  fifth     F3
+ 11  rest
+ 21  fifth     G3
+  1  rest
+ 12  fifth     G3
+ 11  rest
+ 27  major     A3
+ 20  vocal     C#5
+ 11  rest
+ 12  vocal     C#5
+ 10  rest
+  6  vocal     C#5
+  8  rest
+ 25  vocal     C#5
+ 14  rest
+  8  vocal     A4
+ 42  rest
+  5  vocal     G4
+  9  rest
+  8  vocal     G4
+ 15  rest
+  8  vocal     G4
+ 12  rest
+ 12  vocal     G4
+ 12  rest
+ 25  vocal     A4
+ 76  rest
+  9  vocal     G4
+  7  rest
+  5  vocal     G4
+ 14  rest
+  9  vocal     G4
+ 16  rest
+ 16  vocal     G4
+ 18  rest
+ 11  vocal     A4
+  6  rest
+  9  vocal     E4
+ 12  rest
+  9  vocal     E4
+ 14  rest
+ 16  vocal     E4
+104  rest
+ 15  vocal     D5
+  9  rest
+  5  vocal     D5
+  7  rest
+ 11  vocal     D5
+  7  rest
+ 16  vocal     D5
+  9  rest
+ 37  vocal     D5
+  3  rest
+ 10  fifth     D3
+  1  rest
+ 24  dom-shell F#3
+ 12  rest
+ 10  dom-shell F#3
+  1  rest
+ 24  fifth     D3
+ 11  rest
+ 10  fifth     D3
+  1  rest
+ 24  dom-shell F#3
+ 10  rest
+ 11  dom-shell F#3
+  1  rest
+ 24  fifth     D3
+  9  rest
+ 10  fifth     D3
+  1  rest
+ 24  dom-shell F#3
+ 10  rest
+ 10  dom-shell F#3
+  1  rest
+ 21  fifth     F3
+  1  rest
+ 12  fifth     F3
+ 10  rest
+ 22  fifth     G3
+  1  rest
+ 12  fifth     G3
+ 10  rest
+ 24  fifth     D3
+ 20  rest
+ 24  dom-shell F#3
+ 10  rest
+ 10  dom-shell F#3
+  1  rest
+ 24  fifth     D3
+ 10  rest
+ 10  fifth     D3
+  1  rest
+ 24  dom-shell F#3
+ 10  rest
+ 10  dom-shell F#3
+  1  rest
+ 24  fifth     D3
+ 10  rest
+ 10  fifth     D3
+  1  rest
+ 24  dom-shell F#3
+ 10  rest
+ 10  dom-shell F#3
+  1  rest
+ 22  fifth     F3
+  1  rest
+ 12  fifth     F3
+ 11  rest
+ 21  fifth     G3
+  1  rest
+ 12  fifth     G3
+ 10  rest
+ 24  major     A3
+ 23  vocal     C#5
+  7  rest
+ 13  vocal     C#5
+ 14  rest
+  6  vocal     C#5
+  6  rest
+ 20  vocal     C#5
+ 19  rest
+  5  vocal     A4
+ 26  rest
+  5  vocal     G4
+  6  rest
+  5  vocal     G4
+  6  rest
+  5  vocal     G4
+ 15  rest
+  5  vocal     G4
+  9  rest
+ 14  vocal     G4
+  7  rest
+  5  vocal     G4
+  7  rest
+ 42  vocal     A4
+ 58  rest
+  5  vocal     G4
+  8  rest
+ 16  vocal     G4
+  9  rest
+  5  vocal     G4
+  6  rest
+ 12  vocal     G4
+ 10  rest
+  7  vocal     G4
+ 19  rest
+ 12  vocal     G4
+  8  rest
+  5  vocal     G4
+  3  rest
+ 14  vocal     E4
+ 15  rest
+ 43  vocal     E4
+ 86  rest
+ 14  vocal     D5
+ 12  rest
+  5  vocal     D5
+  7  rest
+ 12  vocal     D5
+  7  rest
+ 12  vocal     D5
+ 10  rest
+  6  vocal     C#5
+  2  rest
+  7  fifth     D3
+ 27  vocal     D5
+  7  fifth     D3
+  1  rest
+ 24  dom-shell F#3
+ 12  rest
+ 11  dom-shell F#3
+  1  rest
+ 24  fifth     D3
+ 22  rest
+ 24  dom-shell F#3
+  8  rest
+ 10  dom-shell F#3
+  1  rest
+ 24  fifth     D3
+ 11  rest
+ 10  fifth     D3
+  1  rest
+ 24  dom-shell F#3
+ 10  rest
+ 11  dom-shell F#3
+  1  rest
+ 21  fifth     F3
+  1  rest
+ 12  fifth     F3
+ 11  rest
+ 21  fifth     G3
+  1  rest
+ 12  fifth     G3
+ 11  rest
+ 24  fifth     D3
+  9  rest
+ 10  fifth     D3
+  1  rest
+ 24  dom-shell F#3
+ 11  rest
+ 11  dom-shell F#3
+  1  rest
+ 24  fifth     D3
+ 10  rest
+ 10  fifth     D3
+  1  rest
+ 24  dom-shell F#3
+ 22  rest
+ 18  vocal     D5
+  8  rest
+  5  vocal     D5
+  2  rest
+  5  dom-shell F3
+ 10  vocal     C#5
+  9  rest
+  6  vocal     C#5
+  3  rest
+  4  dom-shell E3
+ 48  vocal     C5
+ 15  rest
+ 24  dom-shell D#3
+ 20  rest
+ 24  major     A3
+ 24  rest
+  5  vocal     E4
+  7  major     A3
+  9  vocal     E4
+ 14  rest
+ 23  vocal     E4
+  8  major     A3
+  5  vocal     E4
+  6  major     A3
+ 24  vocal     E4
+  7  major     A3
+ 12  vocal     D4
+  7  rest
+ 13  vocal     D4
+  9  major     G3
+ 11  vocal     D4
+  8  rest
+  4  major     G3
+  5  vocal     D4
+  3  rest
+  3  major     G3
+  5  vocal     D4
+  5  rest
+ 13  vocal     D4
+  7  rest
+  4  major     G3
+ 43  vocal     D4
+  8  rest
+ 24  major     D4
+ 10  rest
+  3  major     D4
+  5  vocal     D4
+  4  rest
+  4  major     G3
+  5  vocal     D4
+  8  rest
+  8  vocal     D4
+  9  rest
+  4  major     G3
+ 16  vocal     D4
+  9  major     G3
+ 11  vocal     E4
+  5  rest
+ 12  vocal     C4
+  9  major     D4
+  5  vocal     C4
+  8  rest
+  5  vocal     C4
+  4  rest
+  3  major     D4
+ 13  vocal     A3
+ 19  major     D4
+  9  rest
+  4  major     D4
+  5  vocal     D4
+  4  rest
+  9  vocal     D4
+  7  rest
+ 13  vocal     D4
+  4  rest
+  4  major     G3
+  9  vocal     D4
+ 11  major     G3
+ 12  vocal     E4
+  9  rest
+  5  major     G3
+ 49  vocal     C4
+  1  rest
+ 21  major     C4
+  1  rest
+ 12  major     C4
+ 11  rest
+ 24  major     A3
+ 21  rest
+  7  vocal     E4
+  7  major     A3
+ 10  vocal     E4
+ 10  rest
+  3  major     A3
+ 13  vocal     E4
+  8  major     A3
+  9  vocal     E4
+ 12  major     A3
+  3  rest
+ 23  vocal     E4
+  9  major     A3
+  1  rest
+  5  vocal     D4
+  3  rest
+  4  major     A3
+  5  vocal     D4
+  2  rest
+  4  major     G3
+ 14  vocal     D4
+  8  rest
+  5  vocal     D4
+  5  rest
+ 18  vocal     D4
+  8  major     G3
+ 13  vocal     D4
+  4  rest
+  5  major     G3
+ 49  vocal     D4
+  1  rest
+ 24  major     D4
+ 11  rest
+ 11  major     D4
+  1  rest
+ 14  major     G3
+  5  vocal     D4
+  4  rest
+  5  vocal     D4
+  6  rest
+  5  vocal     D4
+  5  major     G3
+  3  rest
+ 17  vocal     D4
+  6  rest
+  5  vocal     D#4
+  4  rest
+  3  major     G3
+ 28  vocal     C4
+  5  rest
+  5  vocal     A3
+ 17  rest
+ 13  vocal     A3
+  7  rest
+  5  vocal     A3
+  7  rest
+  5  vocal     A3
+  5  rest
+  3  major     G3
+  5  vocal     D4
+  7  rest
+ 16  vocal     D4
+  4  rest
+  4  major     G3
+ 13  vocal     D4
+  7  major     G3
+ 12  vocal     E4
+ 11  rest
+ 19  vocal     C4
+ 14  major     C4
+  5  vocal     A3
+  7  rest
+ 18  vocal     A3
+  5  major     C4
+  6  vocal     A3
+ 13  rest
+  3  major     C4
+ 28  vocal     A3
+  4  major     A3
+ 11  rest
+ 11  major     A3
+  1  rest
+ 17  vocal     A5
+  7  major     A3
+ 20  rest
+ 17  vocal     A5
+  8  major     A3
+ 22  rest
+ 18  vocal     A5
+ 27  rest
+ 17  vocal     G5
+  8  major     G3
+ 22  rest
+ 16  vocal     G5
+  8  major     G3
+  8  rest
+ 10  major     G3
+  1  rest
+ 16  vocal     F#5
+  6  major     D4
+  1  rest
+ 12  major     D4
+ 11  rest
+ 13  vocal     F#5
+  9  major     D4
+  1  rest
+ 12  major     D4
+ 11  rest
+ 13  vocal     A5
+ 30  rest
+ 17  vocal     A5
+  7  major     A3
+  1  rest
+ 10  major     A3
+  1  rest
+ 10  major     A3
+  1  rest
+ 19  vocal     A5
+  3  major     A3
+  1  rest
+ 12  major     A3
+  8  rest
+ 22  vocal     A5
+  4  major     A3
+  1  rest
+ 12  major     A3
+ 11  rest
+ 17  vocal     G5
+  7  major     G3
+ 20  rest
+ 13  vocal     G5
+ 11  major     G3
+ 22  rest
+ 24  major     D4
+115  rest
+ 24  dom-shell F#3
+ 10  rest
+ 11  dom-shell F#3
+  1  rest
+ 24  fifth     D3
+ 21  rest
+ 24  dom-shell F#3
+ 12  rest
+ 11  dom-shell F#3
+  1  rest
+ 24  fifth     D3
+ 23  rest
+ 24  dom-shell F#3
+ 10  rest
+ 10  dom-shell F#3
+  1  rest
+ 21  fifth     F3
+  1  rest
+ 12  fifth     F3
+ 11  rest
+ 21  fifth     G3
+  1  rest
+ 12  fifth     G3
+ 11  rest
+ 24  fifth     D3
+ 10  rest
+ 10  fifth     D3
+  1  rest
+ 24  dom-shell F#3
+ 10  rest
+ 10  dom-shell F#3
+  1  rest
+ 24  fifth     D3
+ 10  rest
+ 10  fifth     D3
+  1  rest
+ 24  dom-shell F#3
+ 10  rest
+ 10  dom-shell F#3
+  1  rest
+ 24  fifth     D3
+  9  rest
+ 10  fifth     D3
+  1  rest
+ 24  dom-shell F#3
+ 10  rest
+ 10  dom-shell F#3
+  1  rest
+ 22  fifth     F3
+  1  rest
+ 12  fifth     F3
+ 10  rest
+ 22  fifth     G3
+  1  rest
+ 12  fifth     G3
+  9  rest
+ 27  major     A3
+ 19  vocal     C#5
+ 10  rest
+ 12  vocal     C#5
+ 11  rest
+  5  vocal     C#5
+  9  rest
+ 22  vocal     C#5
+ 10  rest
+ 10  vocal     A4
+ 25  rest
+  5  vocal     F#4
+  6  rest
+  5  vocal     F#4
+  9  rest
+ 12  vocal     G4
+  9  rest
+  8  vocal     G4
+  6  rest
+ 12  vocal     G4
+  9  rest
+ 11  vocal     G4
+ 11  rest
+  5  vocal     G4
+  6  rest
+ 19  vocal     A4
+ 10  rest
+  5  vocal     E4
+ 45  rest
+  5  vocal     E4
+  7  rest
+ 10  vocal     G4
+  7  rest
+ 10  vocal     G4
+  7  rest
+  6  vocal     G4
+ 16  rest
+ 21  vocal     G4
+ 12  rest
+  5  vocal     G4
+  7  rest
+  5  vocal     E4
+ 17  rest
+ 27  vocal     E4
+ 11  rest
+ 19  vocal     E4
+  7  rest
+ 11  vocal     C#4
+ 70  rest
+  8  vocal     D5
+  6  rest
+ 11  vocal     D5
+  8  rest
+ 12  vocal     D5
+  9  rest
+ 12  vocal     D5
+  9  rest
+  5  vocal     C#5
+  6  rest
+ 26  vocal     D5
+  6  rest
+ 10  fifth     D3
+  1  rest
+ 24  dom-shell F#3
+ 11  rest
+ 11  dom-shell F#3
+  1  rest
+ 24  fifth     D3
+  9  rest
+ 10  fifth     D3
+  1  rest
+ 24  dom-shell F#3
+ 11  rest
+ 10  dom-shell F#3
+  1  rest
+ 24  fifth     D3
+  9  rest
+ 10  fifth     D3
+  1  rest
+ 24  dom-shell F#3
+ 21  rest
+ 22  fifth     F3
+  1  rest
+ 12  fifth     F3
+ 10  rest
+ 21  fifth     G3
+  1  rest
+ 12  fifth     G3
+ 10  rest
+ 24  fifth     D3
+ 20  rest
+ 24  dom-shell F#3
+ 10  rest
+ 11  dom-shell F#3
+  1  rest
+ 24  fifth     D3
+  9  rest
+ 10  fifth     D3
+  1  rest
+ 24  dom-shell F#3
+ 11  rest
+ 10  dom-shell F#3
+  1  rest
+ 24  fifth     D3
+ 10  rest
+ 10  fifth     D3
+  1  rest
+ 24  dom-shell F#3
+ 10  rest
+ 10  dom-shell F#3
+  1  rest
+ 21  fifth     F3
+  1  rest
+ 12  fifth     F3
+ 11  rest
+ 21  fifth     G3
+  2  rest
+  5  vocal     B4
+  5  rest
+  5  vocal     B4
+  5  rest
+  4  major     A3
+ 14  vocal     C#5
+  7  rest
+  5  vocal     C#5
+  7  rest
+ 15  vocal     C#5
+  7  rest
+  7  vocal     C#5
+ 21  rest
+ 11  vocal     C#5
+  7  rest
+  5  vocal     A4
+ 50  rest
+  5  vocal     G4
+  5  rest
+  5  vocal     G4
+  8  rest
+ 17  vocal     G4
+  6  rest
+  5  vocal     G4
+  8  rest
+ 16  vocal     G4
+  7  rest
+  5  vocal     G4
+ 15  rest
+ 25  vocal     A4
+ 13  rest
+  6  vocal     E4
+ 36  rest
+  5  vocal     A4
+  5  rest
+  5  vocal     A4
+ 11  rest
+  6  vocal     A4
+  9  rest
+  8  vocal     G4
+  7  rest
+ 11  vocal     G4
+ 12  rest
+ 23  vocal     G4
+ 10  rest
+  9  vocal     G4
+  7  rest
+ 13  vocal     E4
+  6  rest
+ 10  vocal     E4
+ 13  rest
+ 17  vocal     E4
+  7  rest
+  8  vocal     C#4
+ 96  rest
+ 15  vocal     D5
+  6  rest
+  5  vocal     D5
+  8  rest
+ 14  vocal     D5
+  7  rest
+ 14  vocal     D5
+  7  rest
+ 48  vocal     D5
+  5  fifth     D3
+  1  rest
+ 24  dom-shell F#3
+ 10  rest
+ 11  dom-shell F#3
+  1  rest
+ 24  fifth     D3
+  9  rest
+ 10  fifth     D3
+  1  rest
+ 24  dom-shell F#3
+ 10  rest
+ 11  dom-shell F#3
+  1  rest
+ 24  fifth     D3
+ 19  rest
+ 24  dom-shell F#3
+  9  rest
+ 10  dom-shell F#3
+  1  rest
+ 21  fifth     F3
+  1  rest
+ 12  fifth     F3
+ 10  rest
+ 22  fifth     G3
+  1  rest
+ 12  fifth     G3
+ 10  rest
+ 24  fifth     D3
+ 22  rest
+ 24  dom-shell F#3
+  9  rest
+ 11  dom-shell F#3
+  1  rest
+ 24  fifth     D3
+ 10  rest
+ 10  fifth     D3
+  1  rest
+ 24  dom-shell F#3
+ 22  rest
+ 17  vocal     D5
+  7  rest
+  5  vocal     D5
+  4  rest
+ 15  vocal     C#5
+  7  rest
+  6  vocal     C#5
+  6  rest
+ 44  vocal     C5
+ 20  rest
+ 24  dom-shell D#3
+ 13  rest
+ 11  dom-shell D#3
+  1  rest
+ 24  major     A3
+ 23  rest
+  5  vocal     E4
+  6  major     A3
+ 11  vocal     E4
+ 13  rest
+ 26  vocal     E4
+  6  major     A3
+  5  vocal     E4
+  8  major     A3
+  5  vocal     E4
+  7  rest
+  9  major     A3
+  5  vocal     D4
+  7  rest
+  6  vocal     D4
+  7  rest
+ 12  vocal     D4
+ 12  major     G3
+  9  vocal     D4
+  1  rest
+ 10  major     G3
+  9  vocal     D4
+  3  rest
+  4  major     G3
+  5  vocal     D4
+  8  rest
+  7  vocal     D4
+  9  rest
+  4  major     G3
+ 31  vocal     D4
+ 11  rest
+  5  vocal     A3
+  6  rest
+ 24  major     D4
+ 10  rest
+ 10  major     D4
+  2  rest
+  6  vocal     D4
+  9  rest
+ 12  vocal     D4
+  8  rest
+ 13  vocal     D4
+  8  major     G3
+ 14  vocal     D#4
+  9  rest
+  4  major     G3
+ 11  vocal     C4
+  6  major     D4
+  5  vocal     C4
+  8  rest
+ 19  vocal     A3
+  2  rest
+ 24  major     D4
+  9  rest
+  5  vocal     D4
+  6  major     D4
+  8  vocal     D4
+  8  major     G3
+ 15  vocal     D4
+  4  rest
+  4  major     G3
+ 14  vocal     D4
+  6  major     G3
+ 14  vocal     E4
+  6  rest
+  7  major     G3
+ 47  vocal     C#4
+  3  rest
+ 24  major     C4
+ 23  rest
+ 24  major     A3
+ 21  rest
+  5  vocal     E4
+  7  major     A3
+ 11  vocal     E4
+ 12  rest
+ 10  vocal     E4
+  9  major     A3
+  5  vocal     E4
+  8  rest
+ 12  major     A3
+ 36  vocal     E4
+  9  rest
+  4  major     A3
+  5  vocal     D4
+  2  rest
+  4  major     G3
+ 15  vocal     D4
+  4  rest
+  4  major     G3
+  5  vocal     D4
+  5  rest
+ 19  vocal     D4
+  8  major     G3
+  8  vocal     D4
+  7  major     G3
+ 24  vocal     D4
+  9  major     D4
+  2  rest
+ 23  vocal     C4
+ 23  major     D4
+ 22  rest
+ 14  major     G3
+  5  vocal     D4
+  4  rest
+  5  vocal     D4
+  6  rest
+  5  vocal     D4
+  6  rest
+  3  major     G3
+ 14  vocal     D4
+  7  rest
+  5  vocal     E4
+  7  rest
+ 50  vocal     C4
+  7  rest
+ 15  vocal     C4
+  7  rest
+  5  vocal     C4
+  2  rest
+  5  vocal     C4
+  9  rest
+  6  vocal     D4
+  8  major     G3
+ 14  vocal     D4
+  7  major     G3
+  1  rest
+  9  vocal     D4
+  1  rest
+  5  major     G3
+ 16  vocal     E4
+ 14  rest
+ 15  vocal     C4
+ 18  major     C4
+  2  rest
+  5  vocal     A3
+  6  rest
+ 12  vocal     A3
+ 11  major     C4
+  5  vocal     A3
+  4  rest
+ 12  major     C4
+  1  rest
+ 22  vocal     A3
+ 10  major     A3
+ 23  rest
+ 17  vocal     A5
+  8  major     A3
+ 20  rest
+ 17  vocal     A5
+  6  major     A3
+  1  rest
+ 12  major     A3
+ 11  rest
+ 17  vocal     A5
+  6  rest
+ 12  major     A3
+ 11  rest
+ 17  vocal     G5
+  7  major     G3
+ 22  rest
+ 17  vocal     G5
+ 16  rest
+ 10  major     G3
+  2  rest
+ 19  vocal     F#5
+  3  rest
+ 11  major     D4
+  1  rest
+ 10  major     D4
+  1  rest
+ 18  vocal     F#5
+  4  major     D4
+  1  rest
+ 12  major     D4
+ 12  rest
+ 18  vocal     A5
+ 26  rest
+ 16  vocal     A5
+ 10  major     A3
+ 19  rest
+ 19  vocal     A5
+  4  major     A3
+  1  rest
+ 12  major     A3
+ 11  rest
+ 18  vocal     A5
+  4  major     A3
+  1  rest
+ 12  major     A3
+ 11  rest
+ 17  vocal     G5
+  7  major     G3
+ 21  rest
+ 18  vocal     G5
+ 26  rest
+ 15  major     D4
+  1  rest
+ 10  major     D4
+  1  rest
+ 12  major     D4
+  4  rest
+ 15  major     D4
+  1  rest
+ 12  major     D4
+ 14  rest
+ 47  guitar    C4
+  1  rest
+ 21  guitar    E4
+  1  rest
+ 10  guitar    B3
+  1  rest
+ 10  guitar    B3
+  1  rest
+ 46  guitar    F#4
+  1  rest
+ 21  guitar    A3
+  1  rest
+ 66  guitar    G4
+  1  rest
+ 10  bend      D4
+  1  rest
+ 10  guitar    D4
+  1  rest
+ 10  guitar    C4
+  1  rest
+ 21  guitar    A3
+  1  rest
+ 21  guitar    E4
+  1  rest
+ 43  guitar    F#4
+  1  rest
+ 21  guitar    F#4
+  1  rest
+ 22  guitar    A3
+  1  rest
+ 10  guitar    E4
+  1  rest
+ 10  guitar    C5
+  1  rest
+ 10  guitar    G4
+  1  rest
+ 10  guitar    G4
+  1  rest
+ 33  guitar    C5
+  1  rest
+ 10  guitar    D5
+  1  rest
+ 11  guitar    D5
+  1  rest
+ 10  guitar    F#4
+  1  rest
+ 22  guitar    F#4
+  1  rest
+ 21  guitar    A2
+  1  rest
+ 10  guitar    D3
+  1  rest
+  9  guitar    D3
+  1  rest
+ 88  guitar    E5
+  1  rest
+ 64  guitar    E5
+  1  rest
+ 23  guitar    E3
+  1  rest
+ 43  guitar    C4
+  1  rest
+ 21  guitar    E4
+  1  rest
+ 10  guitar    E3
+  1  rest
+ 11  guitar    F#3
+  1  rest
+ 44  guitar    D4
+  1  rest
+ 21  guitar    F#4
+  1  rest
+ 21  guitar    B3
+  1  rest
+ 10  guitar    E4
+  1  rest
+ 10  guitar    C5
+  1  rest
+ 10  guitar    D4
+  1  rest
+ 10  guitar    E4
+  1  rest
+ 22  guitar    C5
+  1  rest
+ 21  guitar    E4
+  1  rest
+ 21  guitar    F#4
+  1  rest
+ 20  guitar    D5
+  1  rest
+ 43  guitar    D5
+  1  rest
+ 11  guitar    A#3
+  1  rest
+ 10  guitar    C4
+  1  rest
+ 10  guitar    E4
+  1  rest
+ 11  guitar    E3
+  1  rest
+ 10  guitar    D#3
+  1  rest
+ 10  guitar    E3
+  1  rest
+  9  guitar    E4
+  1  rest
+ 10  guitar    E3
+  1  rest
+  9  guitar    F#3
+  1  rest
+ 10  guitar    F#4
+  1  rest
+ 20  guitar    F#3
+  1  rest
+ 21  guitar    A4
+  1  rest
+ 10  guitar    D3
+  1  rest
+ 10  guitar    D3
+  1  rest
+ 67  bend      D5
+  1  rest
+255  bend      D5
+ 84  bend      D5
+ 76  rest
+ 15  dom-shell G#3
+ 32  rest
+ 17  dom-shell G#3
+ 75  rest
+ 16  dom-shell G#3
+148  rest
+ 24  major     A3
+ 19  rest
+  5  vocal     E4
+  7  major     A3
+  5  vocal     E4
+ 20  rest
+ 19  vocal     E4
+ 11  major     A3
+ 10  vocal     E4
+  7  major     A3
+ 13  vocal     E4
+ 10  major     A3
+  5  vocal     D4
+  6  rest
+  8  vocal     D4
+  7  rest
+ 11  vocal     D4
+  8  major     G3
+  8  vocal     D4
+  2  rest
+ 10  major     G3
+  3  rest
+  8  vocal     D4
+  1  rest
+  5  major     G3
+  5  vocal     D4
+  3  rest
+  7  vocal     D4
+  1  rest
+ 10  major     G3
+  1  rest
+  5  major     G3
+ 39  vocal     D4
+ 13  rest
+ 22  major     D4
+  1  rest
+ 10  major     D4
+  3  rest
+  5  vocal     D4
+  6  rest
+  5  vocal     D4
+  9  rest
+  5  vocal     D4
+  2  rest
+ 10  major     G3
+  1  rest
+  3  major     G3
+ 13  vocal     D4
+ 11  major     G3
+ 13  vocal     E4
+  5  major     G3
+  1  rest
+  9  vocal     C4
+  8  major     D4
+  5  vocal     C4
+ 12  rest
+ 20  vocal     A3
+  1  rest
+ 22  major     D4
+  1  rest
+ 11  major     D4
+  5  vocal     D4
+  7  rest
+ 13  vocal     D4
+  6  major     G3
+  5  vocal     D4
+  9  major     G3
+  2  rest
+ 15  vocal     D4
+  7  major     G3
+ 20  vocal     E4
+  1  rest
+  9  major     G3
+ 42  vocal     C4
+  5  major     C4
+  1  rest
+ 22  major     C4
+  1  rest
+ 12  major     C4
+ 11  rest
+ 24  major     A3
+ 22  rest
+  6  vocal     E4
+  6  rest
+ 12  vocal     E4
+ 11  rest
+  8  vocal     E4
+  1  rest
+ 11  major     A3
+  5  vocal     E4
+  7  rest
+ 10  major     A3
+ 21  vocal     E4
+ 13  major     A3
+  1  rest
+  5  vocal     D4
+  5  major     A3
+  3  rest
+  5  vocal     D4
+  5  rest
+ 16  vocal     D4
+  8  rest
+  5  vocal     D4
+  3  rest
+ 18  vocal     D4
+  8  major     G3
+ 10  vocal     D4
+  9  major     G3
+ 24  vocal     D4
+ 11  major     D4
+ 15  vocal     C4
+  7  major     D4
+  1  rest
+ 21  major     D4
+  1  rest
+ 12  major     D4
+ 11  rest
+ 24  major     G3
+  2  rest
+  5  vocal     D4
+  3  rest
+  5  vocal     D4
+  6  rest
+  3  major     G3
+ 13  vocal     D4
+  7  rest
+  5  vocal     E4
+  6  rest
+ 20  vocal     C4
+ 14  major     D4
+  1  rest
+ 12  major     D4
+  1  rest
+  5  vocal     A3
+  6  rest
+  8  vocal     A3
+ 13  rest
+  5  vocal     A3
+  2  rest
+  5  vocal     A3
+ 10  major     D4
+  1  rest
+  5  vocal     D4
+  7  major     G3
+  5  vocal     D4
+ 16  rest
+  5  vocal     D4
+  6  major     G3
+  1  rest
+ 10  major     G3
+ 18  vocal     E4
+  6  rest
+  9  major     G3
+ 14  vocal     C4
+ 13  major     C4
+  3  rest
+  5  vocal     A3
+  2  rest
+  6  major     C4
+ 11  vocal     A3
+  7  major     C4
+  5  vocal     A3
+  4  rest
+ 12  major     C4
+  2  rest
+ 24  vocal     A3
+  7  major     A3
+ 25  rest
+ 17  vocal     A5
+ 28  rest
+ 18  vocal     A5
+  3  rest
+ 12  major     A3
+ 11  rest
+  3  major     A3
+ 15  vocal     A5
+  5  rest
+ 12  major     A3
+ 11  rest
+  3  major     G3
+ 14  vocal     G5
+ 28  rest
+  3  major     G3
+ 13  vocal     G5
+ 29  rest
+ 18  vocal     F#5
+  4  rest
+ 12  major     D4
+ 13  rest
+ 17  vocal     F#5
+ 29  rest
+ 17  vocal     A5
+ 28  rest
+ 16  vocal     A5
+ 16  rest
+ 10  major     A3
+  2  rest
+ 18  vocal     A5
+  4  rest
+ 12  major     A3
+ 12  rest
+ 16  vocal     A5
+  8  major     A3
+ 22  rest
+ 17  vocal     G5
+ 28  rest
+ 16  vocal     G5
+  8  major     G3
+ 20  rest
+ 24  major     D4
+ 23  rest
+ 10  major     D4
+  1  rest
+ 10  major     D4
+  1  rest
+  9  major     D4
+  1  rest
+ 10  major     D4
+  1  rest
+
+; Guitar jam | cue at tick 17153, first following event at 17153
+ 46  guitar    A5
+  1  rest
+ 32  guitar    C#5
+  1  rest
+ 10  guitar    B3
+  1  rest
+ 11  guitar    C#4
+  1  rest
+ 10  guitar    A4
+  1  rest
+ 11  guitar    A4
+  1  rest
+ 55  bend      D5
+  1  rest
+ 45  guitar    B4
+  1  rest
+ 11  guitar    B4
+  1  rest
+ 10  guitar    A4
+  1  rest
+ 21  guitar    F#4
+  1  rest
+ 45  guitar    D5
+  1  rest
+ 22  guitar    D5
+  1  rest
+ 10  guitar    F#5
+  1  rest
+ 10  guitar    G5
+  1  rest
+ 10  guitar    G5
+  1  rest
+ 11  guitar    G5
+  1  rest
+ 10  guitar    G5
+  1  rest
+ 10  guitar    G5
+  1  rest
+ 11  guitar    G5
+  1  rest
+ 10  guitar    G5
+  1  rest
+ 10  guitar    F#5
+  1  rest
+ 11  guitar    D5
+  1  rest
+ 45  guitar    D5
+  1  rest
+ 21  guitar    D5
+  1  rest
+ 10  guitar    F#5
+  1  rest
+ 10  guitar    G5
+  1  rest
+ 11  guitar    G5
+  1  rest
+ 10  guitar    G5
+  1  rest
+ 10  guitar    G5
+  1  rest
+ 10  guitar    G5
+  1  rest
+ 10  guitar    G5
+  1  rest
+ 10  guitar    G5
+  1  rest
+  9  guitar    G5
+  1  rest
+ 10  guitar    G5
+  1  rest
+ 11  guitar    G5
+  1  rest
+ 10  guitar    F#5
+  1  rest
+ 22  guitar    D5
+  1  rest
+ 44  bend      A5
+  1  rest
+ 44  guitar    A5
+  1  rest
+ 33  guitar    C#5
+  1  rest
+ 10  guitar    B3
+  1  rest
+ 10  guitar    C#4
+  1  rest
+ 11  guitar    A4
+  1  rest
+ 11  guitar    A4
+  1  rest
+ 56  bend      D5
+  1  rest
+ 45  guitar    B4
+  1  rest
+ 10  guitar    B4
+  1  rest
+ 10  guitar    A4
+  1  rest
+ 20  guitar    F#4
+  1  rest
+ 46  guitar    D5
+  1  rest
+ 21  guitar    D5
+  1  rest
+ 10  guitar    F#5
+  1  rest
+ 10  guitar    G5
+  1  rest
+ 11  guitar    G5
+  1  rest
+ 10  guitar    G5
+  1  rest
+ 10  guitar    G5
+  1  rest
+ 10  guitar    G5
+  1  rest
+ 11  guitar    G5
+  1  rest
+ 10  guitar    G5
+  1  rest
+ 10  guitar    F#5
+  1  rest
+ 11  guitar    D5
+  1  rest
+ 44  guitar    D5
+  1  rest
+ 21  guitar    D5
+  1  rest
+ 10  guitar    F#5
+  1  rest
+ 10  guitar    G5
+  1  rest
+ 11  guitar    G5
+  1  rest
+ 10  guitar    G5
+  1  rest
+ 11  guitar    G5
+  1  rest
+ 10  guitar    G5
+  1  rest
+ 10  guitar    G5
+  1  rest
+ 10  guitar    G5
+  1  rest
+ 10  guitar    G5
+  1  rest
+ 10  guitar    G5
+  1  rest
+ 11  guitar    G5
+  1  rest
+ 10  guitar    F#5
+  1  rest
+ 21  guitar    D5
+  1  rest
+ 44  bend      A5
+  1  rest
+ 44  guitar    A5
+  1  rest
+ 32  guitar    A4
+  1  rest
+  9  guitar    D4
+  1  rest
+ 11  guitar    C#4
+  1  rest
+ 22  guitar    A4
+  1  rest
+ 11  guitar    E4
+  1  rest
+ 10  guitar    C3
+  1  rest
+ 33  guitar    C3
+  1  rest
+ 43  guitar    E3
+  1  rest
+ 10  guitar    E3
+  1  rest
+ 10  guitar    A3
+  1  rest
+ 21  guitar    F#4
+  1  rest
+ 45  guitar    F#4
+  1  rest
+ 22  guitar    A4
+  1  rest
+ 10  guitar    C#5
+  1  rest
+ 21  guitar    D5
+  1  rest
+ 10  guitar    D5
+  1  rest
+ 11  guitar    D5
+  1  rest
+ 10  guitar    G3
+  1  rest
+ 21  guitar    G3
+  1  rest
+ 10  guitar    G3
+  1  rest
+  9  guitar    G3
+  1  rest
+ 11  guitar    G5
+  1  rest
+ 11  guitar    F#5
+  1  rest
+ 21  guitar    D5
+  1  rest
+ 22  guitar    D5
+  1  rest
+ 10  guitar    D5
+  1  rest
+ 33  guitar    D5
+  1  rest
+ 10  guitar    D5
+  1  rest
+ 10  guitar    D5
+  1  rest
+  9  guitar    G3
+  1  rest
+ 10  guitar    G3
+  1  rest
+  9  guitar    G3
+  1  rest
+ 10  guitar    G3
+  1  rest
+ 11  guitar    G3
+  1  rest
+ 10  guitar    D3
+  1  rest
+ 23  guitar    D5
+  1  rest
+ 10  guitar    A#5
+  1  rest
+ 33  guitar    B5
+  1  rest
+ 45  guitar    A5
+  1  rest
+ 32  guitar    A4
+  1  rest
+ 11  guitar    B3
+  1  rest
+ 10  guitar    C#4
+  1  rest
+ 10  guitar    A4
+  1  rest
+ 11  guitar    E4
+  1  rest
+ 10  guitar    A3
+  1  rest
+ 10  guitar    A3
+  1  rest
+ 33  guitar    A3
+  1  rest
+ 44  guitar    E3
+  1  rest
+ 10  guitar    B4
+  1  rest
+ 10  guitar    A4
+  1  rest
+ 20  guitar    F#4
+  1  rest
+ 45  guitar    D3
+  1  rest
+ 22  guitar    D3
+  1  rest
+ 10  guitar    D5
+  1  rest
+ 33  guitar    D5
+  1  rest
+ 10  guitar    D5
+  1  rest
+ 10  guitar    G3
+  1  rest
+  9  guitar    G3
+  1  rest
+ 10  guitar    G3
+  1  rest
+  9  guitar    G3
+  1  rest
+ 10  guitar    G3
+  1  rest
+ 10  guitar    G3
+  1  rest
+ 11  guitar    D3
+  1  rest
+ 22  guitar    D5
+  1  rest
+ 20  guitar    D5
+  1  rest
+ 10  guitar    D3
+  1  rest
+ 55  guitar    D5
+  1  rest
+ 10  guitar    G3
+  1  rest
+ 10  guitar    D5
+  1  rest
+ 10  guitar    D5
+  1  rest
+ 10  guitar    G3
+  1  rest
+ 10  guitar    G3
+  1  rest
+ 10  guitar    D3
+  1  rest
+ 22  guitar    D5
+  1  rest
+  9  guitar    A5
+  1  rest
+ 31  guitar    B5
+  1  rest
+ 45  guitar    A5
+  1  rest
+ 43  guitar    A4
+  1  rest
+ 21  guitar    A4
+  1  rest
+ 11  guitar    C5
+  1  rest
+ 54  guitar    C#5
+  1  rest
+ 10  guitar    C5
+  1  rest
+ 10  guitar    C5
+  1  rest
+ 22  guitar    F#4
+  1  rest
+ 43  guitar    A4
+  1  rest
+ 22  guitar    A4
+  1  rest
+ 23  guitar    E4
+  1  rest
+ 20  guitar    A4
+  1  rest
+  9  guitar    E4
+  1  rest
+ 10  guitar    E4
+  1  rest
+ 11  guitar    E4
+  1  rest
+ 10  guitar    E4
+  1  rest
+ 23  guitar    A4
+  1  rest
+ 21  guitar    E4
+  1  rest
+ 21  bend      B3
+  1  rest
+ 10  guitar    E4
+  1  rest
+ 34  guitar    C#5
+  1  rest
+ 43  guitar    A4
+  1  rest
+ 10  guitar    C5
+  1  rest
+ 11  guitar    A4
+  1  rest
+ 22  guitar    A4
+  1  rest
+ 21  guitar    A4
+  1  rest
+ 21  guitar    F#4
+  1  rest
+ 45  guitar    D5
+  1  rest
+ 41  guitar    D5
+  1  rest
+ 11  guitar    C#5
+  1  rest
+ 34  guitar    D5
+  1  rest
+ 21  guitar    C#5
+  1  rest
+ 20  guitar    A4
+  1  rest
+ 33  guitar    E4
+  1  rest
+ 10  guitar    E4
+  1  rest
+ 32  guitar    E4
+  1  rest
+ 10  guitar    E4
+  1  rest
+ 10  guitar    E4
+  1  rest
+ 11  guitar    F#4
+  1  rest
+ 21  guitar    G4
+  1  rest
+ 42  guitar    G4
+  1  rest
+  7  guitar    G4
+  1  rest
+  7  guitar    E4
+  1  rest
+  6  guitar    E4
+  1  rest
+ 22  guitar    C#4
+  1  rest
+ 31  guitar    E4
+  1  rest
+ 10  guitar    E4
+  1  rest
+ 10  guitar    E4
+  1  rest
+ 10  guitar    F#4
+  1  rest
+ 21  guitar    A4
+  1  rest
+ 21  guitar    A4
+  1  rest
+ 10  guitar    C5
+  1  rest
+  9  guitar    B4
+  1  rest
+ 45  guitar    F#4
+  1  rest
+ 31  guitar    A4
+  1  rest
+ 10  guitar    A4
+  1  rest
+ 21  guitar    E4
+  1  rest
+ 22  guitar    C#4
+  1  rest
+ 21  guitar    C#5
+  1  rest
+  7  guitar    F#4
+  1  rest
+ 14  guitar    G4
+  1  rest
+ 43  guitar    D5
+  1  rest
+ 21  guitar    D4
+  1  rest
+ 20  guitar    E4
+  1  rest
+ 44  guitar    D5
+  1  rest
+ 21  guitar    D5
+  1  rest
+ 10  guitar    D5
+  1  rest
+ 10  guitar    G3
+  1  rest
+ 43  guitar    D5
+  1  rest
+ 21  guitar    D5
+  1  rest
+ 20  guitar    A4
+  1  rest
+ 44  guitar    D5
+  1  rest
+ 21  guitar    D5
+  1  rest
+  9  guitar    E4
+  1  rest
+ 10  guitar    F#4
+  1  rest
+ 10  guitar    A4
+  1  rest
+ 10  guitar    B4
+  1  rest
+ 11  guitar    E4
+  1  rest
+ 10  guitar    F#4
+  1  rest
+ 10  guitar    A4
+  1  rest
+ 10  guitar    B4
+  1  rest
+ 10  guitar    E4
+  1  rest
+ 10  guitar    F#4
+  1  rest
+ 11  guitar    A4
+  1  rest
+ 10  guitar    B4
+  1  rest
+ 10  guitar    E4
+  1  rest
+ 10  guitar    F#4
+  1  rest
+ 10  guitar    A4
+  1  rest
+  9  guitar    B4
+  1  rest
+ 21  guitar    E4
+ 35  rest
+
+; Keyboard and bass exchange | cue at tick 21894, first following event at 21928
+ 12  clav      E4
+ 21  rest
+ 15  clav      G4
+ 19  rest
+ 25  clav      A4
+ 78  rest
+ 13  clav      B4
+ 22  rest
+ 16  clav      A4
+ 53  rest
+ 33  clav      E4
+  4  rest
+ 16  guitar    A4
+ 17  rest
+ 12  clav      G4
+ 23  rest
+ 18  clav      A4
+ 18  rest
+ 25  clav      C5
+ 46  rest
+ 15  clav      B4
+ 69  rest
+ 24  clav      A4
+ 24  rest
+ 15  clav      G4
+ 22  rest
+ 39  clav      E4
+ 16  guitar    B4
+ 42  rest
+ 14  clav      E4
+ 23  rest
+ 16  clav      G4
+ 21  rest
+ 27  clav      A4
+ 83  rest
+ 14  clav      B4
+ 23  rest
+ 17  clav      A4
+ 56  rest
+ 35  clav      E4
+  5  rest
+ 16  guitar    C#5
+ 18  rest
+ 12  clav      A4
+ 25  rest
+ 18  clav      B4
+ 18  rest
+ 26  clav      D5
+ 48  rest
+ 15  clav      C#5
+ 71  rest
+ 24  clav      A4
+ 25  rest
+ 14  clav      G4
+ 22  rest
+ 40  clav      E4
+ 16  guitar    D#5
+  6  rest
+ 58  organ     E4
+ 20  rest
+ 29  organ     G4
+ 15  rest
+ 60  organ     A4
+ 38  rest
+ 30  guitar    C5
+ 19  rest
+ 54  bend      D5
+ 29  rest
+ 25  guitar    C5
+ 15  rest
+ 58  organ     E4
+ 20  rest
+ 29  organ     G4
+ 15  rest
+ 60  organ     A4
+ 26  rest
+ 21  guitar    D4
+ 16  rest
+ 22  guitar    E4
+ 14  rest
+ 20  guitar    G4
+ 17  rest
+ 59  bend      A4
+ 15  rest
+ 58  organ     E4
+ 20  rest
+ 29  organ     G4
+ 15  rest
+ 60  organ     A4
+ 38  rest
+ 30  guitar    C5
+ 19  rest
+ 54  bend      D5
+ 29  rest
+ 25  guitar    C5
+ 15  rest
+ 58  organ     E4
+ 20  rest
+ 29  organ     G4
+ 15  rest
+ 60  organ     A4
+ 26  rest
+ 21  guitar    D4
+ 16  rest
+ 22  guitar    E4
+ 14  rest
+ 20  guitar    G4
+ 17  rest
+ 59  bend      A4
+ 15  rest
+ 66  guitar    A4
+ 44  rest
+ 16  guitar    G4
+  8  rest
+ 42  guitar    A4
+ 43  rest
+ 30  guitar    C5
+ 19  rest
+ 54  bend      D5
+ 29  rest
+ 24  guitar    C5
+ 14  rest
+ 29  guitar    A4
+ 32  rest
+ 29  guitar    G4
+  7  rest
+ 60  guitar    E4
+ 49  rest
+ 20  guitar    D4
+ 16  rest
+ 21  guitar    E4
+ 15  rest
+ 19  guitar    G4
+ 17  rest
+ 57  guitar    A4
+ 14  rest
+ 24  guitar    C5
+ 12  rest
+ 22  guitar    D5
+ 14  rest
+ 55  guitar    E5
+ 28  rest
+ 22  guitar    D5
+ 14  rest
+ 26  guitar    C5
+ 10  rest
+ 11  guitar    A4
+ 12  rest
+ 22  guitar    C5
+ 14  rest
+ 23  guitar    D5
+ 24  rest
+ 36  guitar    E5
+ 11  rest
+ 26  guitar    D5
+ 10  rest
+ 18  guitar    E5
+ 17  rest
+ 23  guitar    F#5
+ 12  rest
+ 57  bend      G5
+ 25  rest
+ 33  guitar    E5
+ 14  rest
+ 21  guitar    F#5
+ 14  rest
+ 18  guitar    G5
+  6  rest
+ 67  bend      A5
+ 14  rest
+ 63  guitar    B4
+ 42  rest
+ 15  guitar    A4
+  8  rest
+ 40  guitar    B4
+ 41  rest
+ 28  guitar    D5
+ 18  rest
+ 51  bend      E5
+ 28  rest
+ 23  guitar    D5
+ 14  rest
+ 27  guitar    B4
+ 30  rest
+ 27  guitar    A4
+  7  rest
+ 57  guitar    F#4
+ 46  rest
+ 20  guitar    E4
+ 14  rest
+ 21  guitar    F#4
+ 14  rest
+ 18  guitar    A4
+ 16  rest
+ 54  guitar    B4
+ 14  rest
+ 22  guitar    D5
+ 12  rest
+ 20  guitar    E5
+ 14  rest
+ 52  guitar    F#5
+ 27  rest
+ 20  guitar    E5
+ 13  rest
+ 25  guitar    D5
+  9  rest
+ 11  guitar    B4
+ 12  rest
+ 20  guitar    D5
+ 13  rest
+ 23  guitar    E5
+ 22  rest
+ 34  guitar    F#5
+ 11  rest
+ 25  guitar    E5
+  9  rest
+ 17  guitar    F#5
+ 16  rest
+ 21  guitar    G#5
+ 12  rest
+ 54  bend      A5
+ 24  rest
+ 31  guitar    F#5
+ 14  rest
+ 20  guitar    G#5
+ 13  rest
+ 17  guitar    A5
+  5  rest
+ 64  bend      B5
+ 13  rest
+
+; Guitar re-entry | cue at tick 27976, first following event at 27976
+ 43  guitar    E4
+  1  rest
+ 33  guitar    E4
+  1  rest
+ 10  guitar    C5
+  1  rest
+ 10  guitar    B4
+  1  rest
+ 10  guitar    A4
+  1  rest
+ 21  guitar    F#4
+  1  rest
+ 21  guitar    A4
+  1  rest
+ 21  guitar    F#4
+  1  rest
+ 43  guitar    D5
+  1  rest
+ 20  bend      D5
+  1  rest
+ 66  guitar    F#5
+  1  rest
+  9  guitar    F#5
+  1  rest
+ 54  guitar    F#5
+  1  rest
+ 21  guitar    E5
+  1  rest
+ 31  guitar    E5
+  1  rest
+  9  guitar    C#5
+  1  rest
+ 11  guitar    D5
+  1  rest
+ 10  guitar    C#5
+  1  rest
+ 43  guitar    B4
+  1  rest
+ 43  guitar    C#5
+  1  rest
+ 10  guitar    C#5
+  1  rest
+ 10  guitar    C#5
+  1  rest
+ 10  guitar    E4
+  1  rest
+  9  guitar    C#4
+  1  rest
+ 10  guitar    E4
+  1  rest
+ 10  guitar    F#4
+  1  rest
+ 10  guitar    E4
+  1  rest
+ 10  guitar    C#4
+  1  rest
+ 10  guitar    C4
+  1  rest
+ 10  guitar    C#4
+  1  rest
+ 10  guitar    E4
+  1  rest
+  9  guitar    C#4
+  1  rest
+ 10  guitar    C#4
+  1  rest
+  9  guitar    C#4
+  1  rest
+ 45  guitar    A4
+  1  rest
+  9  guitar    F5
+  1  rest
+ 31  guitar    F#5
+  1  rest
+ 45  guitar    E5
+  1  rest
+ 10  guitar    D5
+  1  rest
+ 10  guitar    C#5
+  1  rest
+ 20  guitar    C#5
+  1  rest
+ 34  guitar    G5
+  1  rest
+ 10  guitar    G5
+  1  rest
+ 31  guitar    G5
+  1  rest
+ 10  guitar    F#5
+  1  rest
+ 33  guitar    G5
+  1  rest
+ 11  guitar    F#5
+  1  rest
+ 30  guitar    G5
+  1  rest
+ 10  guitar    F#5
+  1  rest
+ 10  guitar    G5
+  1  rest
+ 10  guitar    F#5
+  1  rest
+ 22  guitar    E5
+  1  rest
+ 65  guitar    F#5
+  1  rest
+ 43  guitar    E5
+  1  rest
+ 10  guitar    D5
+  1  rest
+ 21  guitar    D5
+  1  rest
+ 10  guitar    C#5
+  1  rest
+ 43  guitar    B4
+  1  rest
+  9  guitar    C#5
+  1  rest
+ 10  guitar    B4
+  1  rest
+ 10  guitar    A4
+  1  rest
+ 11  guitar    F#4
+  1  rest
+ 11  guitar    F4
+  1  rest
+ 10  guitar    F#4
+  1  rest
+  9  guitar    A4
+  1  rest
+ 10  guitar    F#4
+  1  rest
+ 19  guitar    E4
+  1  rest
+ 44  guitar    A3
+  1  rest
+ 21  guitar    A3
+  1  rest
+  9  guitar    B3
+  1  rest
+ 10  guitar    C4
+  1  rest
+ 22  guitar    C#4
+  1  rest
+ 11  guitar    E4
+  1  rest
+ 10  guitar    F#4
+  1  rest
+ 10  guitar    E4
+  1  rest
+ 10  guitar    C#4
+  1  rest
+ 21  guitar    A4
+  1  rest
+ 10  guitar    F#4
+  1  rest
+ 32  guitar    G4
+  1  rest
+ 20  guitar    D5
+  1  rest
+ 21  guitar    G4
+  1  rest
+ 45  guitar    D5
+  1  rest
+ 20  guitar    A4
+  1  rest
+ 20  guitar    F#4
+  1  rest
+ 34  guitar    D5
+  1  rest
+ 10  guitar    E4
+  1  rest
+ 41  guitar    D5
+  1  rest
+ 11  guitar    C#5
+  1  rest
+ 10  guitar    E4
+  1  rest
+  7  guitar    A4
+  1  rest
+  6  guitar    B4
+  1  rest
+  7  guitar    A4
+  1  rest
+ 20  guitar    E4
+  1  rest
+  9  guitar    D#4
+  1  rest
+ 10  guitar    E4
+  1  rest
+ 10  guitar    A4
+  1  rest
+ 11  guitar    E4
+  1  rest
+ 10  guitar    D#4
+  1  rest
+ 10  guitar    E4
+  1  rest
+ 10  guitar    A4
+  1  rest
+ 10  guitar    E4
+  1  rest
+ 10  guitar    B4
+  1  rest
+  9  guitar    E4
+  1  rest
+ 21  guitar    D#4
+  1  rest
+ 21  guitar    C#5
+  1  rest
+  9  guitar    D4
+  1  rest
+ 10  guitar    A4
+  1  rest
+  9  guitar    A3
+  1  rest
+  9  guitar    E5
+  1  rest
+ 45  guitar    E5
+  1  rest
+ 21  guitar    E4
+  1  rest
+ 43  guitar    E5
+  1  rest
+ 21  guitar    E4
+  1  rest
+ 40  guitar    E5
+  1  rest
+ 21  guitar    E4
+  1  rest
+ 44  guitar    E5
+  1  rest
+ 21  guitar    E4
+  1  rest
+ 10  guitar    E5
+  1  rest
+ 10  guitar    E4
+  1  rest
+ 10  guitar    E4
+  1  rest
+ 10  guitar    E4
+  1  rest
+  9  guitar    E4
+  1  rest
+ 10  guitar    E4
+  1  rest
+ 10  guitar    E4
+  1  rest
+  9  guitar    E4
+  1  rest
+ 11  guitar    E4
+  1  rest
+ 10  guitar    E4
+  1  rest
+ 10  guitar    C#5
+  1  rest
+ 11  guitar    E4
+  1  rest
+  9  guitar    D#4
+  1  rest
+ 10  guitar    E4
+  1  rest
+  9  guitar    A4
+  1  rest
+ 10  guitar    A4
+  1  rest
+ 10  guitar    B4
+  1  rest
+ 11  guitar    E4
+  1  rest
+ 10  guitar    D#4
+  1  rest
+ 10  guitar    E4
+  1  rest
+ 10  guitar    A4
+  1  rest
+  9  guitar    A#4
+  1  rest
+  9  guitar    B4
+  1  rest
+  9  guitar    E4
+  1  rest
+ 11  guitar    D#4
+  1  rest
+ 10  guitar    E4
+  1  rest
+ 10  guitar    C#5
+  1  rest
+ 10  guitar    D4
+  1  rest
+ 10  guitar    E4
+  1  rest
+ 10  guitar    E4
+  1  rest
+  9  guitar    E4
+  1  rest
+ 10  guitar    E4
+  1  rest
+ 10  guitar    E4
+  1  rest
+ 10  guitar    E4
+  1  rest
+ 10  guitar    D#4
+  1  rest
+ 10  guitar    A4
+  1  rest
+ 10  guitar    E4
+  1  rest
+  9  guitar    E4
+  1  rest
+ 10  guitar    E4
+  1  rest
+  9  guitar    E4
+  1  rest
+ 44  guitar    E5
+  1  rest
+ 20  guitar    E4
+  1  rest
+ 41  guitar    E5
+  1  rest
+ 21  guitar    E4
+  1  rest
+ 20  guitar    E5
+  1  rest
+ 21  guitar    E4
+  1  rest
+ 44  guitar    D4
+  1  rest
+ 20  guitar    E4
+  1  rest
+ 41  guitar    D5
+  1  rest
+ 10  guitar    C#5
+  1  rest
+ 31  guitar    D5
+  1  rest
+ 20  guitar    C#5
+  1  rest
+ 22  guitar    B4
+  1  rest
+ 10  guitar    A4
+  1  rest
+ 10  guitar    B4
+  1  rest
+ 10  guitar    A4
+  1  rest
+  9  guitar    F#4
+  1  rest
+  9  guitar    F4
+  1  rest
+ 10  guitar    F#4
+  1  rest
+ 10  guitar    A4
+  1  rest
+ 32  guitar    G4
+  1  rest
+ 19  guitar    G4
+  1  rest
+  9  guitar    D4
+  1  rest
+  9  guitar    D#4
+  1  rest
+ 10  guitar    G4
+  1  rest
+ 11  guitar    A4
+  1  rest
+ 10  guitar    B4
+  1  rest
+ 10  guitar    C#5
+  1  rest
+  6  guitar    D5
+  1  rest
+  6  guitar    B4
+  1  rest
+  6  guitar    B4
+  1  rest
+ 10  guitar    A4
+  1  rest
+  9  guitar    B4
+  1  rest
+ 10  guitar    A4
+  1  rest
+ 10  guitar    A#4
+  1  rest
+  9  guitar    G4
+  1  rest
+ 10  guitar    G4
+  1  rest
+ 10  guitar    A4
+  1  rest
+ 10  guitar    E4
+  1  rest
+ 20  guitar    D4
+  1  rest
+ 45  guitar    A3
+  1  rest
+  9  guitar    F5
+  1  rest
+ 54  guitar    F#5
+  1  rest
+ 21  guitar    E5
+  1  rest
+ 21  guitar    F#5
+  1  rest
+  6  guitar    F#5
+  1  rest
+ 13  guitar    F5
+  1  rest
+ 43  guitar    E5
+  1  rest
+ 10  guitar    D5
+  1  rest
+ 10  guitar    C#5
+  1  rest
+  9  guitar    C#5
+  1  rest
+ 10  guitar    E5
+  1  rest
+ 20  guitar    C#5
+  1  rest
+ 10  guitar    B4
+  1  rest
+ 10  guitar    C#5
+  1  rest
+ 21  guitar    C#5
+  1  rest
+ 10  guitar    E5
+  1  rest
+ 10  guitar    C#5
+  1  rest
+ 10  guitar    B4
+  1  rest
+ 10  guitar    C#5
+  1  rest
+ 10  guitar    C#5
+  1  rest
+ 10  guitar    B4
+  1  rest
+ 10  guitar    A4
+  1  rest
+  9  guitar    F#4
+  1  rest
+ 10  guitar    F4
+  1  rest
+ 10  guitar    F#4
+  1  rest
+  9  guitar    C#5
+  1  rest
+ 10  guitar    E4
+  1  rest
+  9  guitar    D#4
+  1  rest
+ 10  guitar    E4
+  1  rest
+ 10  guitar    A4
+  1  rest
+  9  guitar    E4
+  1  rest
+ 10  guitar    B4
+  1  rest
+  9  guitar    E4
+  1  rest
+ 10  guitar    D#4
+  1  rest
+ 10  guitar    E4
+  1  rest
+ 10  guitar    A4
+  1  rest
+ 10  guitar    E4
+  1  rest
+  9  guitar    B4
+  1  rest
+  9  guitar    E4
+  1  rest
+ 10  guitar    D#4
+  1  rest
+  9  guitar    E4
+  1  rest
+  9  guitar    C#5
+  1  rest
+  9  guitar    C#5
+  1  rest
+ 10  guitar    D4
+  1  rest
+  9  guitar    E4
+  1  rest
+  9  guitar    E4
+  1  rest
+  9  guitar    E4
+  1  rest
+ 10  guitar    E4
+  1  rest
+  9  guitar    E4
+  1  rest
+ 10  guitar    E4
+  1  rest
+ 10  guitar    E4
+  1  rest
+ 10  guitar    E4
+  1  rest
+ 10  guitar    E4
+  1  rest
+ 10  guitar    E4
+  1  rest
+ 10  guitar    E4
+  1  rest
+ 10  guitar    E4
+  1  rest
+ 10  guitar    E4
+  1  rest
+ 10  guitar    E5
+  1  rest
+ 32  guitar    F#5
+  1  rest
+ 21  guitar    E5
+  1  rest
+ 31  guitar    F#5
+  1  rest
+ 10  guitar    E5
+  1  rest
+ 21  guitar    F#5
+  1  rest
+ 31  guitar    F#5
+  1  rest
+  9  guitar    E5
+  1  rest
+ 21  guitar    F#5
+  1  rest
+ 31  guitar    F#5
+  1  rest
+  9  guitar    F#5
+  1  rest
+ 10  guitar    F#5
+  1  rest
+ 10  guitar    E5
+  1  rest
+ 32  guitar    F#5
+  1  rest
+  9  guitar    E5
+  1  rest
+ 30  guitar    F#5
+  1  rest
+ 10  guitar    E5
+  1  rest
+ 30  guitar    F#5
+  1  rest
+  9  guitar    E5
+  1  rest
+ 32  guitar    F#5
+  1  rest
+ 10  guitar    E5
+  1  rest
+ 30  guitar    G5
+  1  rest
+  9  guitar    E5
+  1  rest
+ 31  guitar    F#5
+  1  rest
+  9  guitar    E5
+  1  rest
+ 31  guitar    F#5
+  1  rest
+ 10  guitar    E5
+  1  rest
+ 32  bend      F#5
+  1  rest
+ 10  guitar    E5
+  1  rest
+ 43  guitar    A5
+  1  rest
+  9  guitar    G#5
+  1  rest
+ 76  guitar    A5
+  1  rest
+ 20  guitar    A5
+  1  rest
+ 20  guitar    B5
+  1  rest
+ 33  guitar    C#5
+  1  rest
+ 10  guitar    B5
+  1  rest
+ 20  guitar    F#4
+  1  rest
+ 40  guitar    B5
+  1  rest
+ 40  guitar    A5
+  1  rest
+ 10  guitar    G5
+  1  rest
+ 32  guitar    A5
+  1  rest
+ 22  guitar    A5
+  1  rest
+ 20  guitar    A5
+  1  rest
+  9  guitar    A5
+  1  rest
+  9  guitar    A5
+  1  rest
+ 21  guitar    F#5
+  1  rest
+ 20  guitar    F#5
+  1  rest
+ 30  guitar    F#5
+  1  rest
+ 10  guitar    E5
+  1  rest
+ 10  guitar    F#5
+  1  rest
+ 10  guitar    E5
+  1  rest
+  9  guitar    D3
+  1  rest
+ 10  guitar    E5
+  1  rest
+  9  guitar    C#5
+  1  rest
+  9  guitar    C5
+  1  rest
+  9  guitar    C#5
+  1  rest
+ 10  guitar    E5
+  1  rest
+  9  guitar    A4
+  1  rest
+ 10  guitar    G#4
+  1  rest
+  9  guitar    A4
+  1  rest
+ 10  guitar    A3
+  1  rest
+ 10  guitar    C#5
+  1  rest
+  9  guitar    C5
+  1  rest
+ 21  guitar    C#5
+  1  rest
+ 43  guitar    A5
+  1  rest
+ 10  guitar    B5
+  1  rest
+ 75  guitar    A5
+  1  rest
+ 10  guitar    C#6
+  1  rest
+ 30  guitar    C#5
+  1  rest
+ 10  guitar    C#5
+  1  rest
+ 53  guitar    D5
+  1  rest
+ 64  guitar    D5
+  1  rest
+ 63  guitar    D5
+  1  rest
+ 64  guitar    D5
+  1  rest
+105  guitar    D6
+  1  rest
+ 62  guitar    D5
+  1  rest
+ 20  guitar    D5
+  1  rest
+ 21  guitar    D5
+  1  rest
+ 10  guitar    D5
+  1  rest
+  9  guitar    A4
+  1  rest
+ 21  guitar    A4
+  1  rest
+ 22  guitar    E4
+  1  rest
+ 10  guitar    C5
+  1  rest
+ 20  guitar    C#5
+  1  rest
+  9  guitar    C#5
+  1  rest
+  9  guitar    E5
+  1  rest
+  9  guitar    C#5
+  1  rest
+ 10  guitar    B4
+  1  rest
+ 10  guitar    C#5
+  1  rest
+ 10  guitar    C#5
+  1  rest
+ 10  guitar    C#5
+  1  rest
+ 10  guitar    A4
+  1  rest
+  9  guitar    F#4
+  1  rest
+ 10  guitar    F4
+  1  rest
+ 10  guitar    F#4
+  1  rest
+  9  guitar    A4
+  1  rest
+ 10  guitar    F#4
+  1  rest
+ 41  guitar    D5
+  1  rest
+ 20  guitar    E4
+  1  rest
+ 11  guitar    D5
+  1  rest
+ 10  guitar    C#5
+  1  rest
+ 10  guitar    E4
+  1  rest
+ 10  guitar    D#4
+  1  rest
+ 20  guitar    E4
+  1  rest
+ 20  guitar    A4
+  1  rest
+ 10  guitar    B4
+  1  rest
+ 10  guitar    E4
+  1  rest
+ 10  guitar    D#4
+  1  rest
+ 10  guitar    E4
+  1  rest
+  9  guitar    A4
+  1  rest
+ 10  guitar    E4
+  1  rest
+  9  guitar    E3
+  1  rest
+  9  guitar    E4
+  1  rest
+ 10  guitar    D#4
+  1  rest
+ 10  guitar    E4
+  1  rest
+ 11  guitar    C#5
+  1  rest
+ 10  guitar    D5
+  1  rest
+  9  guitar    A4
+  1  rest
+ 10  guitar    A4
+  1  rest
+  9  guitar    G#4
+  1  rest
+  9  guitar    A4
+  1  rest
+ 11  guitar    E4
+  1  rest
+ 11  guitar    F4
+  1  rest
+ 10  guitar    G4
+  1  rest
+ 11  guitar    G#4
+  1  rest
+  9  guitar    G#4
+  1  rest
+  9  guitar    A4
+  1  rest
+  9  guitar    C#4
+  1  rest
+  8  guitar    A4
+  1  rest
+ 10  guitar    A#4
+  1  rest
+ 10  guitar    B4
+  1  rest
+ 10  guitar    C5
+  1  rest
+ 10  guitar    C5
+  1  rest
+ 10  guitar    C#5
+  1  rest
+  9  guitar    C5
+  1  rest
+  9  guitar    C#5
+  1  rest
+ 10  guitar    D5
+  1  rest
+ 42  guitar    E5
+  1  rest
+ 20  guitar    E4
+  1  rest
+ 42  guitar    E5
+  1  rest
+ 22  guitar    E4
+  1  rest
+ 20  guitar    E5
+  1  rest
+ 20  guitar    E4
+  1  rest
+ 42  guitar    F#5
+  1  rest
+ 21  guitar    E5
+  1  rest
+ 10  guitar    F#5
+  1  rest
+ 20  guitar    F#5
+  1  rest
+ 10  guitar    E5
+  1  rest
+ 21  guitar    F#5
+  1  rest
+ 19  guitar    E5
+  1  rest
+ 10  guitar    F#5
+  1  rest
+  9  guitar    G5
+  1  rest
+ 10  guitar    A5
+  1  rest
+ 10  guitar    F#5
+  1  rest
+  9  guitar    F5
+  1  rest
+ 10  guitar    F#5
+  1  rest
+ 10  guitar    A5
+  1  rest
+ 31  guitar    F#5
+  1  rest
+  9  guitar    A5
+  1  rest
+ 10  guitar    F#5
+  1  rest
+ 10  guitar    F#5
+  1  rest
+  9  guitar    F#5
+  1  rest
+ 10  guitar    A5
+  1  rest
+  9  guitar    F#5
+  1  rest
+ 10  guitar    F#5
+  1  rest
+  9  guitar    F#5
+  1  rest
+ 10  guitar    F#5
+  1  rest
+ 31  guitar    F#5
+  1  rest
+  9  guitar    A5
+  1  rest
+ 31  guitar    F#5
+  1  rest
+  9  guitar    A5
+  1  rest
+ 10  guitar    E5
+  1  rest
+  9  guitar    B5
+  1  rest
+ 10  guitar    A5
+  1  rest
+  9  guitar    E5
+  1  rest
+ 10  guitar    C#6
+  1  rest
+ 10  guitar    A5
+  1  rest
+ 10  guitar    E5
+  1  rest
+
+; Peak | cue at tick 35584, first following event at 35584
+ 10  guitar    B5
+  1  rest
+  9  guitar    A5
+  1  rest
+ 10  guitar    A3
+  1  rest
+ 10  guitar    A3
+  1  rest
+  9  guitar    A3
+  1  rest
+ 10  guitar    E5
+  1  rest
+  9  guitar    E4
+  1  rest
+ 10  guitar    A5
+  1  rest
+ 10  guitar    A3
+  1  rest
+ 11  guitar    A3
+  1  rest
+ 10  guitar    A3
+  1  rest
+ 11  guitar    A3
+  1  rest
+  9  guitar    E4
+  1  rest
+ 10  guitar    A3
+  1  rest
+  9  guitar    A3
+  1  rest
+ 10  guitar    A3
+  1  rest
+ 10  guitar    A3
+  1  rest
+ 10  guitar    E5
+  1  rest
+ 10  guitar    D5
+  1  rest
+ 11  guitar    A3
+  1  rest
+  9  guitar    A3
+  1  rest
+ 10  guitar    A3
+  1  rest
+ 10  guitar    A3
+  1  rest
+ 10  guitar    E5
+  1  rest
+ 10  guitar    D6
+  1  rest
+ 10  guitar    A3
+  1  rest
+ 10  guitar    E5
+  1  rest
+ 11  guitar    A3
+  1  rest
+  9  guitar    A3
+  1  rest
+  9  guitar    E5
+  1  rest
+ 10  guitar    E4
+  1  rest
+  9  guitar    A3
+  1  rest
+ 11  guitar    A3
+  1  rest
+ 10  guitar    A3
+  1  rest
+ 10  guitar    A3
+  1  rest
+ 10  guitar    A3
+  1  rest
+  9  guitar    E4
+  1  rest
+ 10  guitar    A3
+  1  rest
+  9  guitar    A3
+  1  rest
+  9  guitar    A3
+  1  rest
+ 10  guitar    A5
+  1  rest
+ 11  guitar    E5
+  1  rest
+ 10  guitar    D5
+  1  rest
+ 10  guitar    E5
+  1  rest
+ 10  guitar    E5
+  1  rest
+  9  guitar    A3
+  1  rest
+ 10  guitar    A3
+  1  rest
+  9  guitar    E5
+  1  rest
+ 10  guitar    B5
+  1  rest
+ 10  guitar    A3
+  1  rest
+ 10  guitar    E5
+  1  rest
+ 10  guitar    A3
+  1  rest
+ 10  guitar    A3
+  1  rest
+  9  guitar    E5
+  1  rest
+  9  guitar    D5
+  1  rest
+  9  guitar    A3
+  1  rest
+ 11  guitar    A3
+  1  rest
+ 10  guitar    A3
+  1  rest
+ 10  guitar    A3
+  1  rest
+ 10  guitar    E5
+  1  rest
+ 10  guitar    E5
+  1  rest
+  9  guitar    A3
+  1  rest
+ 10  guitar    E4
+  1  rest
+  9  guitar    E4
+  1  rest
+ 11  guitar    A5
+  1  rest
+ 10  guitar    E5
+  1  rest
+ 10  guitar    A3
+  1  rest
+ 10  guitar    A5
+  1  rest
+  9  guitar    A3
+  1  rest
+  9  guitar    B5
+  1  rest
+ 10  guitar    A3
+  1  rest
+  9  guitar    A3
+  1  rest
+ 10  guitar    A3
+  1  rest
+ 11  guitar    A3
+  1  rest
+ 10  guitar    E5
+  1  rest
+ 10  guitar    D4
+  1  rest
+ 10  guitar    A3
+  1  rest
+  9  guitar    E5
+  1  rest
+ 10  guitar    A3
+  1  rest
+  9  guitar    A3
+  1  rest
+ 10  guitar    E5
+  1  rest
+ 10  guitar    E4
+  1  rest
+ 10  guitar    A3
+  1  rest
+ 10  guitar    E5
+  1  rest
+ 10  guitar    A3
+  1  rest
+  9  guitar    A3
+  1  rest
+  9  guitar    E5
+  1  rest
+ 10  guitar    E4
+  1  rest
+ 10  guitar    A3
+  1  rest
+ 11  guitar    E5
+  1  rest
+ 10  guitar    B5
+  1  rest
+ 96  guitar    C#6
+  1  rest
+ 41  guitar    C#6
+  1  rest
+ 44  guitar    F#4
+  1  rest
+ 43  guitar    F#4
+  1  rest
+ 43  guitar    C#5
+  1  rest
+ 41  guitar    F#4
+  1  rest
+  9  guitar    C5
+  1  rest
+ 10  guitar    B5
+  1  rest
+ 20  guitar    F#4
+  1  rest
+ 20  guitar    A5
+  1  rest
+ 20  guitar    C4
+  1  rest
+ 42  guitar    A4
+  1  rest
+ 20  guitar    A4
+  1  rest
+  9  guitar    C#5
+  1  rest
+ 10  guitar    C#5
+  1  rest
+ 10  guitar    F#4
+  1  rest
+ 11  guitar    A4
+  1  rest
+ 11  guitar    E4
+  1  rest
+ 10  guitar    E4
+  1  rest
+ 10  guitar    E4
+  1  rest
+ 31  guitar    E4
+  1  rest
+ 44  guitar    E3
+  1  rest
+  9  guitar    E3
+  1  rest
+  9  guitar    A4
+  1  rest
+ 20  guitar    F#4
+  1  rest
+ 44  guitar    D3
+  1  rest
+ 21  guitar    D4
+  1  rest
+  9  guitar    C#5
+  1  rest
+ 21  guitar    D5
+  1  rest
+ 10  guitar    D5
+  1  rest
+ 10  guitar    G3
+  1  rest
+ 10  guitar    G3
+  1  rest
+  9  guitar    G3
+  1  rest
+  9  guitar    G3
+  1  rest
+ 10  guitar    G3
+  1  rest
+  9  guitar    G3
+  1  rest
+ 11  guitar    G5
+  1  rest
+ 10  guitar    F#5
+  1  rest
+ 21  guitar    D5
+  1  rest
+ 21  guitar    D5
+  1  rest
+ 10  guitar    D5
+  1  rest
+ 10  guitar    D5
+  1  rest
+ 10  guitar    G3
+  1  rest
+ 10  guitar    G3
+  1  rest
+ 10  guitar    G3
+  1  rest
+  9  guitar    G3
+  1  rest
+ 10  guitar    G3
+  1  rest
+  9  guitar    G3
+  1  rest
+  9  guitar    G5
+  1  rest
+ 10  guitar    G5
+  1  rest
+ 10  guitar    G3
+  1  rest
+ 10  guitar    F#5
+  1  rest
+ 22  guitar    D5
+  1  rest
+ 10  guitar    A5
+  1  rest
+ 31  guitar    B5
+  1  rest
+ 44  guitar    A5
+  1  rest
+ 20  guitar    A4
+  1  rest
+  9  guitar    E4
+  1  rest
+ 10  guitar    B3
+  1  rest
+ 10  guitar    C#4
+  1  rest
+ 11  guitar    C#5
+  1  rest
+ 22  guitar    E4
+  1  rest
+  9  guitar    E4
+  1  rest
+ 77  guitar    C#5
+  1  rest
+ 10  guitar    B4
+  1  rest
+  9  guitar    A4
+  1  rest
+ 20  guitar    F#4
+  1  rest
+ 44  guitar    D3
+  1  rest
+ 20  guitar    D3
+  1  rest
+ 10  guitar    C#5
+  1  rest
+ 10  guitar    D5
+  1  rest
+ 10  guitar    D5
+  1  rest
+ 10  guitar    G3
+  1  rest
+ 10  guitar    G3
+  1  rest
+  9  guitar    G3
+  1  rest
+ 10  guitar    G3
+  1  rest
+ 10  guitar    G3
+  1  rest
+  9  guitar    G3
+  1  rest
+ 10  guitar    G3
+  1  rest
+ 10  guitar    G3
+  1  rest
+ 11  guitar    D3
+  1  rest
+ 22  guitar    D5
+  1  rest
+ 20  guitar    D5
+  1  rest
+  9  guitar    D5
+  1  rest
+  9  guitar    D5
+  1  rest
+ 10  guitar    D5
+  1  rest
+ 10  guitar    G3
+  1  rest
+ 10  guitar    G3
+  1  rest
+ 10  guitar    G3
+  1  rest
+ 10  guitar    G3
+  1  rest
+  9  guitar    G3
+  1  rest
+ 10  guitar    G3
+  1  rest
+ 10  guitar    G3
+  1  rest
+  9  guitar    G3
+  1  rest
+  9  guitar    D3
+  1  rest
+ 20  guitar    D5
+  1  rest
+ 10  guitar    D5
+  1  rest
+ 32  guitar    B5
+  1  rest
+
+; Outro | cue at tick 38358, first following event at 38358
+ 45  guitar    A5
+  1  rest
+ 31  guitar    C#5
+  1  rest
+  9  guitar    B3
+  1  rest
+ 11  guitar    C#4
+  1  rest
+ 10  guitar    A4
+  1  rest
+ 11  guitar    A4
+  1  rest
+ 53  bend      D5
+  1  rest
+ 44  guitar    B4
+  1  rest
+  9  guitar    B4
+  1  rest
+ 10  guitar    A4
+  1  rest
+ 21  guitar    F#4
+  1  rest
+ 44  guitar    D5
+  1  rest
+ 21  guitar    D5
+  1  rest
+ 10  guitar    F#5
+  1  rest
+ 10  guitar    G5
+  1  rest
+ 10  guitar    G5
+  1  rest
+ 10  guitar    G5
+  1  rest
+ 10  guitar    G5
+  1  rest
+ 10  guitar    G5
+  1  rest
+ 10  guitar    G5
+  1  rest
+ 10  guitar    G5
+  1  rest
+  9  guitar    F#5
+  1  rest
+ 10  guitar    D5
+  1  rest
+ 44  guitar    D5
+  1  rest
+ 20  guitar    D5
+  1  rest
+ 10  guitar    F#5
+  1  rest
+ 10  guitar    G5
+  1  rest
+ 10  guitar    G5
+  1  rest
+ 10  guitar    G5
+  1  rest
+ 10  guitar    G5
+  1  rest
+ 10  guitar    G5
+  1  rest
+ 10  guitar    G5
+  1  rest
+  9  guitar    G5
+  1  rest
+  9  guitar    G5
+  1  rest
+ 10  guitar    G5
+  1  rest
+ 11  guitar    G5
+  1  rest
+ 10  guitar    F#5
+  1  rest
+ 23  guitar    D5
+  1  rest
+ 42  bend      A5
+  1  rest
+ 45  guitar    A5
+  1  rest
+ 30  guitar    C#5
+  1  rest
+  9  guitar    B3
+  1  rest
+ 11  guitar    C#4
+  1  rest
+ 10  guitar    A4
+  1  rest
+ 11  guitar    A4
+  1  rest
+ 55  bend      D5
+  1  rest
+ 43  guitar    B4
+  1  rest
+  9  guitar    B4
+  1  rest
+ 10  guitar    A4
+  1  rest
+ 20  guitar    F#4
+  1  rest
+ 45  guitar    D5
+  1  rest
+ 21  guitar    D5
+  1  rest
+ 10  guitar    F#5
+  1  rest
+  9  guitar    G5
+  1  rest
+ 11  guitar    G5
+  1  rest
+ 10  guitar    G5
+  1  rest
+ 10  guitar    G5
+  1  rest
+ 10  guitar    G5
+  1  rest
+  9  guitar    G5
+  1  rest
+ 10  guitar    G5
+  1  rest
+  9  guitar    F#5
+  1  rest
+ 10  guitar    D5
+  1  rest
+ 44  guitar    D5
+  1  rest
+ 21  guitar    D5
+  1  rest
+  9  guitar    F#5
+  1  rest
+ 10  guitar    G5
+  1  rest
+ 10  guitar    G5
+  1  rest
+ 10  guitar    G5
+  1  rest
+ 10  guitar    G5
+  1  rest
+ 10  guitar    G5
+  1  rest
+ 10  guitar    G5
+  1  rest
+ 10  guitar    G5
+  1  rest
+  9  guitar    G5
+  1  rest
+ 10  guitar    G5
+  1  rest
+ 10  guitar    G5
+  1  rest
+  9  guitar    F#5
+  1  rest
+ 21  guitar    D5
+  1  rest
+ 42  bend      A5
+  1  rest
+ 44  guitar    A5
+  1  rest
+ 30  guitar    C#5
+  1  rest
+ 10  guitar    B3
+  1  rest
+ 11  guitar    C#4
+  1  rest
+ 10  guitar    A4
+  1  rest
+ 11  guitar    A4
+  1  rest
+ 54  bend      D5
+  1  rest
+ 44  guitar    B4
+  1  rest
+  9  guitar    B4
+  1  rest
+ 10  guitar    A4
+  1  rest
+ 20  guitar    F#4
+  1  rest
+ 45  guitar    D5
+  1  rest
+ 21  guitar    D5
+  1  rest
+ 10  guitar    F#5
+  1  rest
+ 10  guitar    G5
+  1  rest
+ 10  guitar    G5
+  1  rest
+ 10  guitar    G5
+  1  rest
+ 10  guitar    G5
+  1  rest
+ 10  guitar    G5
+  1  rest
+ 10  guitar    G5
+  1  rest
+  9  guitar    G5
+  1  rest
+  9  guitar    F#5
+  1  rest
+  9  guitar    D5
+  1  rest
+ 46  guitar    D5
+  1  rest
+ 20  guitar    D5
+  1  rest
+ 10  guitar    F#5
+  1  rest
+  9  guitar    G5
+  1  rest
+ 10  guitar    G5
+  1  rest
+ 10  guitar    G5
+  1  rest
+ 10  guitar    G5
+  1  rest
+ 10  guitar    G5
+  1  rest
+  9  guitar    G5
+  1  rest
+ 10  guitar    G5
+  1  rest
+ 10  guitar    G5
+  1  rest
+ 10  guitar    G5
+  1  rest
+ 10  guitar    G5
+  1  rest
+ 11  guitar    F#5
+  1  rest
+ 22  guitar    D5
+  1  rest
+ 41  bend      A5
+  1  rest
+192  guitar    D5
+118  rest

@@ -1,0 +1,522 @@
+; Native VIC-II multicolor bitmap, independent light banks, and performance animation.
+; The SID and lights share a 100 Hz timebase. Drawing is spread across ticks.
+; Preserve the zero-page work area and display registers used on exit.
+; Blank the display while switching CIA 2 bank bits and setting up color RAM.
+graphics_init
+    ldx #11
+save_zp
+    lda $f3,x
+    sta shadow_zp,x
+    dex
+    bpl save_zp
+    lda $dd00
+    sta bank_saved
+    lda $d011
+    and #$7f
+    sta v11
+    lda $d016
+    sta v16
+    lda $d018
+    sta v18
+    lda $d015
+    sta v15
+    lda #$0b
+    sta $d011
+    lda #0
+    sta $d020
+    sta $d021
+    sta $d015
+    sta $d017
+    sta $d01b
+    sta $d01c
+    sta $d01d
+    lda $dd00
+    and #$fc
+    sta $dd00
+    ldx #0
+; Populate all 1000 visible cells. The last 256-byte copy starts at offset
+; $2e8 (744), intentionally overlapping the previous copy to stop at 999.
+copy_colors
+    lda original_color,x
+    sta $d800,x
+    lda original_color+$100,x
+    sta $d900,x
+    lda original_color+$200,x
+    sta $da00,x
+    lda original_color+$2e8,x
+    sta $dae8,x
+    inx
+    bne copy_colors
+; In VIC bank 3, $d018 = $08 selects screen $c000 and bitmap $e000.
+; Enable multicolor ($d016) and bitmap display ($d011).
+    lda #$08
+    sta $d018
+    lda #$18
+    sta $d016
+    lda #$3b
+    sta $d011
+    lda #0
+    sta counter
+    sta counter+1
+    sta cue_index
+    sta sweep
+    sta sweep_wait
+    sta pose_rem
+    sta pose_seq
+    sta gleam
+    sta cooldown
+    lda #1
+    sta sweep_dir
+    jsr reset_beams
+    ldx #15
+; Sprite X/Y registers alternate. Lamps 6 and 7 use $d010 for X bit 8.
+; Pointer $30 addresses the blank sprite at bank base + $30 * 64 = $cc00.
+spark_position
+    lda lamp_xy,x
+    sta $d000,x
+    dex
+    bpl spark_position
+    lda #%11000000
+    sta $d010
+    ldx #7
+spark_black
+    lda #$30
+    sta $c3f8,x
+    lda #15
+    sta $d027,x
+    dex
+    bpl spark_black
+    lda #$ff
+    sta $d015
+    rts
+
+; Disable show sprites, switch back to the caller's VIC bank and restore
+; the saved display registers and zero-page workspace.
+graphics_exit
+    lda #0
+    sta $d015
+    lda bank_saved
+    sta $dd00
+    lda v18
+    sta $d018
+    lda v16
+    sta $d016
+    lda v11
+    sta $d011
+    lda v15
+    sta $d015
+    ldx #11
+restore_zp
+    lda shadow_zp,x
+    sta $f3,x
+    dex
+    bpl restore_zp
+    rts
+
+; counter is the current score tick. Compare both bytes before adopting
+; a cue. A look selects six beam-zone colors, a 16-color band palette,
+; and a delay between sweep frames. A cue can change all three together.
+stage_tick
+    ldx cue_index
+    lda counter
+    cmp cue_tick_lo,x
+    bne same_cue
+    lda counter+1
+    cmp cue_tick_hi,x
+    bne same_cue
+    lda cue_kind,x
+    sta look
+    tay
+    lda sweep_rate,y
+    sta sweep_delay
+    tya
+    asl
+    sta scratch
+    asl
+    clc
+    adc scratch
+    sta wash_base
+    lda look
+    asl
+    asl
+    asl
+    asl
+    tay
+    ldx #0
+; Keep the palette in both nibble positions. wash_band can recolor either
+; screen nibble without shifting the mapped color four times per cell.
+gel_copy
+    lda art_gels,y
+    sta gel_lo,x
+    asl
+    asl
+    asl
+    asl
+    sta gel_hi,x
+    inx
+    iny
+    cpx #16
+    bne gel_copy
+    lda #0
+    sta art_pos
+    sta art_page
+    lda #1
+    sta art_active
+    inc cue_index
+same_cue
+    inc counter
+    bne time_ready
+    inc counter+1
+time_ready
+    jsr draw_beams
+    jsr draw_poses
+    jsr wash_band
+    jmp highlights
+
+; Start a pass over the live cells in the selected sweep frame. Patch
+; the operand bytes of the indexed loads once per pass or page crossing.
+reset_beams
+    lda #0
+    sta beam_pos
+    sta beam_page
+    ldx sweep
+    lda map_lo,x
+    sta glyph_map+1
+    lda map_hi,x
+    sta glyph_map+2
+    lda #>light_bmlo
+    sta fetch_bmlo+2
+    lda #>light_bmhi
+    sta fetch_bmhi+2
+    lda #>light_clo
+    sta fetch_clo+2
+    lda #>light_chi
+    sta fetch_chi+2
+    lda #>light_zone
+    sta fetch_zone+2
+    rts
+
+; Budget 21 cells per tick. The parallel tables give bitmap address, screen
+; address and color zone. Color RAM is $1800 above the live screen address.
+draw_beams
+    lda #21
+    sta budget
+one_beam
+    ldy beam_pos
+fetch_bmlo
+    lda light_bmlo,y
+    sta $f3
+fetch_bmhi
+    lda light_bmhi,y
+    sta $f4
+fetch_clo
+    lda light_clo,y
+    sta $f5
+fetch_chi
+    lda light_chi,y
+    sta $f6
+fetch_zone
+    lda light_zone,y
+    clc
+    adc wash_base
+    tax
+    lda wash_screen,x
+    ldy #0
+    sta ($f5),y
+    lda $f6
+    clc
+    adc #$18
+    sta $f6
+    lda wash_glow,x
+    sta ($f5),y
+    ldy beam_pos
+; A frame stores one glyph index per cell. The eight raster rows are in
+; eight separate 256-byte tables. Unrolling avoids a multiply for each glyph.
+glyph_map
+    ldx beam_frames,y
+    ldy #0
+!for i,0,7 {
+    lda beam_glyphs+i*256,x
+    sta ($f3),y
+    !if i<7 {iny}
+}
+    inc beam_pos
+    bne page_ready
+    inc beam_page
+    inc fetch_bmlo+2
+    inc fetch_bmhi+2
+    inc fetch_clo+2
+    inc fetch_chi+2
+    inc fetch_zone+2
+    inc glyph_map+2
+; The active cell list spans 268 entries. The page byte and low-byte cursor
+; must both match LIGHT_COUNT before the next fan position can begin.
+page_ready
+    lda beam_page
+    cmp #>LIGHT_COUNT
+    bne budget_check
+    lda beam_pos
+    cmp #<LIGHT_COUNT
+    beq beam_complete
+budget_check
+    dec budget
+    beq beam_return
+    jmp one_beam
+beam_return
+    rts
+beam_complete
+    lda sweep_wait
+    beq shift_fan
+    dec sweep_wait
+    jmp reset_beams
+; Move one frame and reverse at either end of the 16-frame fan. $ff acts
+; as -1 when added to the unsigned frame counter.
+shift_fan
+    lda sweep_delay
+    sta sweep_wait
+    lda sweep
+    clc
+    adc sweep_dir
+    sta sweep
+    cmp #15
+    beq reverse_fan
+    cmp #0
+    bne fan_done
+    lda #1
+    bne set_direction
+reverse_fan
+    lda #$ff
+set_direction
+    sta sweep_dir
+fan_done
+    jmp reset_beams
+
+; Each pose is a list of address-low, address-high, XOR-mask triples.
+; Applying a mask twice restores that byte. The two eight-entry orders
+; sequence the four overlays for the keyboard break and the main show.
+draw_poses
+    lda pose_rem
+    bne pose_loaded
+    ldx pose_seq
+    lda look
+    cmp #6
+    bcc rock_pose
+    cmp #8
+    bcs rock_pose
+    lda keys_order,x
+    jmp pose_selected
+rock_pose
+    lda rock_order,x
+pose_selected
+    tay
+    lda pose_lo,y
+    sta $f7
+    lda pose_hi,y
+    sta $f8
+    lda pose_size,y
+    sta pose_rem
+    inc pose_seq
+    lda pose_seq
+    and #7
+    sta pose_seq
+; Apply up to 17 changed bitmap bytes per tick; $f7/$f8 remembers the
+; next triple and pose_rem counts the triples still due.
+pose_loaded
+    ldx #17
+pose_byte
+    ldy #0
+    lda ($f7),y
+    sta $f9
+    iny
+    lda ($f7),y
+    sta $fa
+    iny
+    lda ($f7),y
+    ldy #0
+    eor ($f9),y
+    sta ($f9),y
+    lda $f7
+    clc
+    adc #3
+    sta $f7
+    bcc pose_address
+    inc $f8
+pose_address
+    dec pose_rem
+    beq pose_exit
+    dex
+    bne pose_byte
+pose_exit
+    rts
+
+; Start only when a cue has changed the gel. Re-map original cell colors
+; so later cues are independent of the previous look. Leave footer rows fixed.
+wash_band
+    lda art_active
+    bne start_wash
+    rts
+start_wash
+    lda art_page
+    clc
+    adc #>original_screen
+    sta orig1+2
+    lda art_page
+    clc
+    adc #>original_color
+    sta orig2+2
+    lda art_page
+    clc
+    adc #$c0
+    sta paint_screen+2
+    lda art_page
+    clc
+    adc #$d8
+    sta paint_color+2
+    lda #12
+    sta wash_budget
+    ldy art_pos
+; Rebuild both screen nibbles and the color-RAM nibble. Process up to 12
+; cells a tick and stop at 880 cells (22 rows of 40).
+paint_cell
+orig1
+    lda original_screen,y
+    tax
+    and #15
+    tax
+    lda gel_lo,x
+    sta scratch
+    lda orig1+2
+    sta orig3+2
+orig3
+    lda original_screen,y
+    lsr
+    lsr
+    lsr
+    lsr
+    tax
+    lda gel_hi,x
+    ora scratch
+paint_screen
+    sta $c000,y
+orig2
+    lda original_color,y
+    tax
+    lda gel_lo,x
+paint_color
+    sta $d800,y
+    iny
+    beq wash_next_page
+    lda art_page
+    cmp #3
+    bne wash_budget_test
+    cpy #<880
+    beq wash_finish
+wash_budget_test
+    dec wash_budget
+    bne paint_cell
+    sty art_pos
+    rts
+wash_next_page
+    inc art_page
+    sty art_pos
+    rts
+wash_finish
+    lda #0
+    sta art_active
+    rts
+
+; A new snare or crash on the third voice can trigger a glint. A 32-tick
+; cooldown limits retriggers. Rotate the active lamp pair and fade it by
+; selecting one of the pre-drawn star sprites.
+highlights
+    lda cooldown
+    beq test_hit
+    dec cooldown
+    jmp glint_fade
+test_hit
+    lda age+2
+    cmp #2
+    bcs glint_fade
+    lda patch+2
+    cmp #11
+    beq fire_glint
+    cmp #15
+    bne glint_fade
+fire_glint
+    lda #32
+    sta cooldown
+    lda #12
+    sta gleam
+    inc lamp_group
+glint_fade
+    lda gleam
+    beq set_dark
+    dec gleam
+set_dark
+    lda gleam
+    lsr
+    lsr
+    sta glint_frame
+    lda lamp_group
+    and #3
+    sta scratch
+    ldx #7
+glint_loop
+    txa
+    and #3
+    cmp scratch
+    bne glint_dim
+    lda glint_frame
+    clc
+    adc #$30
+    bne glint_store
+glint_dim
+    lda #$30
+glint_store
+    sta $c3f8,x
+    ldy wash_base
+    lda wash_glow,y
+    sta $d027,x
+    dex
+    bpl glint_loop
+    rts
+
+; Sprite origins are measured in VIC raster coordinates before X expansion.
+lamp_xy !byte 36,61,68,55,100,49,140,61,208,61,244,49,20,55,52,61
+sweep_rate !byte 3,1,3,1,0,1,4,3,1,1,0,0,1,4
+; Pose numbers select the four band overlays. Several can be visible
+; together because every command toggles a mask in place.
+rock_order !byte 1,3,2,3,0,1,3,2
+keys_order !byte 0,2,0,3,1,2,0,3
+shadow_zp !fill 12
+bank_saved !byte 0
+v11 !byte 0
+v15 !byte 0
+v16 !byte 0
+v18 !byte 0
+; Persistent stage state: 16-bit score time, cue and beam cursors, pose
+; progress, color-wash cursor and sprite flash envelope.
+counter !word 0
+cue_index !byte 0
+look !byte 0
+sweep !byte 0
+sweep_dir !byte 1
+sweep_wait !byte 0
+sweep_delay !byte 0
+beam_pos !byte 0
+beam_page !byte 0
+budget !byte 0
+pose_seq !byte 0
+pose_rem !byte 0
+art_page !byte 0
+art_pos !byte 0
+art_active !byte 0
+wash_budget !byte 0
+gel_lo !fill 16
+gel_hi !fill 16
+scratch !byte 0
+wash_base !byte 0
+gleam !byte 0
+cooldown !byte 0
+lamp_group !byte 0
+glint_frame !byte 0

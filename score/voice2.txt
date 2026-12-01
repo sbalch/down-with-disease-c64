@@ -1,0 +1,4589 @@
+; SID voice 3 | Drums, chord and keyboard fills
+; Duration in 10 ms ticks, patch name, pitch (C4 = MIDI 60). Rests omit pitch.
+
+; Opening | cue at tick 0, first following event at 0
+255  rest
+255  rest
+154  rest
+ 10  kick      F#2
+ 23  rest
+ 10  kick      F#2
+  1  rest
+ 12  snare     G4
+ 10  dom-shell F#3
+  1  rest
+  4  hat       D7
+  7  rest
+  7  ghost     G4
+  4  dom-shell F#3
+  1  rest
+ 10  kick      F#2
+  1  rest
+  7  ghost     G4
+ 15  rest
+ 10  kick      F#2
+  1  rest
+ 12  snare     G4
+ 10  dom-shell F#3
+ 12  rest
+  7  ghost     G4
+  4  dom-shell F#3
+  1  rest
+ 10  kick      F#2
+  1  rest
+  7  ghost     G4
+  4  rest
+  4  hat       D7
+  7  rest
+ 10  kick      F#2
+  1  rest
+ 12  snare     G4
+ 10  dom-shell F#3
+ 11  rest
+  7  ghost     G4
+  3  dom-shell F#3
+  1  rest
+  4  hat       D7
+  7  fifth     F3
+  7  ghost     G4
+  4  rest
+ 10  kick      F#2
+  1  rest
+ 10  kick      F#2
+  1  rest
+ 12  snare     G4
+  9  fifth     G3
+  1  rest
+ 10  kick      F#2
+  1  rest
+  7  ghost     G4
+  4  rest
+ 10  kick      F#2
+  1  rest
+  7  ghost     G4
+  4  rest
+  4  hat       D7
+  8  rest
+ 10  kick      F#2
+  1  rest
+ 12  snare     G4
+ 10  dom-shell F#3
+ 11  rest
+  7  ghost     G4
+  4  dom-shell F#3
+  1  rest
+ 10  kick      F#2
+  1  rest
+  7  ghost     G4
+ 16  rest
+ 10  kick      F#2
+  1  rest
+ 12  snare     G4
+ 10  dom-shell F#3
+ 12  rest
+  7  ghost     G4
+  3  dom-shell F#3
+  1  rest
+ 10  kick      F#2
+  1  rest
+  7  ghost     G4
+  4  rest
+  4  hat       D7
+  7  rest
+ 10  kick      F#2
+  1  rest
+ 12  snare     G4
+ 10  dom-shell F#3
+ 11  rest
+  7  ghost     G4
+  3  dom-shell F#3
+  1  rest
+  4  hat       D7
+  8  fifth     F3
+  7  ghost     G4
+  4  rest
+ 10  kick      F#2
+  1  rest
+ 10  kick      F#2
+  1  rest
+ 12  snare     G4
+  8  fifth     G3
+  1  rest
+ 10  kick      F#2
+ 12  fifth     G3
+ 12  snare     G4
+255  rest
+ 78  rest
+ 10  kick      F#2
+ 25  rest
+ 10  kick      F#2
+  1  rest
+ 12  snare     G4
+ 10  dom-shell F#3
+ 12  rest
+  7  ghost     G4
+  4  dom-shell F#3
+  1  rest
+ 10  kick      F#2
+  1  rest
+  7  ghost     G4
+ 15  rest
+ 10  kick      F#2
+  2  rest
+ 12  snare     G4
+ 10  dom-shell F#3
+ 11  rest
+  7  ghost     G4
+  3  dom-shell F#3
+  1  rest
+ 10  kick      F#2
+  1  rest
+  7  ghost     G4
+ 15  rest
+ 10  kick      F#2
+  1  rest
+ 12  snare     G4
+ 10  dom-shell F#3
+ 12  rest
+  7  ghost     G4
+  4  dom-shell F#3
+  1  rest
+  4  hat       D7
+  7  fifth     F3
+  7  ghost     G4
+  4  rest
+ 10  kick      F#2
+  1  rest
+ 10  kick      F#2
+  2  rest
+ 12  snare     G4
+  9  fifth     G3
+  1  rest
+ 10  kick      F#2
+  2  rest
+  7  ghost     G4
+  4  rest
+ 10  kick      F#2
+  2  rest
+  7  ghost     G4
+ 16  rest
+ 10  kick      F#2
+  1  rest
+ 12  snare     G4
+ 11  rest
+ 10  kick      F#2
+  2  rest
+  7  ghost     G4
+  4  rest
+ 10  kick      F#2
+  2  rest
+  7  ghost     G4
+ 17  rest
+ 10  kick      F#2
+  1  rest
+ 12  snare     G4
+ 11  rest
+ 10  kick      F#2
+  1  rest
+  7  ghost     G4
+  4  rest
+ 10  kick      F#2
+  2  rest
+  7  ghost     G4
+ 16  rest
+ 10  kick      F#2
+  2  rest
+ 12  snare     G4
+ 11  rest
+ 10  kick      F#2
+  1  rest
+  7  ghost     G4
+  4  rest
+ 10  kick      F#2
+  2  rest
+  7  ghost     G4
+ 15  rest
+ 10  kick      F#2
+  2  rest
+ 12  snare     G4
+ 11  rest
+ 10  kick      F#2
+  1  rest
+  7  ghost     G4
+  5  rest
+ 10  kick      F#2
+  1  rest
+  7  ghost     G4
+ 16  rest
+ 10  kick      F#2
+  2  rest
+ 12  snare     G4
+ 11  rest
+ 10  kick      F#2
+  1  rest
+  7  ghost     G4
+  5  rest
+ 10  kick      F#2
+  1  rest
+  7  ghost     G4
+ 16  rest
+ 10  kick      F#2
+  1  rest
+ 12  snare     G4
+ 11  rest
+ 10  kick      F#2
+  1  rest
+  7  ghost     G4
+  4  rest
+ 10  kick      F#2
+  1  rest
+  7  ghost     G4
+ 15  rest
+ 10  kick      F#2
+  1  rest
+ 12  snare     G4
+ 22  rest
+  7  ghost     G4
+  4  rest
+ 11  snare     G4
+  7  ghost     G4
+ 13  rest
+  7  ghost     G4
+  4  rest
+  7  snare     G4
+  7  ghost     G4
+  1  rest
+  7  ghost     G4
+  7  ghost     G4
+ 16  rest
+ 10  kick      F#2
+ 12  fifth     D3
+ 11  rest
+ 10  kick      F#2
+  1  rest
+ 12  snare     G4
+ 10  dom-shell F#3
+ 14  rest
+  7  ghost     G4
+  3  dom-shell F#3
+  1  rest
+ 10  kick      F#2
+  2  rest
+  7  ghost     G4
+ 16  rest
+ 10  kick      F#2
+  1  rest
+ 12  snare     G4
+ 10  dom-shell F#3
+ 12  rest
+  7  ghost     G4
+  4  dom-shell F#3
+  1  rest
+ 10  kick      F#2
+  1  rest
+  7  ghost     G4
+ 15  rest
+ 10  kick      F#2
+  1  rest
+ 12  snare     G4
+ 10  dom-shell F#3
+ 12  rest
+  7  ghost     G4
+  3  dom-shell F#3
+  1  rest
+  4  hat       D7
+  7  fifth     F3
+  7  ghost     G4
+  4  rest
+ 10  kick      F#2
+  1  rest
+ 10  kick      F#2
+  1  rest
+ 12  snare     G4
+ 10  fifth     G3
+  1  rest
+ 10  kick      F#2
+  1  rest
+  7  ghost     G4
+  4  rest
+ 10  kick      F#2
+  1  rest
+  7  ghost     G4
+  4  rest
+  4  hat       D7
+  7  rest
+ 10  kick      F#2
+  1  rest
+ 12  snare     G4
+ 10  dom-shell F#3
+ 12  rest
+  7  ghost     G4
+  3  dom-shell F#3
+  1  rest
+ 10  kick      F#2
+  1  rest
+  7  ghost     G4
+  4  rest
+  4  hat       D7
+  8  rest
+ 10  kick      F#2
+  1  rest
+ 12  snare     G4
+ 10  dom-shell F#3
+ 12  rest
+  7  ghost     G4
+  3  dom-shell F#3
+  1  rest
+ 10  kick      F#2
+  1  rest
+  7  ghost     G4
+  5  rest
+  4  hat       D7
+  7  rest
+ 10  kick      F#2
+  1  rest
+ 12  snare     G4
+ 10  dom-shell F#3
+ 12  rest
+  7  ghost     G4
+  3  dom-shell F#3
+  1  rest
+  4  hat       D7
+  8  fifth     F3
+  7  ghost     G4
+  4  rest
+ 10  kick      F#2
+  1  rest
+ 10  kick      F#2
+  2  rest
+ 12  snare     G4
+  9  fifth     G3
+  1  rest
+ 10  kick      F#2
+  1  rest
+  7  ghost     G4
+  4  rest
+ 10  kick      F#2
+  2  rest
+  7  ghost     G4
+ 15  rest
+ 10  kick      F#2
+  2  rest
+ 12  snare     G4
+ 10  rest
+ 10  kick      F#2
+  2  rest
+  7  ghost     G4
+  4  rest
+ 10  kick      F#2
+  2  rest
+  7  ghost     G4
+ 16  rest
+ 10  kick      F#2
+  2  rest
+ 12  snare     G4
+ 10  rest
+ 10  kick      F#2
+  2  rest
+  7  ghost     G4
+  4  rest
+ 10  kick      F#2
+  2  rest
+  7  ghost     G4
+ 15  rest
+ 10  kick      F#2
+  1  rest
+ 12  snare     G4
+ 23  rest
+  7  ghost     G4
+  4  rest
+  4  hat       D7
+  8  rest
+  7  ghost     G4
+  4  rest
+ 10  kick      F#2
+  1  rest
+ 10  kick      F#2
+  2  rest
+ 12  snare     G4
+ 10  rest
+ 10  kick      F#2
+  1  rest
+  7  ghost     G4
+  4  rest
+ 10  kick      F#2
+  2  rest
+  7  ghost     G4
+ 16  rest
+ 10  kick      F#2
+  2  rest
+ 12  snare     G4
+ 21  rest
+  7  ghost     G4
+  4  rest
+ 10  kick      F#2
+  1  rest
+  7  ghost     G4
+ 16  rest
+ 10  kick      F#2
+  1  rest
+ 12  snare     G4
+ 21  rest
+  7  ghost     G4
+  4  rest
+ 10  kick      F#2
+  1  rest
+  7  ghost     G4
+ 16  rest
+ 10  kick      F#2
+  2  rest
+ 12  snare     G4
+ 10  rest
+  4  hat       D7
+  7  rest
+  7  ghost     G4
+  4  rest
+  4  hat       D7
+  7  rest
+  7  ghost     G4
+  4  rest
+  7  ghost     G4
+  4  rest
+  7  ghost     G4
+  4  rest
+ 11  snare     G4
+  7  ghost     G4
+  4  rest
+  7  ghost     G4
+  4  rest
+  7  ghost     G4
+  4  rest
+ 10  kick      F#2
+ 12  fifth     D3
+ 10  rest
+ 10  kick      F#2
+ 12  snare     G4
+ 10  dom-shell F#3
+ 14  rest
+  7  ghost     G4
+  4  dom-shell F#3
+  1  rest
+ 10  kick      F#2
+  1  rest
+  7  ghost     G4
+  5  rest
+  4  hat       D7
+  7  rest
+ 10  kick      F#2
+  2  rest
+ 12  snare     G4
+ 10  dom-shell F#3
+ 10  rest
+  7  ghost     G4
+  3  dom-shell F#3
+  1  rest
+ 10  kick      F#2
+  1  rest
+  7  ghost     G4
+ 17  rest
+ 10  kick      F#2
+  1  rest
+ 12  snare     G4
+ 10  dom-shell F#3
+ 12  rest
+  7  ghost     G4
+  4  dom-shell F#3
+  1  rest
+  4  hat       D7
+  7  fifth     F3
+  7  ghost     G4
+  4  rest
+ 10  kick      F#2
+  1  rest
+ 10  kick      F#2
+  2  rest
+ 12  snare     G4
+  9  fifth     G3
+  1  rest
+ 10  kick      F#2
+  2  rest
+  7  ghost     G4
+  4  rest
+ 10  kick      F#2
+  1  rest
+  7  ghost     G4
+ 15  rest
+ 10  kick      F#2
+  1  rest
+ 12  snare     G4
+ 10  dom-shell F#3
+ 13  rest
+  7  ghost     G4
+  4  dom-shell F#3
+  1  rest
+ 10  kick      F#2
+  1  rest
+  7  ghost     G4
+ 16  rest
+ 10  kick      F#2
+  1  rest
+ 12  snare     G4
+ 10  dom-shell F#3
+ 23  rest
+ 10  kick      F#2
+ 12  dom-shell F#3
+ 12  rest
+ 10  kick      F#2
+ 23  rest
+ 10  kick      F#2
+ 57  rest
+ 12  snare     G4
+ 10  dom-shell D#3
+ 22  rest
+ 10  kick      F#2
+ 12  major     A3
+ 27  rest
+ 12  snare     G4
+ 10  major     A3
+ 10  rest
+  7  ghost     G4
+  3  major     A3
+  1  rest
+ 10  kick      F#2
+ 12  major     A3
+  1  rest
+ 10  kick      F#2
+ 13  rest
+ 12  snare     G4
+ 10  major     A3
+ 11  rest
+  7  ghost     G4
+  5  rest
+ 10  kick      F#2
+ 12  major     G3
+ 11  rest
+ 11  major     G3
+  1  rest
+ 12  snare     G4
+ 10  major     G3
+ 11  rest
+ 10  kick      F#2
+  1  rest
+ 10  kick      F#2
+ 11  major     D3
+  1  rest
+ 10  kick      F#2
+ 12  rest
+ 12  snare     G4
+ 10  major     D3
+  1  rest
+ 10  kick      F#2
+  1  rest
+ 11  major     D3
+  1  rest
+ 10  kick      F#2
+ 12  major     G3
+ 10  kick      F#2
+  2  rest
+ 10  major     G3
+  1  rest
+ 12  snare     G4
+ 10  major     G3
+ 10  rest
+  7  ghost     G4
+  3  rest
+ 10  kick      F#2
+ 12  major     D3
+  1  rest
+ 10  kick      F#2
+  2  rest
+ 10  major     D3
+  1  rest
+ 12  snare     G4
+ 10  major     D3
+ 11  rest
+  7  ghost     G4
+  3  major     D3
+  1  rest
+ 10  kick      F#2
+ 12  major     G3
+  1  rest
+ 10  kick      F#2
+  2  rest
+ 10  major     G3
+  1  rest
+ 12  snare     G4
+ 10  major     G3
+ 12  rest
+ 10  kick      F#2
+  1  rest
+ 10  kick      F#2
+ 12  major     C3
+ 10  kick      F#2
+  1  rest
+ 10  major     C3
+  1  rest
+ 12  snare     G4
+  9  major     C3
+  1  rest
+ 10  kick      F#2
+ 13  rest
+ 10  kick      F#2
+ 12  major     A3
+ 10  kick      F#2
+ 13  rest
+ 12  snare     G4
+ 10  major     A3
+ 12  rest
+ 10  major     A3
+  1  rest
+ 10  kick      F#2
+  1  rest
+  7  ghost     G4
+  4  rest
+ 10  kick      F#2
+ 13  rest
+ 12  snare     G4
+ 10  major     A3
+ 11  rest
+  7  ghost     G4
+  3  major     A3
+  1  rest
+ 10  kick      F#2
+ 12  major     G3
+  1  rest
+ 10  kick      F#2
+  1  rest
+ 11  major     G3
+  1  rest
+ 12  snare     G4
+ 10  major     G3
+ 11  rest
+ 10  kick      F#2
+  1  rest
+ 10  kick      F#2
+ 11  major     D3
+  1  rest
+ 10  kick      F#2
+  1  rest
+ 10  major     D3
+  1  rest
+ 12  snare     G4
+ 10  major     D3
+  1  rest
+ 10  kick      F#2
+  2  rest
+ 11  major     D3
+  1  rest
+ 10  kick      F#2
+ 12  major     G3
+ 10  kick      F#2
+  2  rest
+ 10  major     G3
+  1  rest
+ 12  snare     G4
+ 10  major     G3
+ 12  rest
+ 10  kick      F#2
+  2  rest
+ 10  kick      F#2
+ 11  major     D3
+  1  rest
+ 10  kick      F#2
+ 12  rest
+ 12  snare     G4
+ 10  major     D3
+ 11  rest
+ 10  major     D3
+  1  rest
+ 10  kick      F#2
+ 12  major     G3
+  1  rest
+ 10  kick      F#2
+  2  rest
+ 11  major     G3
+  1  rest
+ 12  snare     G4
+ 10  major     G3
+  7  ghost     G4
+  1  rest
+  7  ghost     G4
+  1  rest
+  7  ghost     G4
+ 12  snare     G4
+ 10  major     C3
+  1  rest
+  7  ghost     G4
+  4  rest
+ 10  major     C3
+  1  rest
+ 11  snare     G4
+  7  ghost     G4
+  4  major     C3
+  7  ghost     G4
+  3  rest
+  7  ghost     G4
+  3  major     C3
+  1  rest
+ 10  kick      F#2
+  2  rest
+  7  ghost     G4
+  4  rest
+ 10  kick      F#2
+  2  rest
+ 11  major     A3
+  1  rest
+ 12  snare     G4
+ 10  major     A3
+  4  hat       D7
+  8  rest
+  7  ghost     G4
+  4  rest
+ 10  kick      F#2
+ 12  major     A3
+  1  rest
+ 10  kick      F#2
+ 12  rest
+ 12  snare     G4
+ 10  major     A3
+  2  rest
+  4  hat       D7
+ 19  rest
+ 10  kick      F#2
+ 12  major     G3
+  1  rest
+  4  hat       D7
+ 19  rest
+ 12  snare     G4
+  9  major     G3
+  4  hat       D7
+  7  rest
+  7  ghost     G4
+  3  major     G3
+  1  rest
+ 10  kick      F#2
+ 12  major     D3
+  1  rest
+ 10  kick      F#2
+ 13  rest
+ 12  snare     G4
+ 10  major     D3
+  1  rest
+  4  hat       D7
+  8  major     D3
+ 10  rest
+ 10  kick      F#2
+ 12  major     A3
+  1  rest
+  4  hat       D7
+ 19  rest
+ 12  snare     G4
+ 10  major     A3
+  1  rest
+  4  hat       D7
+  6  major     A3
+  1  rest
+  7  ghost     G4
+  3  major     A3
+  1  rest
+ 10  kick      F#2
+ 12  major     A3
+  1  rest
+ 10  kick      F#2
+ 13  rest
+ 12  snare     G4
+ 10  major     A3
+  2  rest
+  4  hat       D7
+  7  major     A3
+  7  ghost     G4
+  5  rest
+ 10  kick      F#2
+ 12  major     G3
+  4  hat       D7
+ 18  rest
+ 12  snare     G4
+ 10  major     G3
+  1  rest
+  4  hat       D7
+ 19  rest
+ 12  snare     G4
+ 10  major     D3
+117  rest
+ 12  snare     G4
+ 10  dom-shell F#3
+ 12  rest
+ 11  dom-shell F#3
+  1  rest
+ 22  fifth     D3
+ 23  rest
+ 12  snare     G4
+ 10  dom-shell F#3
+ 14  rest
+ 11  dom-shell F#3
+  1  rest
+ 22  fifth     D3
+ 25  rest
+ 12  snare     G4
+ 10  dom-shell F#3
+  1  rest
+  7  ghost     G4
+  7  ghost     G4
+  7  ghost     G4
+  1  rest
+ 12  snare     G4
+  9  fifth     F3
+  1  rest
+ 10  kick      F#2
+ 13  rest
+ 12  snare     G4
+  9  fifth     G3
+  1  rest
+ 10  kick      F#2
+ 13  rest
+ 10  kick      F#2
+ 12  fifth     D3
+ 12  rest
+ 10  kick      F#2
+  1  rest
+ 12  snare     G4
+ 10  dom-shell F#3
+ 12  rest
+  7  ghost     G4
+  3  dom-shell F#3
+  1  rest
+ 10  kick      F#2
+  2  rest
+  7  ghost     G4
+ 15  rest
+ 10  kick      F#2
+  1  rest
+ 12  snare     G4
+ 10  dom-shell F#3
+ 12  rest
+  7  ghost     G4
+  3  dom-shell F#3
+  1  rest
+ 10  kick      F#2
+  1  rest
+  7  ghost     G4
+ 15  rest
+ 10  kick      F#2
+  1  rest
+ 12  snare     G4
+ 10  dom-shell F#3
+ 12  rest
+  7  ghost     G4
+  3  dom-shell F#3
+  1  rest
+  4  hat       D7
+  8  fifth     F3
+  7  ghost     G4
+  4  rest
+  7  ghost     G4
+  4  fifth     F3
+  7  ghost     G4
+  4  rest
+ 11  snare     G4
+  7  ghost     G4
+  4  fifth     G3
+  1  rest
+  4  hat       D7
+  8  fifth     G3
+  9  rest
+ 10  kick      F#2
+ 12  major     A3
+ 13  rest
+ 10  kick      F#2
+  1  rest
+ 12  snare     G4
+ 23  rest
+  7  ghost     G4
+  5  rest
+  4  hat       D7
+  7  rest
+  7  ghost     G4
+ 16  rest
+ 10  kick      F#2
+  2  rest
+ 12  snare     G4
+ 10  rest
+ 10  kick      F#2
+  2  rest
+  7  ghost     G4
+  4  rest
+ 10  kick      F#2
+  1  rest
+  7  ghost     G4
+ 16  rest
+ 10  kick      F#2
+  1  rest
+ 12  snare     G4
+ 21  rest
+  7  ghost     G4
+  5  rest
+  4  hat       D7
+  7  rest
+  7  ghost     G4
+  4  rest
+ 10  kick      F#2
+  1  rest
+ 10  kick      F#2
+  2  rest
+ 12  snare     G4
+  9  rest
+ 10  kick      F#2
+  1  rest
+  7  ghost     G4
+  4  rest
+ 10  kick      F#2
+  2  rest
+  7  ghost     G4
+ 16  rest
+ 10  kick      F#2
+  2  rest
+ 12  snare     G4
+ 21  rest
+  7  ghost     G4
+  4  rest
+ 10  kick      F#2
+  2  rest
+  7  ghost     G4
+ 16  rest
+ 10  kick      F#2
+  1  rest
+ 12  snare     G4
+ 11  rest
+  4  hat       D7
+  7  rest
+  7  ghost     G4
+  4  rest
+  9  open-hat  D7
+  2  rest
+  7  ghost     G4
+  4  rest
+  4  hat       D7
+  7  rest
+ 10  kick      F#2
+  1  rest
+ 12  snare     G4
+ 10  rest
+  4  hat       D7
+  8  rest
+ 10  kick      F#2
+  1  rest
+  4  hat       D7
+  6  rest
+  7  ghost     G4
+  5  rest
+  7  ghost     G4
+  4  rest
+  7  ghost     G4
+  4  rest
+ 10  snare     G4
+  7  ghost     G4
+  4  rest
+  7  ghost     G4
+  3  rest
+  7  ghost     G4
+  3  rest
+ 10  kick      F#2
+  1  rest
+  7  ghost     G4
+ 15  rest
+ 10  kick      F#2
+  1  rest
+ 12  snare     G4
+ 10  dom-shell F#3
+ 13  rest
+  7  ghost     G4
+  4  dom-shell F#3
+  1  rest
+ 10  kick      F#2
+  1  rest
+  7  ghost     G4
+  4  rest
+  4  hat       D7
+  7  rest
+ 10  kick      F#2
+  1  rest
+ 12  snare     G4
+ 10  dom-shell F#3
+ 13  rest
+  7  ghost     G4
+  3  dom-shell F#3
+  1  rest
+ 10  kick      F#2
+  1  rest
+  7  ghost     G4
+  4  rest
+  4  hat       D7
+  7  rest
+ 10  kick      F#2
+  1  rest
+ 12  snare     G4
+ 10  dom-shell F#3
+ 12  rest
+  7  ghost     G4
+  4  rest
+  4  hat       D7
+  8  fifth     F3
+  7  ghost     G4
+  4  rest
+ 10  kick      F#2
+  1  rest
+ 10  kick      F#2
+  1  rest
+ 12  snare     G4
+  9  fifth     G3
+  1  rest
+ 10  kick      F#2
+  1  rest
+  7  ghost     G4
+  4  rest
+ 10  kick      F#2
+  1  rest
+  7  ghost     G4
+  4  rest
+  4  hat       D7
+  7  rest
+ 10  kick      F#2
+  1  rest
+ 12  snare     G4
+ 10  dom-shell F#3
+ 12  rest
+  7  ghost     G4
+  4  dom-shell F#3
+  1  rest
+ 10  kick      F#2
+  1  rest
+  7  ghost     G4
+  4  rest
+  4  hat       D7
+  7  rest
+ 10  kick      F#2
+  1  rest
+ 12  snare     G4
+ 10  dom-shell F#3
+ 13  rest
+  7  ghost     G4
+  3  dom-shell F#3
+  1  rest
+ 10  kick      F#2
+  1  rest
+  7  ghost     G4
+  5  rest
+  4  hat       D7
+  7  rest
+ 10  kick      F#2
+  1  rest
+ 12  snare     G4
+ 10  dom-shell F#3
+ 12  rest
+  7  ghost     G4
+  3  dom-shell F#3
+  1  rest
+  4  hat       D7
+  7  fifth     F3
+  7  ghost     G4
+  4  rest
+ 10  kick      F#2
+  1  rest
+ 10  kick      F#2
+  2  rest
+ 12  snare     G4
+  9  fifth     G3
+  1  rest
+ 10  kick      F#2
+  1  rest
+  7  ghost     G4
+  3  rest
+ 10  kick      F#2
+  2  rest
+  7  ghost     G4
+ 17  rest
+ 10  kick      F#2
+  2  rest
+ 12  snare     G4
+ 22  rest
+  7  ghost     G4
+  4  rest
+  4  hat       D7
+  8  rest
+  7  ghost     G4
+  4  rest
+ 10  kick      F#2
+ 13  rest
+ 12  snare     G4
+ 10  rest
+ 10  kick      F#2
+  1  rest
+  7  ghost     G4
+  4  rest
+ 10  kick      F#2
+  2  rest
+  7  ghost     G4
+ 16  rest
+ 10  kick      F#2
+  1  rest
+ 12  snare     G4
+ 22  rest
+  7  ghost     G4
+  5  rest
+  4  hat       D7
+  7  rest
+  7  ghost     G4
+  5  rest
+ 10  kick      F#2
+ 13  rest
+ 11  snare     G4
+ 10  kick      F#2
+ 11  rest
+  7  ghost     G4
+  4  rest
+ 10  kick      F#2
+  2  rest
+  7  ghost     G4
+ 17  rest
+ 10  kick      F#2
+  2  rest
+ 12  snare     G4
+ 23  rest
+  7  ghost     G4
+  4  rest
+  4  hat       D7
+  7  rest
+  7  ghost     G4
+  5  rest
+ 10  kick      F#2
+  1  rest
+ 10  kick      F#2
+  1  rest
+ 12  snare     G4
+ 10  kick      F#2
+ 11  rest
+  7  ghost     G4
+  4  rest
+ 10  kick      F#2
+  2  rest
+  7  ghost     G4
+ 15  rest
+ 10  kick      F#2
+  2  rest
+ 12  snare     G4
+ 10  rest
+  4  hat       D7
+  8  rest
+  7  ghost     G4
+  4  rest
+  4  hat       D7
+  8  rest
+ 10  kick      F#2
+  1  rest
+  4  hat       D7
+  8  rest
+  7  ghost     G4
+  4  rest
+ 11  snare     G4
+  7  ghost     G4
+  3  rest
+  7  ghost     G4
+  4  rest
+  7  ghost     G4
+  3  rest
+ 10  kick      F#2
+  1  rest
+  7  ghost     G4
+ 15  rest
+ 10  kick      F#2
+  1  rest
+ 12  snare     G4
+ 10  dom-shell F#3
+ 12  rest
+  7  ghost     G4
+  4  dom-shell F#3
+  1  rest
+ 10  kick      F#2
+  1  rest
+  7  ghost     G4
+  4  rest
+  4  hat       D7
+  7  rest
+ 10  kick      F#2
+  1  rest
+ 12  snare     G4
+ 10  dom-shell F#3
+ 12  rest
+  7  ghost     G4
+  4  dom-shell F#3
+  1  rest
+ 10  kick      F#2
+  1  rest
+  7  ghost     G4
+  4  rest
+  4  hat       D7
+  7  rest
+ 10  kick      F#2
+ 12  snare     G4
+ 10  dom-shell F#3
+ 11  rest
+  7  ghost     G4
+  3  dom-shell F#3
+  1  rest
+  4  hat       D7
+  7  fifth     F3
+  7  ghost     G4
+  4  rest
+ 10  kick      F#2
+  1  rest
+ 10  kick      F#2
+  1  rest
+ 12  snare     G4
+ 10  fifth     G3
+  1  rest
+ 10  kick      F#2
+  1  rest
+  7  ghost     G4
+  4  rest
+ 10  kick      F#2
+  2  rest
+  7  ghost     G4
+  4  rest
+  4  hat       D7
+  7  rest
+ 10  kick      F#2
+  2  rest
+ 12  snare     G4
+ 10  dom-shell F#3
+ 11  rest
+  7  ghost     G4
+  4  dom-shell F#3
+  1  rest
+  4  hat       D7
+  7  fifth     D3
+  7  ghost     G4
+  4  rest
+  4  hat       D7
+  8  rest
+ 10  kick      F#2
+  1  rest
+ 12  snare     G4
+ 10  dom-shell F#3
+ 23  rest
+ 10  kick      F#2
+ 12  dom-shell F#3
+ 11  rest
+ 10  kick      F#2
+ 23  rest
+ 10  kick      F#2
+ 56  rest
+ 12  snare     G4
+ 10  dom-shell D#3
+ 15  rest
+ 11  dom-shell D#3
+  1  rest
+ 10  kick      F#2
+ 12  major     A3
+ 25  rest
+ 12  snare     G4
+ 10  major     A3
+ 12  rest
+  7  ghost     G4
+  4  major     A3
+  1  rest
+  4  hat       D7
+  7  major     A3
+  7  ghost     G4
+  5  rest
+ 10  kick      F#2
+ 13  rest
+ 12  snare     G4
+ 10  major     A3
+ 23  rest
+ 10  kick      F#2
+ 12  major     G3
+  1  rest
+ 12  major     G3
+ 10  rest
+ 12  snare     G4
+ 10  major     G3
+ 11  rest
+  7  ghost     G4
+  3  major     G3
+  1  rest
+ 10  kick      F#2
+ 12  major     D3
+  1  rest
+ 10  kick      F#2
+  1  rest
+ 11  major     D3
+  1  rest
+ 12  snare     G4
+ 10  major     D3
+ 10  kick      F#2
+  2  rest
+ 10  major     D3
+  1  rest
+ 10  kick      F#2
+ 12  major     G3
+  1  rest
+ 10  kick      F#2
+  1  rest
+ 10  major     G3
+  1  rest
+ 12  snare     G4
+ 10  major     G3
+ 13  rest
+ 10  kick      F#2
+  1  rest
+ 10  kick      F#2
+ 11  major     D3
+  1  rest
+ 10  kick      F#2
+ 12  rest
+ 12  snare     G4
+ 10  major     D3
+ 11  rest
+ 11  major     D3
+  1  rest
+ 10  kick      F#2
+ 12  major     G3
+  1  rest
+ 10  kick      F#2
+  1  rest
+ 11  major     G3
+  1  rest
+ 12  snare     G4
+ 10  major     G3
+ 10  rest
+  7  ghost     G4
+  3  major     G3
+  1  rest
+ 10  kick      F#2
+ 12  major     C3
+  1  rest
+ 10  kick      F#2
+  2  rest
+ 10  major     C3
+  1  rest
+ 12  snare     G4
+ 10  major     C3
+  2  rest
+ 10  kick      F#2
+ 13  rest
+ 10  kick      F#2
+ 12  major     A3
+  1  rest
+ 10  kick      F#2
+ 12  rest
+ 12  snare     G4
+ 10  major     A3
+ 11  rest
+  7  ghost     G4
+  3  major     A3
+  1  rest
+ 10  kick      F#2
+ 12  major     A3
+  1  rest
+ 10  kick      F#2
+ 14  rest
+ 12  snare     G4
+ 10  major     A3
+ 11  rest
+  7  ghost     G4
+  3  major     A3
+  1  rest
+ 10  kick      F#2
+ 12  major     G3
+  1  rest
+ 10  kick      F#2
+ 13  rest
+ 12  snare     G4
+  9  major     G3
+  1  rest
+ 11  major     G3
+  7  ghost     G4
+  4  rest
+ 10  kick      F#2
+ 12  major     D3
+  1  rest
+ 10  kick      F#2
+  2  rest
+ 10  major     D3
+  1  rest
+ 12  snare     G4
+ 10  major     D3
+  1  rest
+ 10  kick      F#2
+ 13  rest
+ 10  kick      F#2
+ 12  major     G3
+  1  rest
+ 10  kick      F#2
+ 12  rest
+ 12  snare     G4
+ 10  major     G3
+  1  rest
+ 11  major     G3
+  7  ghost     G4
+  4  rest
+ 10  kick      F#2
+ 12  major     D3
+  1  rest
+ 10  kick      F#2
+ 13  rest
+ 12  snare     G4
+ 10  major     D3
+  1  rest
+ 12  major     D3
+ 10  rest
+ 10  kick      F#2
+ 12  major     G3
+  1  rest
+ 10  kick      F#2
+ 13  rest
+ 12  snare     G4
+ 10  major     G3
+  8  rest
+  7  ghost     G4
+  7  ghost     G4
+ 12  snare     G4
+ 10  major     C3
+  2  rest
+  7  ghost     G4
+ 17  rest
+ 10  snare     G4
+  7  ghost     G4
+  3  major     C3
+  1  rest
+  7  ghost     G4
+  4  major     C3
+  7  ghost     G4
+  3  rest
+ 10  kick      F#2
+ 12  major     A3
+  2  rest
+ 10  kick      F#2
+ 14  rest
+ 12  snare     G4
+ 10  major     A3
+  4  hat       D7
+  8  rest
+  7  ghost     G4
+  4  rest
+ 10  kick      F#2
+ 12  major     A3
+  1  rest
+ 10  kick      F#2
+ 12  rest
+ 12  snare     G4
+ 10  major     A3
+  2  rest
+  4  hat       D7
+  8  major     A3
+ 11  rest
+ 10  kick      F#2
+ 12  major     G3
+  1  rest
+  4  hat       D7
+ 18  rest
+ 12  snare     G4
+ 10  major     G3
+  4  hat       D7
+  8  rest
+  7  ghost     G4
+  3  major     G3
+  1  rest
+ 10  kick      F#2
+  1  rest
+ 11  major     D3
+  1  rest
+ 10  kick      F#2
+  2  rest
+ 10  major     D3
+  1  rest
+ 12  snare     G4
+ 10  major     D3
+  1  rest
+  4  hat       D7
+  8  major     D3
+ 11  rest
+ 10  kick      F#2
+ 12  major     A3
+  1  rest
+  4  hat       D7
+ 20  rest
+ 12  snare     G4
+ 10  major     A3
+  4  hat       D7
+  7  rest
+  7  ghost     G4
+  4  rest
+ 10  kick      F#2
+ 12  major     A3
+  1  rest
+ 10  kick      F#2
+ 13  rest
+ 12  snare     G4
+ 10  major     A3
+  1  rest
+  4  hat       D7
+  8  major     A3
+  7  ghost     G4
+  4  rest
+ 10  kick      F#2
+ 12  major     G3
+ 10  kick      F#2
+ 12  rest
+ 12  snare     G4
+ 10  major     G3
+  1  rest
+  4  hat       D7
+  7  rest
+  7  ghost     G4
+  4  rest
+ 10  kick      F#2
+  1  rest
+  7  ghost     G4
+  3  major     D3
+  7  ghost     G4
+  4  major     D3
+  7  ghost     G4
+  4  rest
+ 11  snare     G4
+  7  ghost     G4
+  3  major     D3
+  9  tom       F#3
+  2  rest
+  9  tom       F#3
+  1  rest
+ 10  kick      F#2
+ 14  rest
+ 10  kick      F#2
+ 14  rest
+ 12  snare     G4
+ 21  rest
+  7  ghost     G4
+  4  rest
+ 10  kick      F#2
+  2  rest
+  7  ghost     G4
+  5  rest
+ 10  kick      F#2
+  1  rest
+ 10  kick      F#2
+  2  rest
+ 12  snare     G4
+ 10  rest
+  4  hat       D7
+  7  rest
+  7  ghost     G4
+  4  rest
+ 10  kick      F#2
+ 13  rest
+ 10  kick      F#2
+ 12  rest
+ 12  snare     G4
+ 21  rest
+  7  ghost     G4
+  4  rest
+ 10  kick      F#2
+ 12  rest
+ 10  kick      F#2
+ 12  rest
+  4  hat       D7
+  7  rest
+  7  ghost     G4
+  4  rest
+  4  hat       D7
+  7  rest
+  7  ghost     G4
+  4  rest
+ 10  kick      F#2
+ 13  rest
+ 10  kick      F#2
+ 12  rest
+ 12  snare     G4
+ 10  rest
+  4  hat       D7
+  7  rest
+  7  ghost     G4
+  4  rest
+ 10  kick      F#2
+ 13  rest
+ 10  kick      F#2
+ 13  rest
+ 12  snare     G4
+ 11  rest
+  4  hat       D7
+ 19  rest
+ 10  snare     G4
+ 10  kick      F#2
+ 11  rest
+  7  ghost     G4
+  4  rest
+ 10  kick      F#2
+ 12  rest
+  7  ghost     G4
+  4  rest
+ 10  kick      F#2
+ 12  rest
+  7  ghost     G4
+  5  rest
+ 10  kick      F#2
+ 13  rest
+ 10  snare     G4
+ 10  kick      F#2
+ 11  rest
+  7  ghost     G4
+  4  rest
+ 10  kick      F#2
+ 13  rest
+ 10  kick      F#2
+ 13  rest
+ 12  snare     G4
+ 10  rest
+  4  hat       D7
+  7  rest
+  7  ghost     G4
+  4  rest
+ 10  kick      F#2
+ 12  rest
+ 10  kick      F#2
+ 13  rest
+ 12  snare     G4
+ 10  rest
+  4  hat       D7
+  8  rest
+  7  ghost     G4
+  4  rest
+ 10  kick      F#2
+ 12  rest
+ 10  kick      F#2
+ 12  rest
+ 12  snare     G4
+ 10  rest
+  4  hat       D7
+  8  rest
+ 10  kick      F#2
+ 10  kick      F#2
+ 13  rest
+ 10  kick      F#2
+ 13  rest
+ 10  snare     G4
+ 10  kick      F#2
+  4  hat       D7
+  7  rest
+  7  ghost     G4
+  3  rest
+ 10  kick      F#2
+ 13  rest
+ 10  kick      F#2
+ 13  rest
+ 12  snare     G4
+ 10  rest
+  4  hat       D7
+  8  rest
+  7  ghost     G4
+  4  rest
+ 10  kick      F#2
+ 11  rest
+ 10  kick      F#2
+ 22  rest
+  7  ghost     G4
+  4  rest
+  7  ghost     G4
+  3  rest
+  7  ghost     G4
+  4  rest
+ 10  kick      F#2
+255  rest
+255  rest
+ 47  rest
+ 12  snare     G4
+240  rest
+ 10  kick      F#2
+ 12  major     A3
+ 26  rest
+ 12  snare     G4
+ 10  major     A3
+ 11  rest
+  7  ghost     G4
+  4  rest
+ 10  kick      F#2
+ 12  major     A3
+  1  rest
+ 10  kick      F#2
+ 14  rest
+ 12  snare     G4
+ 10  major     A3
+ 22  rest
+ 10  kick      F#2
+ 11  major     G3
+  1  rest
+ 10  major     G3
+  1  rest
+ 10  major     G3
+  1  rest
+ 12  snare     G4
+  8  major     G3
+  1  rest
+  4  hat       D7
+  6  major     G3
+  1  rest
+  7  ghost     G4
+  3  major     G3
+  1  rest
+ 10  kick      F#2
+ 12  major     D3
+  1  rest
+ 10  kick      F#2
+ 13  rest
+ 12  snare     G4
+ 10  major     D3
+  1  rest
+ 10  kick      F#2
+  1  rest
+ 10  major     D3
+  1  rest
+ 10  kick      F#2
+ 12  major     G3
+  1  rest
+ 10  major     G3
+  1  rest
+ 11  major     G3
+  1  rest
+ 12  snare     G4
+  8  major     G3
+  1  rest
+ 11  major     G3
+  7  ghost     G4
+  3  rest
+ 10  kick      F#2
+ 12  major     D3
+  2  rest
+ 10  kick      F#2
+  2  rest
+ 10  major     D3
+  1  rest
+ 12  snare     G4
+ 10  major     D3
+  1  rest
+ 10  kick      F#2
+ 13  rest
+ 10  kick      F#2
+ 11  major     G3
+  1  rest
+ 10  kick      F#2
+  2  rest
+ 10  major     G3
+  1  rest
+ 12  snare     G4
+  9  major     G3
+  1  rest
+ 10  major     G3
+  1  rest
+ 10  kick      F#2
+ 10  kick      F#2
+ 12  major     C3
+  2  rest
+ 10  kick      F#2
+  2  rest
+ 10  major     C3
+  1  rest
+ 12  snare     G4
+ 10  major     C3
+  1  rest
+ 10  kick      F#2
+ 13  rest
+ 10  kick      F#2
+ 12  major     A3
+  1  rest
+  4  hat       D7
+ 18  rest
+ 12  snare     G4
+ 10  major     A3
+ 12  rest
+ 10  kick      F#2
+  1  rest
+ 10  kick      F#2
+ 12  major     A3
+  1  rest
+ 10  kick      F#2
+ 12  rest
+ 12  snare     G4
+ 10  major     A3
+  1  rest
+ 10  kick      F#2
+  1  rest
+ 10  major     A3
+  1  rest
+ 10  kick      F#2
+ 12  major     G3
+  1  rest
+ 10  kick      F#2
+  1  rest
+ 11  major     G3
+  1  rest
+ 12  snare     G4
+  9  major     G3
+  1  rest
+ 11  major     G3
+  1  rest
+ 10  kick      F#2
+  1  rest
+  9  open-hat  D7
+ 13  major     D3
+ 10  kick      F#2
+  2  rest
+ 10  major     D3
+  1  rest
+ 12  snare     G4
+  9  major     D3
+  1  rest
+ 10  kick      F#2
+ 13  rest
+ 10  kick      F#2
+ 12  major     G3
+  1  rest
+ 10  kick      F#2
+ 12  rest
+ 12  snare     G4
+ 10  major     G3
+ 13  rest
+ 10  kick      F#2
+  1  rest
+  9  open-hat  D7
+  3  major     D3
+  7  ghost     G4
+  4  rest
+ 10  kick      F#2
+ 13  rest
+ 12  snare     G4
+ 10  major     D3
+ 12  rest
+ 10  major     D3
+  1  rest
+ 10  kick      F#2
+ 12  major     G3
+  1  rest
+ 10  kick      F#2
+  1  rest
+ 10  major     G3
+  1  rest
+ 12  snare     G4
+ 10  major     G3
+  1  rest
+  4  hat       D7
+  4  rest
+  7  ghost     G4
+  7  ghost     G4
+  1  rest
+ 12  snare     G4
+ 10  major     C3
+  1  rest
+  7  ghost     G4
+  4  rest
+ 11  major     C3
+  1  rest
+ 10  snare     G4
+  7  ghost     G4
+  3  major     C3
+  1  rest
+  7  ghost     G4
+  4  major     C3
+  7  ghost     G4
+  3  rest
+ 10  kick      F#2
+  2  rest
+  7  ghost     G4
+  5  rest
+ 10  kick      F#2
+ 13  rest
+ 12  snare     G4
+ 10  major     A3
+  4  hat       D7
+  7  rest
+  7  ghost     G4
+  5  rest
+ 10  kick      F#2
+ 12  major     A3
+  1  rest
+ 10  kick      F#2
+ 13  rest
+ 12  snare     G4
+ 10  major     A3
+  1  rest
+  4  hat       D7
+  8  major     A3
+ 11  rest
+ 10  kick      F#2
+ 12  major     G3
+  1  rest
+  4  hat       D7
+ 18  rest
+ 12  snare     G4
+ 10  major     G3
+  4  hat       D7
+  7  rest
+  7  ghost     G4
+  4  rest
+ 10  kick      F#2
+ 12  major     D3
+  1  rest
+ 10  kick      F#2
+ 14  rest
+ 12  snare     G4
+ 10  major     D3
+  1  rest
+  4  hat       D7
+ 18  rest
+ 10  kick      F#2
+ 12  major     A3
+  1  rest
+  4  hat       D7
+ 19  rest
+ 12  snare     G4
+ 10  major     A3
+  4  hat       D7
+  7  rest
+  7  ghost     G4
+  3  major     A3
+  1  rest
+ 10  kick      F#2
+ 12  major     A3
+  1  rest
+ 10  kick      F#2
+ 14  rest
+ 12  snare     G4
+ 10  major     A3
+  4  hat       D7
+  7  rest
+  7  ghost     G4
+  4  rest
+ 10  kick      F#2
+ 12  major     G3
+  2  rest
+ 10  kick      F#2
+ 13  rest
+ 12  snare     G4
+ 10  major     G3
+  4  hat       D7
+  7  rest
+  7  ghost     G4
+  4  rest
+ 10  kick      F#2
+ 12  major     D3
+  2  rest
+ 10  kick      F#2
+ 13  rest
+ 12  snare     G4
+  9  major     D3
+  1  rest
+  4  hat       D7
+  5  major     D3
+  1  rest
+ 10  major     D3
+  1  rest
+
+; Guitar jam | cue at tick 17153, first following event at 17153
+ 10  kick      F#2
+ 14  rest
+ 10  kick      F#2
+ 10  major     A3
+  3  rest
+ 12  snare     G4
+ 21  rest
+  7  ghost     G4
+  4  rest
+ 10  kick      F#2
+ 13  rest
+ 10  kick      F#2
+ 10  major     A3
+  3  rest
+ 12  snare     G4
+ 11  rest
+  4  hat       D7
+ 18  rest
+ 10  kick      F#2
+ 13  rest
+  4  hat       D7
+ 16  major     G3
+  3  rest
+ 12  snare     G4
+ 11  rest
+  4  hat       D7
+  7  rest
+  7  ghost     G4
+  4  rest
+ 10  kick      F#2
+ 13  rest
+ 10  kick      F#2
+ 10  major     D4
+  3  rest
+ 12  snare     G4
+ 11  rest
+ 10  kick      F#2
+ 12  rest
+ 10  kick      F#2
+ 13  rest
+ 10  kick      F#2
+  9  major     G3
+  3  rest
+ 12  snare     G4
+ 11  rest
+  4  hat       D7
+  7  rest
+ 10  kick      F#2
+  2  rest
+  9  open-hat  D7
+  2  rest
+  7  ghost     G4
+  5  rest
+ 10  kick      F#2
+  9  major     D4
+  4  rest
+ 12  snare     G4
+ 10  rest
+ 10  kick      F#2
+ 12  rest
+ 10  kick      F#2
+ 13  rest
+ 10  kick      F#2
+  9  major     G3
+  3  rest
+ 12  snare     G4
+ 20  rest
+ 10  kick      F#2
+  1  rest
+ 10  kick      F#2
+ 13  rest
+ 10  kick      F#2
+ 10  major     C4
+  3  rest
+ 12  snare     G4
+ 11  rest
+ 10  kick      F#2
+ 12  rest
+ 10  kick      F#2
+ 12  rest
+ 10  kick      F#2
+ 10  major     A3
+  3  rest
+ 12  snare     G4
+ 22  rest
+  7  ghost     G4
+  4  rest
+ 10  kick      F#2
+ 13  rest
+ 10  kick      F#2
+ 10  major     A3
+  3  rest
+ 12  snare     G4
+ 11  rest
+ 10  kick      F#2
+ 13  rest
+ 10  kick      F#2
+ 13  rest
+ 10  kick      F#2
+ 10  major     G3
+  3  rest
+ 12  snare     G4
+ 10  rest
+  4  hat       D7
+  7  rest
+  7  ghost     G4
+  3  rest
+ 10  kick      F#2
+ 14  rest
+ 10  kick      F#2
+ 10  major     D4
+  3  rest
+ 12  snare     G4
+ 10  rest
+ 10  kick      F#2
+ 12  rest
+ 10  kick      F#2
+ 13  rest
+ 10  kick      F#2
+  9  major     G3
+  3  rest
+ 12  snare     G4
+ 11  rest
+  4  hat       D7
+  7  rest
+ 10  kick      F#2
+  2  rest
+  9  open-hat  D7
+  2  rest
+  7  ghost     G4
+  4  rest
+ 10  kick      F#2
+ 10  major     D4
+  3  rest
+ 12  snare     G4
+ 10  rest
+ 10  kick      F#2
+ 12  rest
+ 10  kick      F#2
+ 13  rest
+ 10  kick      F#2
+ 10  major     G3
+  3  rest
+ 12  snare     G4
+ 21  rest
+ 10  kick      F#2
+  1  rest
+ 10  kick      F#2
+ 13  rest
+ 10  kick      F#2
+  9  major     C4
+  3  rest
+ 12  snare     G4
+ 10  rest
+ 10  kick      F#2
+ 13  rest
+ 10  kick      F#2
+ 12  rest
+ 10  kick      F#2
+ 13  rest
+ 12  snare     G4
+ 21  rest
+  7  ghost     G4
+  3  rest
+ 10  kick      F#2
+ 14  rest
+ 10  kick      F#2
+ 13  rest
+ 12  snare     G4
+ 10  rest
+ 10  kick      F#2
+ 13  rest
+ 10  kick      F#2
+ 12  rest
+ 10  kick      F#2
+ 12  rest
+ 12  snare     G4
+ 10  rest
+  4  hat       D7
+  1  rest
+  6  major     G3
+ 10  kick      F#2
+  1  rest
+ 10  kick      F#2
+ 13  rest
+ 10  kick      F#2
+ 13  rest
+ 12  snare     G4
+ 11  rest
+ 10  kick      F#2
+ 12  rest
+ 10  kick      F#2
+ 12  rest
+ 10  kick      F#2
+ 13  rest
+ 12  snare     G4
+ 10  rest
+  4  hat       D7
+  7  rest
+  7  ghost     G4
+  3  rest
+ 10  kick      F#2
+ 14  rest
+ 10  kick      F#2
+ 12  major     D4
+ 12  snare     G4
+ 11  rest
+ 10  kick      F#2
+ 13  rest
+ 10  kick      F#2
+ 12  rest
+ 10  kick      F#2
+ 12  rest
+ 12  snare     G4
+  9  rest
+  4  hat       D7
+  6  rest
+  7  ghost     G4
+  4  rest
+ 10  kick      F#2
+  2  rest
+  7  ghost     G4
+  4  rest
+ 10  kick      F#2
+  2  rest
+ 10  kick      F#2
+  2  rest
+ 12  snare     G4
+ 10  rest
+ 10  kick      F#2
+ 13  rest
+ 10  kick      F#2
+ 13  rest
+ 10  kick      F#2
+ 13  rest
+ 12  snare     G4
+ 10  rest
+  4  hat       D7
+  7  rest
+  7  ghost     G4
+  5  rest
+ 10  kick      F#2
+ 12  rest
+ 10  kick      F#2
+ 13  rest
+ 12  snare     G4
+ 11  rest
+ 10  kick      F#2
+ 12  rest
+ 10  kick      F#2
+ 13  rest
+ 10  kick      F#2
+ 12  rest
+ 12  snare     G4
+ 10  rest
+  4  hat       D7
+  1  rest
+  6  major     G3
+  7  ghost     G4
+  3  rest
+ 10  kick      F#2
+ 13  rest
+ 10  kick      F#2
+ 13  rest
+ 12  snare     G4
+ 11  rest
+ 10  kick      F#2
+ 12  rest
+ 10  kick      F#2
+ 13  rest
+ 10  kick      F#2
+ 12  rest
+ 12  snare     G4
+ 19  rest
+  7  ghost     G4
+  4  rest
+ 10  kick      F#2
+ 13  rest
+ 10  kick      F#2
+ 13  major     D4
+ 11  snare     G4
+ 10  kick      F#2
+  4  hat       D7
+  7  rest
+  7  ghost     G4
+  4  rest
+ 10  kick      F#2
+ 12  rest
+ 10  kick      F#2
+ 13  rest
+ 12  snare     G4
+ 10  rest
+  4  hat       D7
+  7  rest
+  7  ghost     G4
+  4  rest
+ 10  kick      F#2
+  1  rest
+  7  ghost     G4
+  4  rest
+  7  ghost     G4
+  5  major     C4
+  7  ghost     G4
+  4  rest
+ 10  snare     G4
+  7  ghost     G4
+  4  rest
+  7  ghost     G4
+  3  rest
+  7  ghost     G4
+  4  rest
+ 10  kick      F#2
+ 13  rest
+ 10  kick      F#2
+ 13  rest
+ 12  snare     G4
+ 10  rest
+ 10  kick      F#2
+ 12  rest
+ 10  kick      F#2
+ 12  rest
+ 10  kick      F#2
+ 13  rest
+ 12  snare     G4
+ 10  rest
+  4  hat       D7
+  7  rest
+  7  ghost     G4
+  4  rest
+ 10  kick      F#2
+ 12  rest
+ 10  kick      F#2
+ 13  major     G3
+ 12  snare     G4
+ 10  rest
+ 10  kick      F#2
+ 12  rest
+ 10  kick      F#2
+ 13  rest
+ 10  kick      F#2
+ 13  major     G3
+  1  rest
+ 12  snare     G4
+  9  rest
+  4  hat       D7
+  6  rest
+  7  ghost     G4
+  4  rest
+ 10  kick      F#2
+ 13  rest
+ 10  kick      F#2
+ 13  major     D4
+  1  rest
+ 12  snare     G4
+ 10  rest
+ 10  kick      F#2
+ 12  major     D4
+ 10  kick      F#2
+ 13  rest
+ 10  kick      F#2
+ 13  rest
+ 12  snare     G4
+ 10  rest
+  4  hat       D7
+  7  rest
+  7  ghost     G4
+  4  rest
+ 10  kick      F#2
+ 13  rest
+ 10  kick      F#2
+ 13  major     C4
+ 12  snare     G4
+ 10  rest
+ 10  kick      F#2
+ 12  major     C4
+ 10  kick      F#2
+ 13  rest
+ 10  kick      F#2
+ 13  rest
+ 12  snare     G4
+  9  rest
+  4  hat       D7
+  7  rest
+  7  ghost     G4
+  3  rest
+ 10  kick      F#2
+  7  rest
+  7  major     A3
+ 10  kick      F#2
+ 13  rest
+ 12  snare     G4
+ 10  rest
+ 10  kick      F#2
+ 11  major     A3
+ 10  kick      F#2
+ 13  rest
+ 10  kick      F#2
+ 12  rest
+ 12  snare     G4
+ 10  rest
+  4  hat       D7
+  7  rest
+ 10  kick      F#2
+  1  rest
+ 10  kick      F#2
+ 13  rest
+ 10  kick      F#2
+ 12  major     G3
+ 12  snare     G4
+ 10  rest
+ 10  kick      F#2
+  1  rest
+  7  ghost     G4
+  3  rest
+ 10  kick      F#2
+  2  rest
+  7  ghost     G4
+  4  rest
+ 10  kick      F#2
+  2  rest
+ 10  kick      F#2
+  1  rest
+ 12  snare     G4
+ 10  rest
+  4  hat       D7
+  6  rest
+  7  ghost     G4
+  4  rest
+ 10  kick      F#2
+  1  rest
+  7  ghost     G4
+  4  rest
+ 10  kick      F#2
+  1  rest
+  7  ghost     G4
+  4  rest
+ 11  snare     G4
+  7  ghost     G4
+  4  rest
+ 11  snare     G4
+  7  ghost     G4
+  3  rest
+ 10  kick      F#2
+ 13  rest
+ 10  kick      F#2
+ 13  rest
+ 12  snare     G4
+  9  rest
+  4  hat       D7
+  7  rest
+  7  ghost     G4
+  4  rest
+ 10  kick      F#2
+ 12  rest
+ 10  kick      F#2
+ 13  major     C4
+ 12  snare     G4
+ 10  rest
+ 10  kick      F#2
+ 13  rest
+ 10  kick      F#2
+ 12  rest
+ 10  kick      F#2
+ 12  rest
+ 12  snare     G4
+ 10  rest
+  4  hat       D7
+  1  rest
+  5  major     C4
+  7  ghost     G4
+  4  rest
+ 10  kick      F#2
+  2  rest
+  7  ghost     G4
+  4  rest
+ 10  kick      F#2
+ 12  rest
+ 12  snare     G4
+ 10  rest
+  4  hat       D7
+  7  rest
+  7  ghost     G4
+  4  rest
+ 10  kick      F#2
+ 12  rest
+ 10  kick      F#2
+ 12  rest
+ 12  snare     G4
+ 10  rest
+  4  hat       D7
+  1  rest
+  6  major     A3
+  7  ghost     G4
+  3  rest
+ 10  kick      F#2
+  1  rest
+  7  ghost     G4
+  5  rest
+ 10  kick      F#2
+ 12  rest
+ 12  snare     G4
+ 10  rest
+  4  hat       D7
+  6  rest
+  7  ghost     G4
+  4  rest
+ 10  kick      F#2
+ 12  rest
+ 10  kick      F#2
+ 13  rest
+ 12  snare     G4
+ 10  rest
+  4  hat       D7
+  7  rest
+ 10  kick      F#2
+  1  rest
+ 10  kick      F#2
+  2  rest
+  7  ghost     G4
+  4  rest
+ 10  kick      F#2
+  1  rest
+  7  ghost     G4
+  4  rest
+ 11  snare     G4
+  7  ghost     G4
+  3  rest
+  7  ghost     G4
+  4  major     D4
+  7  ghost     G4
+  4  rest
+
+; Keyboard and bass exchange | cue at tick 21894, first following event at 21894
+ 11  kick      G4
+ 11  rest
+  5  hat       G#6
+ 18  rest
+  5  ghost     G4
+ 17  rest
+  5  hat       G#6
+ 29  rest
+ 11  kick      G4
+ 23  rest
+ 11  snare     G4
+ 12  rest
+  5  hat       G#6
+ 18  rest
+ 11  kick      G4
+ 12  rest
+  5  hat       G#6
+ 18  rest
+  5  ghost     G4
+ 18  rest
+  5  hat       G#6
+ 30  rest
+ 11  kick      G4
+ 24  rest
+ 11  snare     G4
+ 12  rest
+  5  hat       G#6
+ 18  rest
+ 12  kick      G4
+ 12  rest
+  5  hat       G#6
+ 18  rest
+  6  ghost     G4
+ 18  rest
+  5  hat       G#6
+ 31  rest
+ 11  kick      G4
+ 24  rest
+ 12  snare     G4
+ 12  rest
+  5  hat       G#6
+ 19  rest
+ 11  kick      G4
+ 13  rest
+  5  hat       G#6
+ 19  rest
+  5  ghost     G4
+ 19  rest
+  5  hat       G#6
+ 31  rest
+ 12  kick      G4
+ 25  rest
+ 12  snare     G4
+ 12  rest
+  6  hat       G#6
+ 19  rest
+ 11  kick      G4
+ 13  rest
+  5  hat       G#6
+ 20  rest
+  5  ghost     G4
+ 19  rest
+  5  hat       G#6
+ 32  rest
+ 12  kick      G4
+ 25  rest
+ 11  snare     G4
+ 13  rest
+  5  hat       G#6
+ 20  rest
+ 11  kick      G4
+ 13  rest
+  5  hat       G#6
+ 20  rest
+  5  ghost     G4
+ 19  rest
+  5  hat       G#6
+ 32  rest
+ 12  kick      G4
+ 25  rest
+ 11  snare     G4
+ 13  rest
+  5  hat       G#6
+ 20  rest
+ 11  kick      G4
+ 13  rest
+  5  hat       G#6
+ 20  rest
+  5  ghost     G4
+ 19  rest
+  5  hat       G#6
+ 32  rest
+ 12  kick      G4
+ 25  rest
+ 11  snare     G4
+ 13  rest
+  5  hat       G#6
+ 20  rest
+ 11  kick      G4
+ 13  rest
+  5  hat       G#6
+ 20  rest
+  5  ghost     G4
+ 19  rest
+  5  hat       G#6
+ 32  rest
+ 12  kick      G4
+ 25  rest
+ 11  snare     G4
+  1  rest
+  5  ghost     G4
+  7  rest
+ 12  tom       B2
+ 12  tom       B2
+  1  rest
+ 11  kick      G4
+ 25  rest
+  6  hat       G#6
+ 31  rest
+  5  hat       G#6
+ 20  rest
+ 11  snare     G4
+ 25  rest
+  6  hat       G#6
+ 31  rest
+  5  hat       G#6
+ 20  rest
+ 11  kick      G4
+ 25  rest
+  6  hat       G#6
+ 31  rest
+  5  hat       G#6
+ 20  rest
+ 11  snare     G4
+ 25  rest
+  6  hat       G#6
+ 31  rest
+  5  hat       G#6
+ 20  rest
+ 11  kick      G4
+ 25  rest
+  6  hat       G#6
+ 31  rest
+  5  hat       G#6
+ 20  rest
+ 11  snare     G4
+ 25  rest
+  6  hat       G#6
+ 31  rest
+  5  hat       G#6
+ 20  rest
+ 11  kick      G4
+ 25  rest
+  6  hat       G#6
+ 31  rest
+  5  hat       G#6
+ 20  rest
+ 11  snare     G4
+ 25  rest
+  6  hat       G#6
+ 31  rest
+  5  hat       G#6
+ 20  rest
+ 11  kick      G4
+ 25  rest
+  6  hat       G#6
+ 31  rest
+  5  hat       G#6
+ 20  rest
+ 11  snare     G4
+ 25  rest
+  6  hat       G#6
+ 31  rest
+  5  hat       G#6
+ 20  rest
+ 11  kick      G4
+ 25  rest
+  6  hat       G#6
+ 31  rest
+  5  hat       G#6
+ 20  rest
+ 11  snare     G4
+ 25  rest
+  6  hat       G#6
+ 31  rest
+  5  hat       G#6
+ 20  rest
+ 11  kick      G4
+ 25  rest
+  6  hat       G#6
+ 31  rest
+  5  hat       G#6
+ 20  rest
+ 11  snare     G4
+ 25  rest
+  6  hat       G#6
+ 31  rest
+  5  hat       G#6
+ 20  rest
+ 11  kick      G4
+ 25  rest
+  6  hat       G#6
+ 31  rest
+  5  hat       G#6
+ 20  rest
+ 11  snare     G4
+ 25  rest
+  6  hat       G#6
+  7  rest
+ 11  snare     G4
+  1  rest
+  5  ghost     G4
+  7  rest
+ 12  tom       B2
+ 12  tom       B2
+  1  rest
+ 11  kick      G4
+ 13  rest
+  5  hat       G#6
+  9  rest
+  9  clav      E4
+  2  rest
+ 11  snare     G4
+ 13  rest
+  5  hat       G#6
+ 20  rest
+ 11  kick      G4
+ 13  rest
+  5  hat       G#6
+  8  rest
+  8  clav      E4
+  3  rest
+ 12  snare     G4
+ 13  rest
+  5  open-hat  G#6
+ 19  rest
+ 12  kick      G4
+ 12  rest
+  6  hat       G#6
+  9  rest
+  8  clav      G4
+  2  rest
+ 11  snare     G4
+ 13  rest
+  5  hat       G#6
+ 19  rest
+ 12  kick      G4
+ 13  rest
+ 11  kick      G4
+  2  rest
+  8  clav      G4
+  3  rest
+ 12  snare     G4
+ 12  rest
+  6  open-hat  G#6
+ 18  rest
+ 12  kick      G4
+ 13  rest
+  5  hat       G#6
+  9  rest
+  8  clav      A4
+  2  rest
+ 11  snare     G4
+ 13  rest
+  5  hat       G#6
+ 19  rest
+ 12  kick      G4
+ 12  rest
+  6  hat       G#6
+  7  rest
+  8  clav      A4
+  3  rest
+ 12  snare     G4
+ 12  rest
+  6  open-hat  G#6
+ 19  rest
+ 11  kick      G4
+ 13  rest
+  5  hat       G#6
+  8  rest
+  9  clav      A4
+  2  rest
+ 11  snare     G4
+ 13  rest
+  5  hat       G#6
+ 19  rest
+ 11  kick      G4
+ 13  rest
+ 11  kick      G4
+  1  rest
+  9  clav      A4
+  3  rest
+ 11  snare     G4
+ 12  rest
+  6  open-hat  G#6
+ 18  rest
+ 12  kick      G4
+ 12  rest
+  5  hat       G#6
+  9  rest
+  8  clav      E4
+  2  rest
+ 12  snare     G4
+ 12  rest
+  5  hat       G#6
+ 19  rest
+ 11  kick      G4
+ 13  rest
+  5  hat       G#6
+  7  rest
+  9  clav      E4
+  2  rest
+ 12  snare     G4
+ 12  rest
+  5  open-hat  G#6
+ 19  rest
+ 11  kick      G4
+ 13  rest
+  5  hat       G#6
+  8  rest
+  9  clav      G4
+  1  rest
+ 12  snare     G4
+ 12  rest
+  5  hat       G#6
+ 19  rest
+ 11  kick      G4
+ 12  rest
+ 12  kick      G4
+  1  rest
+  8  clav      G4
+  3  rest
+ 11  snare     G4
+ 13  rest
+  5  open-hat  G#6
+ 18  rest
+ 12  kick      G4
+ 12  rest
+  5  hat       G#6
+  9  rest
+  8  clav      A4
+  2  rest
+ 11  snare     G4
+ 12  rest
+  5  hat       G#6
+ 19  rest
+ 11  kick      G4
+ 12  rest
+  5  hat       G#6
+  8  rest
+  8  clav      A4
+  3  rest
+ 11  snare     G4
+ 12  rest
+  5  open-hat  G#6
+ 18  rest
+ 12  kick      G4
+ 12  rest
+  5  hat       G#6
+  9  rest
+  7  clav      B4
+  2  rest
+ 12  snare     G4
+ 12  rest
+  5  hat       G#6
+ 18  rest
+ 11  kick      G4
+ 12  rest
+ 12  kick      G4
+  1  rest
+  8  clav      B4
+  3  rest
+ 11  snare     G4
+  6  ghost     G4
+  6  rest
+ 11  tom       B2
+  1  rest
+ 11  tom       B2
+ 12  kick      G4
+ 12  rest
+  5  hat       G#6
+  8  rest
+  8  clav      E4
+  2  rest
+ 11  snare     G4
+ 12  rest
+  5  hat       G#6
+ 18  rest
+ 12  kick      G4
+ 12  rest
+  5  hat       G#6
+  7  rest
+  8  clav      E4
+  3  rest
+ 11  snare     G4
+ 12  rest
+  5  open-hat  G#6
+ 18  rest
+ 11  kick      G4
+ 12  rest
+  5  hat       G#6
+  9  rest
+  7  clav      D4
+  2  rest
+ 11  snare     G4
+ 12  rest
+  5  hat       G#6
+ 18  rest
+ 12  kick      G4
+ 12  rest
+ 11  kick      G4
+  1  rest
+  8  clav      D4
+  3  rest
+ 11  snare     G4
+ 12  rest
+  5  open-hat  G#6
+ 18  rest
+ 11  kick      G4
+ 11  rest
+  6  hat       G#6
+  8  rest
+  8  clav      A4
+  1  rest
+ 11  snare     G4
+ 12  rest
+  5  hat       G#6
+ 18  rest
+ 11  kick      G4
+ 12  rest
+  5  hat       G#6
+  8  rest
+  7  clav      A4
+  3  rest
+ 11  snare     G4
+ 12  rest
+  5  open-hat  G#6
+ 18  rest
+ 11  kick      G4
+ 12  rest
+  5  hat       G#6
+  8  rest
+  8  clav      E4
+  1  rest
+ 11  snare     G4
+ 12  rest
+  5  hat       G#6
+ 18  rest
+ 11  kick      G4
+ 12  rest
+ 11  kick      G4
+  1  rest
+  8  clav      E4
+  2  rest
+ 11  snare     G4
+ 12  rest
+  5  open-hat  G#6
+ 18  rest
+ 11  kick      G4
+ 11  rest
+  5  hat       G#6
+  9  rest
+  7  clav      F#4
+  2  rest
+ 11  snare     G4
+ 12  rest
+  5  hat       G#6
+ 17  rest
+ 11  kick      G4
+ 12  rest
+  5  hat       G#6
+  7  rest
+  8  clav      F#4
+  2  rest
+ 11  snare     G4
+ 12  rest
+  5  open-hat  G#6
+ 17  rest
+ 11  kick      G4
+ 12  rest
+  5  hat       G#6
+  8  rest
+  8  clav      A4
+  1  rest
+ 11  snare     G4
+ 12  rest
+  5  hat       G#6
+ 17  rest
+ 11  kick      G4
+ 12  rest
+ 11  kick      G4
+  1  rest
+  8  clav      A4
+  2  rest
+ 11  snare     G4
+ 12  rest
+  5  open-hat  G#6
+ 17  rest
+ 11  kick      G4
+ 11  rest
+  5  hat       G#6
+  8  rest
+  8  clav      B4
+  2  rest
+ 10  snare     G4
+ 12  rest
+  5  hat       G#6
+ 17  rest
+ 11  kick      G4
+ 12  rest
+  4  hat       G#6
+  8  rest
+  7  clav      B4
+  3  rest
+ 11  snare     G4
+ 11  rest
+  5  open-hat  G#6
+ 17  rest
+ 11  kick      G4
+ 12  rest
+  4  hat       G#6
+  8  rest
+  8  clav      B4
+  2  rest
+ 10  snare     G4
+ 12  rest
+  5  hat       G#6
+ 17  rest
+ 11  kick      G4
+ 11  rest
+ 11  kick      G4
+  1  rest
+  8  clav      B4
+  2  rest
+ 11  snare     G4
+  5  ghost     G4
+  6  rest
+ 11  tom       B2
+ 11  tom       B2
+
+; Guitar re-entry | cue at tick 27976, first following event at 27976
+ 10  kick      F#2
+ 12  rest
+ 10  kick      F#2
+ 12  rest
+ 12  snare     G4
+ 11  rest
+  4  hat       D7
+  7  rest
+  7  ghost     G4
+  4  rest
+  4  hat       D7
+  7  rest
+  7  ghost     G4
+  4  rest
+ 10  kick      F#2
+ 12  major     C4
+ 12  snare     G4
+ 10  rest
+ 10  kick      F#2
+ 12  major     C4
+ 10  kick      F#2
+ 12  rest
+ 10  kick      F#2
+ 12  rest
+ 12  snare     G4
+  9  rest
+  4  hat       D7
+  1  rest
+  6  major     C4
+  7  ghost     G4
+  3  rest
+ 10  kick      F#2
+ 13  rest
+ 10  kick      F#2
+ 13  rest
+ 10  snare     G4
+ 10  kick      F#2
+  1  rest
+  4  hat       D7
+  7  rest
+  7  ghost     G4
+  3  rest
+ 10  kick      F#2
+ 13  rest
+ 10  kick      F#2
+ 12  major     A3
+ 12  snare     G4
+  9  rest
+  4  hat       D7
+  7  rest
+  7  ghost     G4
+  3  rest
+ 10  kick      F#2
+  2  rest
+  7  ghost     G4
+  4  rest
+ 10  kick      F#2
+ 13  major     G3
+ 11  snare     G4
+ 10  kick      F#2
+  4  hat       D7
+  1  rest
+  6  major     G3
+  7  ghost     G4
+  3  rest
+ 10  kick      F#2
+ 13  rest
+ 10  kick      F#2
+ 12  rest
+ 12  snare     G4
+  9  rest
+ 10  kick      F#2
+  1  rest
+  7  ghost     G4
+  4  rest
+ 10  kick      F#2
+ 12  rest
+ 10  kick      F#2
+ 12  rest
+ 11  snare     G4
+ 10  kick      F#2
+  4  hat       D7
+  7  rest
+  7  ghost     G4
+  3  rest
+ 10  kick      F#2
+ 13  rest
+ 10  kick      F#2
+ 13  rest
+ 12  snare     G4
+  3  rest
+  6  major     D4
+  4  hat       D7
+  7  rest
+  7  ghost     G4
+  3  rest
+ 10  kick      F#2
+ 13  rest
+ 10  kick      F#2
+ 13  rest
+ 11  snare     G4
+ 10  kick      F#2
+  1  rest
+  4  hat       D7
+  1  rest
+  5  major     C4
+  7  ghost     G4
+  4  rest
+ 10  kick      F#2
+ 13  rest
+ 10  kick      F#2
+ 13  rest
+ 12  snare     G4
+  9  rest
+  4  hat       D7
+  7  rest
+  7  ghost     G4
+  4  rest
+ 10  kick      F#2
+ 13  rest
+ 10  kick      F#2
+ 13  rest
+ 10  snare     G4
+ 10  kick      F#2
+  1  rest
+  4  hat       D7
+  6  rest
+  7  ghost     G4
+  4  rest
+ 10  kick      F#2
+ 12  rest
+ 10  kick      F#2
+ 13  major     A3
+ 12  snare     G4
+ 10  rest
+  4  hat       D7
+  7  rest
+  7  ghost     G4
+  4  rest
+ 10  kick      F#2
+ 12  rest
+ 10  kick      F#2
+ 12  major     G3
+ 12  snare     G4
+ 10  rest
+ 10  kick      F#2
+ 11  rest
+ 10  kick      F#2
+ 13  rest
+ 10  kick      F#2
+ 13  major     G3
+ 12  snare     G4
+  9  rest
+  4  hat       D7
+  6  rest
+  7  ghost     G4
+  4  rest
+ 10  kick      F#2
+ 13  rest
+ 10  kick      F#2
+ 13  rest
+ 10  snare     G4
+ 10  kick      F#2
+  1  rest
+  4  hat       D7
+  1  rest
+  5  major     D4
+  7  ghost     G4
+  3  rest
+ 10  kick      F#2
+ 13  rest
+ 10  kick      F#2
+ 12  rest
+ 12  snare     G4
+ 10  rest
+  4  hat       D7
+  6  rest
+  7  ghost     G4
+  4  rest
+ 10  kick      F#2
+ 13  rest
+ 10  kick      F#2
+ 13  rest
+ 12  snare     G4
+ 10  rest
+ 10  kick      F#2
+ 12  major     C4
+ 10  kick      F#2
+  6  rest
+  6  major     C4
+ 10  kick      F#2
+ 12  rest
+ 12  snare     G4
+  9  rest
+  4  hat       D7
+  1  rest
+  6  major     C4
+  7  ghost     G4
+  4  rest
+ 10  kick      F#2
+ 13  rest
+ 10  kick      F#2
+ 13  rest
+ 10  snare     G4
+ 10  kick      F#2
+  1  rest
+  4  hat       D7
+  1  rest
+  6  major     A3
+  7  ghost     G4
+  3  rest
+ 10  kick      F#2
+ 13  rest
+ 10  kick      F#2
+ 13  rest
+ 12  snare     G4
+  9  rest
+  4  hat       D7
+  7  rest
+  7  ghost     G4
+  3  rest
+ 10  kick      F#2
+ 13  rest
+ 10  kick      F#2
+ 13  rest
+ 10  snare     G4
+ 10  kick      F#2
+  1  rest
+  4  hat       D7
+  6  rest
+  7  ghost     G4
+  4  rest
+ 10  kick      F#2
+ 13  rest
+ 10  kick      F#2
+ 12  rest
+ 12  snare     G4
+ 10  rest
+  4  hat       D7
+  7  rest
+ 10  kick      F#2
+ 12  snare     G4
+ 10  kick      F#2
+  4  hat       D7
+  1  rest
+  6  major     D4
+ 10  kick      F#2
+  1  rest
+ 10  snare     G4
+ 10  kick      F#2
+  1  rest
+  4  hat       D7
+ 16  rest
+ 10  kick      F#2
+ 13  rest
+ 10  kick      F#2
+ 13  rest
+ 12  snare     G4
+ 10  rest
+  4  hat       D7
+  1  rest
+  6  major     D4
+ 10  kick      F#2
+  1  rest
+  4  hat       D7
+ 18  rest
+  7  ghost     G4
+  4  major     C4
+  7  ghost     G4
+  4  rest
+ 10  snare     G4
+  7  ghost     G4
+  4  rest
+  7  ghost     G4
+  3  rest
+  7  ghost     G4
+  3  rest
+ 10  kick      F#2
+ 12  rest
+ 10  kick      F#2
+ 13  major     C4
+ 12  snare     G4
+ 10  rest
+  4  hat       D7
+  1  rest
+  6  major     C4
+ 10  kick      F#2
+  1  rest
+  4  hat       D7
+  7  rest
+  7  ghost     G4
+  4  rest
+ 10  kick      F#2
+ 12  rest
+ 12  snare     G4
+  9  rest
+ 10  kick      F#2
+ 11  rest
+ 10  kick      F#2
+ 13  rest
+ 10  kick      F#2
+ 13  rest
+ 12  snare     G4
+  9  rest
+  4  hat       D7
+  6  rest
+  7  ghost     G4
+  4  rest
+ 10  kick      F#2
+ 13  rest
+ 10  kick      F#2
+ 12  rest
+ 11  snare     G4
+ 10  kick      F#2
+  4  hat       D7
+  6  rest
+  7  ghost     G4
+  3  rest
+ 10  kick      F#2
+ 13  rest
+ 10  kick      F#2
+ 12  rest
+ 11  snare     G4
+ 10  kick      F#2
+  1  rest
+  4  hat       D7
+  6  rest
+ 10  kick      F#2
+  1  rest
+ 11  snare     G4
+ 10  kick      F#2
+  1  rest
+  4  hat       D7
+  7  rest
+ 10  kick      F#2
+  1  rest
+ 11  snare     G4
+ 10  kick      F#2
+  4  hat       D7
+  7  rest
+  7  ghost     G4
+  3  rest
+ 10  kick      F#2
+ 12  rest
+ 10  kick      F#2
+ 13  rest
+ 12  snare     G4
+  9  rest
+  4  hat       D7
+  1  rest
+  5  major     D4
+  7  ghost     G4
+  3  rest
+ 10  kick      F#2
+ 12  rest
+ 10  kick      F#2
+ 12  major     C4
+  4  hat       D7
+ 10  rest
+  7  ghost     G4
+  7  ghost     G4
+  1  rest
+  7  ghost     G4
+  7  ghost     G4
+ 10  kick      F#2
+ 13  rest
+ 10  kick      F#2
+ 12  rest
+ 12  snare     G4
+  9  rest
+  4  hat       D7
+  1  rest
+  5  major     C4
+  7  ghost     G4
+  4  rest
+ 10  kick      F#2
+ 11  rest
+ 10  kick      F#2
+ 11  rest
+  4  hat       D7
+  7  rest
+  7  ghost     G4
+  4  rest
+  7  ghost     G4
+  3  major     A3
+  7  ghost     G4
+  4  rest
+ 10  kick      F#2
+ 13  rest
+ 10  kick      F#2
+ 12  rest
+ 12  snare     G4
+  9  rest
+  4  hat       D7
+  6  rest
+  7  ghost     G4
+  4  rest
+ 10  kick      F#2
+ 12  rest
+ 10  kick      F#2
+ 12  rest
+ 10  snare     G4
+ 10  kick      F#2
+  4  hat       D7
+  6  rest
+  7  ghost     G4
+  3  rest
+ 10  kick      F#2
+ 13  rest
+ 10  kick      F#2
+ 12  rest
+ 12  snare     G4
+  9  rest
+  4  hat       D7
+  7  rest
+  7  ghost     G4
+  3  rest
+ 10  kick      F#2
+  1  rest
+  7  ghost     G4
+  4  rest
+ 10  kick      F#2
+  7  ghost     G4
+  4  rest
+ 11  snare     G4
+  7  ghost     G4
+  4  rest
+ 10  kick      F#2
+  9  tom       F#3
+  2  rest
+ 10  kick      F#2
+ 13  rest
+  4  hat       D7
+ 19  rest
+ 12  snare     G4
+  9  rest
+  4  hat       D7
+  6  rest
+  7  ghost     G4
+  4  rest
+ 10  kick      F#2
+ 13  rest
+ 10  kick      F#2
+ 12  major     C4
+ 12  snare     G4
+ 10  rest
+ 10  kick      F#2
+ 11  rest
+ 10  kick      F#2
+ 12  rest
+ 10  kick      F#2
+ 12  rest
+ 12  snare     G4
+ 10  rest
+  4  hat       D7
+  6  rest
+  7  ghost     G4
+  4  rest
+ 10  kick      F#2
+  1  rest
+  7  ghost     G4
+  3  rest
+ 10  kick      F#2
+  1  rest
+  7  ghost     G4
+  4  rest
+ 11  snare     G4
+  7  ghost     G4
+  4  rest
+ 10  kick      F#2
+  1  rest
+  9  tom       F#3
+  2  rest
+ 10  kick      F#2
+ 12  rest
+ 10  kick      F#2
+ 12  rest
+ 12  snare     G4
+  9  rest
+  4  hat       D7
+  7  rest
+ 10  kick      F#2
+  1  rest
+  4  hat       D7
+  6  rest
+  7  ghost     G4
+  4  rest
+ 10  kick      F#2
+  7  ghost     G4
+  4  rest
+ 11  snare     G4
+  7  ghost     G4
+  3  rest
+ 10  kick      F#2
+  1  rest
+  9  tom       F#3
+  1  rest
+ 10  kick      F#2
+ 12  rest
+ 10  kick      F#2
+ 12  rest
+ 12  snare     G4
+  8  rest
+ 10  kick      F#2
+  1  rest
+  7  ghost     G4
+  3  rest
+  7  kick      F#2
+  6  ghost     G4
+  7  ghost     G4
+  7  snare     G4
+  7  ghost     G4
+  7  ghost     G4
+  7  snare     G4
+  6  ghost     G4
+  7  ghost     G4
+ 10  kick      F#2
+  4  tom       F#3
+  7  tom       F#3
+ 10  kick      F#2
+ 12  rest
+ 10  kick      F#2
+ 12  rest
+ 12  snare     G4
+ 10  rest
+  4  hat       D7
+  7  rest
+  7  ghost     G4
+  4  rest
+ 10  kick      F#2
+ 12  rest
+ 10  kick      F#2
+ 12  rest
+ 12  snare     G4
+ 10  rest
+ 10  kick      F#2
+ 11  major     C4
+ 10  kick      F#2
+ 12  rest
+ 10  kick      F#2
+ 12  major     C4
+ 12  snare     G4
+  9  rest
+  4  hat       D7
+  7  rest
+  7  ghost     G4
+  3  rest
+ 10  kick      F#2
+ 12  rest
+ 10  kick      F#2
+  7  ghost     G4
+  4  major     A3
+ 11  snare     G4
+  7  ghost     G4
+  3  rest
+ 10  kick      F#2
+  1  rest
+  9  tom       F#3
+  2  rest
+ 10  kick      F#2
+ 12  rest
+ 10  kick      F#2
+ 11  rest
+ 12  snare     G4
+  9  rest
+  4  hat       D7
+  6  rest
+  7  ghost     G4
+  4  rest
+ 10  kick      F#2
+  7  ghost     G4
+  3  rest
+ 10  kick      F#2
+  1  rest
+  9  tom       C#3
+  1  rest
+ 10  kick      F#2
+  1  rest
+  7  ghost     G4
+  4  rest
+ 10  kick      F#2
+ 12  rest
+ 10  kick      F#2
+  7  ghost     G4
+  4  rest
+ 10  kick      F#2
+  9  tom       C#3
+  1  rest
+ 10  kick      F#2
+ 11  rest
+ 10  kick      F#2
+  1  rest
+  7  ghost     G4
+  3  rest
+ 10  kick      F#2
+  1  rest
+  7  ghost     G4
+  4  rest
+ 12  snare     G4
+  9  rest
+ 12  snare     G4
+  8  tom       F#3
+  2  rest
+ 10  kick      F#2
+  1  rest
+  9  tom       F#3
+  2  rest
+ 10  kick      F#2
+ 12  rest
+ 10  kick      F#2
+ 12  rest
+ 12  snare     G4
+  9  rest
+  4  hat       D7
+  6  rest
+  7  ghost     G4
+  4  rest
+ 10  kick      F#2
+ 12  rest
+ 10  kick      F#2
+ 13  rest
+ 12  snare     G4
+  9  rest
+ 10  kick      F#2
+ 11  major     C4
+ 10  kick      F#2
+ 13  rest
+ 10  kick      F#2
+ 12  rest
+ 12  snare     G4
+  9  rest
+  4  hat       D7
+  1  rest
+  5  major     C4
+  7  ghost     G4
+  3  rest
+ 10  kick      F#2
+ 11  rest
+ 10  kick      F#2
+ 11  major     A3
+  7  snare     G4
+  6  ghost     G4
+  7  ghost     G4
+ 10  kick      F#2
+  4  tom       F#3
+  7  tom       F#3
+ 10  kick      F#2
+ 13  rest
+ 10  kick      F#2
+ 13  major     A3
+ 12  snare     G4
+  9  rest
+ 10  kick      F#2
+  7  ghost     G4
+  3  rest
+ 10  kick      F#2
+  1  rest
+  7  ghost     G4
+  4  rest
+ 10  snare     G4
+  7  ghost     G4
+  4  major     G3
+ 12  snare     G4
+  7  tom       F#3
+  2  rest
+ 10  kick      F#2
+  9  tom       F#3
+  2  rest
+ 10  kick      F#2
+ 12  rest
+ 10  kick      F#2
+ 11  rest
+ 12  snare     G4
+  8  rest
+ 10  kick      F#2
+  9  tom       F#3
+  2  rest
+ 10  kick      F#2
+ 11  rest
+ 10  kick      F#2
+ 11  rest
+ 10  kick      F#2
+ 11  rest
+ 10  kick      F#2
+  2  hat       D7
+  3  major     D4
+  4  hat       D7
+  3  rest
+ 10  kick      F#2
+ 12  rest
+ 10  kick      F#2
+ 12  rest
+ 12  snare     G4
+ 10  rest
+  4  hat       D7
+  7  rest
+  7  ghost     G4
+  4  rest
+ 10  kick      F#2
+  7  ghost     G4
+  4  rest
+ 10  kick      F#2
+ 12  rest
+ 12  snare     G4
+  9  rest
+ 10  kick      F#2
+ 11  rest
+ 10  kick      F#2
+ 12  rest
+ 10  kick      F#2
+ 12  rest
+ 12  snare     G4
+  9  rest
+ 10  kick      F#2
+  1  rest
+  7  ghost     G4
+  3  rest
+ 10  kick      F#2
+ 12  rest
+ 10  kick      F#2
+ 12  rest
+ 12  snare     G4
+  9  rest
+ 10  kick      F#2
+ 12  rest
+ 10  kick      F#2
+ 11  rest
+ 10  kick      F#2
+ 12  major     A3
+ 12  snare     G4
+  9  rest
+ 10  kick      F#2
+  1  rest
+  7  ghost     G4
+  4  rest
+  4  hat       D7
+ 17  rest
+ 12  snare     G4
+ 10  rest
+  4  hat       D7
+  6  rest
+  7  ghost     G4
+  4  rest
+ 10  kick      F#2
+ 11  rest
+ 12  snare     G4
+  9  rest
+ 10  kick      F#2
+  7  ghost     G4
+  3  major     G3
+ 10  kick      F#2
+  1  rest
+  7  ghost     G4
+  4  rest
+ 10  kick      F#2
+  1  rest
+  7  ghost     G4
+  3  rest
+ 11  snare     G4
+  7  ghost     G4
+  3  rest
+ 11  snare     G4
+  7  ghost     G4
+  4  major     D4
+ 12  snare     G4
+  8  tom       F#3
+  1  rest
+ 10  kick      F#2
+  1  rest
+  9  tom       F#3
+  2  rest
+ 10  kick      F#2
+ 13  rest
+ 10  kick      F#2
+ 12  rest
+ 12  snare     G4
+  8  rest
+  4  hat       D7
+  6  rest
+  7  ghost     G4
+  3  rest
+ 10  kick      F#2
+ 12  rest
+ 10  kick      F#2
+ 12  rest
+ 12  snare     G4
+  9  rest
+ 10  kick      F#2
+  1  rest
+  7  ghost     G4
+  4  rest
+ 10  kick      F#2
+ 11  rest
+ 10  kick      F#2
+ 11  major     C4
+ 12  snare     G4
+  9  rest
+  4  hat       D7
+  1  rest
+  6  major     C4
+ 10  kick      F#2
+ 10  kick      F#2
+ 13  rest
+ 10  kick      F#2
+ 12  rest
+ 11  snare     G4
+ 10  kick      F#2
+  4  hat       D7
+  1  rest
+  6  major     A3
+  7  ghost     G4
+  3  rest
+ 10  kick      F#2
+ 12  rest
+ 10  kick      F#2
+ 12  rest
+ 12  snare     G4
+  9  rest
+  4  hat       D7
+  6  rest
+  7  ghost     G4
+  3  rest
+ 10  kick      F#2
+  1  rest
+  7  ghost     G4
+  4  rest
+ 10  kick      F#2
+ 13  rest
+  4  hat       D7
+ 17  rest
+  4  hat       D7
+  6  rest
+  7  ghost     G4
+  3  rest
+ 10  kick      F#2
+  2  rest
+  7  ghost     G4
+  5  rest
+ 10  kick      F#2
+  1  rest
+ 10  kick      F#2
+  2  rest
+ 10  snare     G4
+ 10  kick      F#2
+  4  hat       D7
+  6  rest
+  7  ghost     G4
+  2  rest
+ 10  kick      F#2
+  1  rest
+  7  ghost     G4
+  4  rest
+ 10  kick      F#2
+  1  rest
+  7  ghost     G4
+  4  rest
+ 11  snare     G4
+  7  ghost     G4
+  3  rest
+ 12  snare     G4
+  7  tom       F#3
+  2  rest
+ 10  kick      F#2
+ 11  rest
+ 10  kick      F#2
+ 12  rest
+ 12  snare     G4
+  9  rest
+  4  hat       D7
+  1  rest
+  5  major     D4
+  7  ghost     G4
+  3  rest
+ 10  kick      F#2
+  1  rest
+  7  ghost     G4
+  5  rest
+ 10  kick      F#2
+ 13  major     C4
+ 12  snare     G4
+  9  rest
+ 10  kick      F#2
+ 11  major     C4
+ 10  kick      F#2
+ 12  rest
+ 10  kick      F#2
+ 11  rest
+ 12  snare     G4
+ 10  rest
+ 10  kick      F#2
+  1  rest
+  7  ghost     G4
+  3  rest
+ 10  kick      F#2
+  1  rest
+  7  ghost     G4
+  4  rest
+ 10  kick      F#2
+ 12  major     A3
+  9  snare     G4
+ 10  kick      F#2
+  1  rest
+ 10  kick      F#2
+ 11  rest
+ 10  kick      F#2
+ 12  rest
+ 10  kick      F#2
+ 11  rest
+ 12  snare     G4
+ 10  rest
+ 10  kick      F#2
+  7  ghost     G4
+  4  rest
+  4  hat       D7
+  6  rest
+  7  ghost     G4
+  4  rest
+ 10  kick      F#2
+ 11  rest
+ 11  snare     G4
+ 10  kick      F#2
+ 10  kick      F#2
+  1  rest
+  7  ghost     G4
+  3  rest
+ 10  kick      F#2
+  1  rest
+  7  ghost     G4
+  4  rest
+ 10  kick      F#2
+  7  ghost     G4
+  4  rest
+ 10  kick      F#2
+  7  ghost     G4
+  4  rest
+ 10  snare     G4
+  7  ghost     G4
+  4  rest
+ 10  snare     G4
+  7  ghost     G4
+  4  rest
+ 10  kick      F#2
+  9  tom       C#3
+  2  rest
+ 10  kick      F#2
+  9  tom       F#3
+  2  rest
+ 10  kick      F#2
+  1  rest
+  4  hat       D7
+  7  rest
+
+; Peak | cue at tick 35584, first following event at 35584
+ 10  kick      F#2
+ 11  rest
+ 10  kick      F#2
+ 12  rest
+ 12  snare     G4
+  9  rest
+  4  hat       D7
+  6  rest
+  7  ghost     G4
+  4  rest
+ 10  kick      F#2
+ 13  rest
+ 10  kick      F#2
+ 13  rest
+ 12  snare     G4
+  9  rest
+ 10  kick      F#2
+ 11  rest
+ 10  kick      F#2
+ 12  rest
+ 10  kick      F#2
+ 13  rest
+ 12  snare     G4
+  9  rest
+  4  hat       D7
+  7  rest
+  7  ghost     G4
+  4  rest
+ 10  kick      F#2
+ 12  rest
+ 10  kick      F#2
+ 13  rest
+ 12  snare     G4
+  8  rest
+ 10  kick      F#2
+ 11  rest
+ 10  kick      F#2
+ 13  rest
+ 10  kick      F#2
+ 12  rest
+ 12  snare     G4
+  9  rest
+ 10  kick      F#2
+  7  ghost     G4
+  3  rest
+ 10  kick      F#2
+ 13  rest
+ 10  kick      F#2
+ 12  rest
+ 11  snare     G4
+ 10  kick      F#2
+  4  hat       D7
+  7  rest
+  7  ghost     G4
+  3  rest
+ 10  kick      F#2
+ 12  rest
+ 10  kick      F#2
+ 12  rest
+ 11  snare     G4
+ 10  kick      F#2
+  4  hat       D7
+  6  rest
+  7  ghost     G4
+  3  rest
+ 10  kick      F#2
+ 13  rest
+ 10  kick      F#2
+ 12  rest
+ 11  snare     G4
+ 10  kick      F#2
+  4  hat       D7
+  7  rest
+ 10  kick      F#2
+ 10  kick      F#2
+ 13  rest
+ 10  kick      F#2
+ 12  rest
+ 12  snare     G4
+  8  rest
+  4  hat       D7
+  7  rest
+  7  ghost     G4
+  3  rest
+ 10  kick      F#2
+ 13  rest
+ 10  kick      F#2
+ 12  rest
+ 11  snare     G4
+ 10  kick      F#2
+  4  hat       D7
+  7  rest
+ 10  kick      F#2
+ 10  kick      F#2
+ 12  rest
+ 10  kick      F#2
+ 12  rest
+ 12  snare     G4
+  9  rest
+  4  hat       D7
+  6  rest
+  7  ghost     G4
+  4  rest
+ 10  kick      F#2
+ 13  rest
+ 10  kick      F#2
+ 13  rest
+ 10  snare     G4
+ 10  kick      F#2
+  1  rest
+  4  hat       D7
+  7  rest
+ 10  kick      F#2
+ 10  kick      F#2
+ 12  rest
+ 10  kick      F#2
+ 11  rest
+ 12  snare     G4
+  9  rest
+  4  hat       D7
+  7  rest
+  7  ghost     G4
+  3  rest
+ 10  kick      F#2
+ 13  rest
+ 10  kick      F#2
+ 12  rest
+ 12  snare     G4
+ 10  rest
+  4  hat       D7
+  7  rest
+ 10  kick      F#2
+  1  rest
+ 12  snare     G4
+ 10  rest
+ 10  kick      F#2
+ 12  rest
+ 12  snare     G4
+  9  rest
+ 10  kick      F#2
+ 11  rest
+ 10  kick      F#2
+ 11  rest
+ 10  kick      F#2
+ 11  major     D4
+  7  snare     G4
+  7  ghost     G4
+  7  ghost     G4
+  7  snare     G4
+  7  ghost     G4
+  7  ghost     G4
+ 10  kick      F#2
+ 12  rest
+ 10  kick      F#2
+ 11  rest
+ 12  snare     G4
+  9  rest
+  4  hat       D7
+  6  rest
+  7  ghost     G4
+  4  rest
+ 10  kick      F#2
+ 13  rest
+ 10  kick      F#2
+ 13  rest
+ 12  snare     G4
+ 10  rest
+ 10  kick      F#2
+ 11  rest
+ 10  kick      F#2
+ 12  rest
+ 10  kick      F#2
+ 13  rest
+ 12  snare     G4
+  8  rest
+  4  hat       D7
+  1  rest
+  5  major     C4
+  7  ghost     G4
+  4  rest
+ 10  kick      F#2
+ 12  rest
+ 10  kick      F#2
+ 13  rest
+ 12  snare     G4
+ 10  rest
+ 10  kick      F#2
+  5  rest
+  6  major     A3
+ 10  kick      F#2
+ 12  rest
+ 10  kick      F#2
+ 12  rest
+ 12  snare     G4
+  8  rest
+  4  hat       D7
+  7  rest
+  7  ghost     G4
+  3  rest
+ 10  kick      F#2
+ 13  rest
+ 10  kick      F#2
+ 12  major     G3
+ 12  snare     G4
+ 10  rest
+ 10  kick      F#2
+ 12  rest
+ 10  kick      F#2
+ 12  rest
+ 10  kick      F#2
+ 11  rest
+ 12  snare     G4
+  9  rest
+  4  hat       D7
+  6  rest
+  7  ghost     G4
+  4  rest
+ 10  kick      F#2
+ 12  rest
+ 10  kick      F#2
+ 13  major     D4
+ 12  snare     G4
+ 10  rest
+ 10  kick      F#2
+ 11  rest
+ 10  kick      F#2
+ 12  rest
+ 10  kick      F#2
+ 13  rest
+ 12  snare     G4
+  9  rest
+  4  hat       D7
+  6  rest
+  7  ghost     G4
+  4  rest
+ 10  kick      F#2
+ 13  rest
+ 10  kick      F#2
+ 13  major     C4
+ 12  snare     G4
+  9  rest
+  4  hat       D7
+  6  rest
+  7  ghost     G4
+  4  rest
+ 10  kick      F#2
+ 13  rest
+ 10  kick      F#2
+ 13  rest
+ 12  snare     G4
+  9  rest
+  4  hat       D7
+  1  rest
+  5  major     C4
+  7  ghost     G4
+  4  rest
+ 10  kick      F#2
+ 12  rest
+ 10  kick      F#2
+ 13  rest
+ 12  snare     G4
+  9  rest
+ 10  kick      F#2
+ 12  rest
+ 10  kick      F#2
+ 12  rest
+ 10  kick      F#2
+ 11  rest
+ 12  snare     G4
+ 10  rest
+  4  hat       D7
+  6  rest
+  7  ghost     G4
+  4  rest
+ 10  kick      F#2
+  1  rest
+  7  ghost     G4
+  5  rest
+ 10  kick      F#2
+  1  rest
+ 10  kick      F#2
+  2  rest
+ 12  snare     G4
+  9  rest
+  4  hat       D7
+  6  rest
+  7  ghost     G4
+  3  rest
+ 10  kick      F#2
+  1  rest
+  7  ghost     G4
+  4  rest
+ 10  kick      F#2
+  1  rest
+  7  ghost     G4
+  4  rest
+ 11  snare     G4
+  7  ghost     G4
+  3  rest
+ 11  snare     G4
+  7  ghost     G4
+  4  rest
+ 10  snare     G4
+  7  ghost     G4
+  3  rest
+ 10  kick      F#2
+  1  rest
+  9  tom       C#3
+  1  rest
+ 10  kick      F#2
+  1  rest
+  9  tom       F#3
+  2  rest
+ 10  kick      F#2
+  1  rest
+  4  hat       D7
+  7  rest
+
+; Outro | cue at tick 38358, first following event at 38358
+ 10  kick      F#2
+ 13  rest
+ 10  kick      F#2
+ 10  major     D4
+  3  rest
+ 12  snare     G4
+  9  rest
+  4  hat       D7
+  7  rest
+  7  ghost     G4
+  3  rest
+ 10  kick      F#2
+ 13  rest
+ 10  kick      F#2
+ 10  major     G3
+  3  rest
+ 12  snare     G4
+ 10  rest
+ 10  kick      F#2
+ 11  rest
+ 10  kick      F#2
+ 13  rest
+ 10  kick      F#2
+  9  major     C4
+  3  rest
+ 12  snare     G4
+  9  rest
+ 10  kick      F#2
+  1  rest
+  7  ghost     G4
+  4  rest
+ 10  kick      F#2
+ 13  rest
+ 10  kick      F#2
+  9  major     A3
+  3  rest
+ 12  snare     G4
+ 10  rest
+ 10  kick      F#2
+ 12  rest
+ 10  kick      F#2
+ 12  rest
+ 10  kick      F#2
+  9  major     A3
+  3  rest
+ 12  snare     G4
+ 10  rest
+  4  hat       D7
+  6  rest
+  7  ghost     G4
+  4  rest
+ 10  kick      F#2
+ 13  rest
+ 10  kick      F#2
+ 12  rest
+ 12  snare     G4
+  9  rest
+ 10  kick      F#2
+ 12  rest
+ 10  kick      F#2
+ 12  rest
+ 10  kick      F#2
+  9  major     D4
+  3  rest
+ 12  snare     G4
+  9  rest
+  4  hat       D7
+  6  rest
+ 10  kick      F#2
+  1  rest
+ 10  kick      F#2
+ 13  rest
+ 10  kick      F#2
+ 10  major     G3
+  4  rest
+ 12  snare     G4
+  9  rest
+ 10  kick      F#2
+ 12  rest
+ 10  kick      F#2
+ 13  rest
+ 10  kick      F#2
+ 10  major     D4
+  3  rest
+ 12  snare     G4
+  8  rest
+  4  hat       D7
+  7  rest
+  7  ghost     G4
+  3  rest
+ 10  kick      F#2
+ 13  rest
+ 10  kick      F#2
+ 10  major     G3
+  4  rest
+ 12  snare     G4
+ 10  rest
+ 10  kick      F#2
+ 12  rest
+ 10  kick      F#2
+ 12  rest
+ 10  kick      F#2
+  9  major     C4
+  3  rest
+ 12  snare     G4
+  9  rest
+  4  hat       D7
+  6  rest
+  7  ghost     G4
+  4  rest
+ 10  kick      F#2
+ 13  rest
+ 10  kick      F#2
+ 10  major     A3
+  3  rest
+ 11  snare     G4
+ 10  kick      F#2
+  1  rest
+  9  open-hat  D7
+ 12  rest
+ 10  kick      F#2
+ 13  rest
+ 10  kick      F#2
+  9  major     A3
+  3  rest
+ 12  snare     G4
+  9  rest
+  4  hat       D7
+  6  rest
+  7  ghost     G4
+  4  rest
+ 10  kick      F#2
+ 12  rest
+ 10  kick      F#2
+ 10  major     G3
+  3  rest
+ 11  snare     G4
+ 10  kick      F#2
+  1  rest
+  4  hat       D7
+  6  rest
+  7  ghost     G4
+  4  rest
+ 10  kick      F#2
+ 12  rest
+ 10  kick      F#2
+  9  major     D4
+  3  rest
+ 12  snare     G4
+  9  rest
+ 10  kick      F#2
+  1  rest
+  7  ghost     G4
+  4  rest
+ 10  kick      F#2
+  1  rest
+  7  ghost     G4
+  3  rest
+ 12  snare     G4
+  7  major     G3
+  3  rest
+  7  snare     G4
+  7  ghost     G4
+  7  ghost     G4
+  7  snare     G4
+  7  ghost     G4
+  1  rest
+  7  ghost     G4
+ 10  kick      F#2
+ 12  rest
+ 10  kick      F#2
+  9  major     D4
+  4  rest
+ 12  snare     G4
+  9  rest
+  4  hat       D7
+  6  rest
+  7  ghost     G4
+  4  rest
+ 10  kick      F#2
+ 13  rest
+ 10  kick      F#2
+ 10  major     G3
+  4  rest
+ 12  snare     G4
+  9  rest
+ 10  kick      F#2
+ 12  rest
+ 10  kick      F#2
+ 12  rest
+ 10  kick      F#2
+ 10  major     C4
+  3  rest
+ 12  snare     G4
+  9  rest
+  4  hat       D7
+  6  rest
+  7  ghost     G4
+  4  rest
+ 10  kick      F#2
+ 13  rest
+ 10  kick      F#2
+ 10  major     A3
+  3  rest
+ 12  snare     G4
+ 10  rest
+ 10  kick      F#2
+ 12  rest
+ 10  kick      F#2
+ 12  rest
+ 10  kick      F#2
+  9  major     A3
+  3  rest
+ 12  snare     G4
+  9  rest
+  4  hat       D7
+  6  rest
+  7  ghost     G4
+  3  rest
+ 10  kick      F#2
+ 14  rest
+ 10  kick      F#2
+ 13  rest
+ 10  snare     G4
+ 10  kick      F#2
+  1  rest
+  4  hat       D7
+  7  rest
+  7  ghost     G4
+  3  rest
+ 10  kick      F#2
+ 12  rest
+ 10  kick      F#2
+  9  major     D4
+  3  rest
+ 12  snare     G4
+  9  rest
+  4  hat       D7
+  7  rest
+  7  ghost     G4
+  4  rest
+ 10  kick      F#2
+ 13  rest
+ 10  kick      F#2
+ 10  major     G3
+  3  rest
+ 12  snare     G4
+  9  rest
+ 10  kick      F#2
+ 11  rest
+ 19  crash     F7
+  4  rest
+135  major     D4
+152  rest
